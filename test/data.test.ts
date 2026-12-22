@@ -98,6 +98,44 @@ describe("data/currencies.json", () => {
 		}
 	});
 
+	it("main is a real country that uses the currency", () => {
+		const codes = new Set(countries.map((c) => c.code));
+		for (const c of currencies as {
+			code: string;
+			type: string;
+			main?: string;
+		}[]) {
+			if (
+				c.type === "metal" ||
+				c.type === "special" ||
+				c.code === "XAD"
+			) {
+				assert.equal(c.main, undefined, c.code);
+				continue;
+			}
+			assert.ok(c.main && codes.has(c.main), `${c.code} main ${c.main}`);
+			const users = countries.filter((x) =>
+				(x.currencies as string[]).includes(c.code),
+			);
+			// SVC and VED are real national currencies no country lists as legal tender today.
+			if (users.length)
+				assert.ok(
+					users.some((x) => x.code === c.main),
+					`${c.code}: main ${c.main} does not use it`,
+				);
+		}
+	});
+
+	it("main is the code's own country prefix, except the multinational ones", () => {
+		const multinational = ["EUR", "XAF", "XCD", "XCG", "XOF", "XPF"];
+		for (const c of currencies as { code: string; main?: string }[]) {
+			if (!c.main) continue;
+			if (multinational.includes(c.code))
+				assert.notEqual(c.main, c.code.slice(0, 2), c.code);
+			else assert.equal(c.main, c.code.slice(0, 2), c.code);
+		}
+	});
+
 	it("drops withdrawn codes", () => {
 		const codes = currencies.map((c) => c.code);
 		for (const gone of ["ANG", "BGN", "CUC", "HRK"]) {

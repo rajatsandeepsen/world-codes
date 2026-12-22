@@ -1,5 +1,6 @@
 import { strict as assert } from "node:assert";
 import { describe, it } from "node:test";
+import { getCurrency } from "../src/currencies";
 import {
 	findCountryByDomain,
 	findCountryByPhone,
@@ -76,17 +77,40 @@ describe("other codes -> country", () => {
 		assert.ok(!eur.includes("GB"));
 		assert.deepEqual(
 			codes(getCurrencyCountries("INR")),
-			["BT", "IN"],
-			"Bhutan also accepts the rupee",
+			["IN", "BT"],
+			"Bhutan also accepts the rupee, but India issues it",
 		);
 		assert.deepEqual(
 			codes(getCurrencyCountries("356")),
-			["BT", "IN"],
+			["IN", "BT"],
 			"numeric works too",
 		);
 		assert.ok(codes(getCurrencyCountries("USD")).includes("PA"));
 		assert.deepEqual(getCurrencyCountries("ZZZ"), []);
 		assert.deepEqual(getCurrencyCountries("XAU"), []);
+	});
+
+	it("currency: the issuing country comes first, the rest A-Z", () => {
+		const first = (currency: string) =>
+			getCurrencyCountries(currency)[0].code;
+		assert.equal(first("USD"), "US", "not American Samoa");
+		assert.equal(first("EUR"), "DE", "not Andorra");
+		assert.equal(first("GBP"), "GB", "not Guernsey");
+		assert.equal(first("AUD"), "AU", "not Christmas Island");
+		assert.equal(first("XOF"), "SN");
+		assert.equal(first("XAF"), "CM");
+		assert.equal(first("XCD"), "KN");
+		assert.equal(first("XCG"), "CW");
+		assert.equal(first("XPF"), "PF");
+		const rest = codes(getCurrencyCountries("EUR")).slice(1);
+		assert.deepEqual(rest, [...rest].sort(), "rest stays alphabetical");
+		for (const currency of ["USD", "EUR", "AUD", "XOF", "INR"]) {
+			assert.equal(
+				getCurrencyCountries(currency)[0].code,
+				getCurrency(currency)?.main,
+				currency,
+			);
+		}
 	});
 
 	it("language", () => {

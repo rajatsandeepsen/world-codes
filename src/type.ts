@@ -78,6 +78,12 @@ export interface Currency {
 	digits: number;
 	/** `fiat` = real money. `fund`, `metal` and `special` are ISO codes that are not legal tender. */
 	type: CurrencyType;
+	/**
+	 * The country that issues the currency, like `Phone.main`. Shared currencies list many
+	 * countries (`EUR`, `USD`, `XOF`, ...), this is the one to show first: `USD` -> `US`, `EUR` -> `DE`.
+	 * Absent for metals and special codes (`XAU`, `XDR`, `XXX`, ...) that no country issues.
+	 */
+	main?: CountryCode;
 }
 
 /** BCP 47 language tag: a language subtag (`"hi"`) or language-script (`"zh-Hant"`). */

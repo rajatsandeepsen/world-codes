@@ -91,6 +91,8 @@ it("types", () => {
 	// @ts-expect-error not listed (valid BCP 47, but nobody speaks it in India)
 	expectType<LocaleCode>("fr-IN");
 
+	yes<Equal<Currency["main"], CountryCode | undefined>>();
+
 	// guards narrow
 	const input: unknown = "IN";
 	if (isCountryCode(input)) expectType<CountryCode>(input);

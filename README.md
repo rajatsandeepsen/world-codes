@@ -49,13 +49,15 @@ countryCodes; // ["AD", "AE", ...]
 import { getCurrency } from "world-codes";
 
 getCurrency("INR"); // or numeric: getCurrency("356")
-// { code: "INR", numeric: "356", name: "Indian Rupee", symbol: "₹", digits: 2, type: "fiat" }
+// { code: "INR", numeric: "356", name: "Indian Rupee", symbol: "₹", digits: 2, type: "fiat", main: "IN" }
 
 getCurrency("CAD").symbol; // "CA$"
 getCurrency("CAD").narrowSymbol; // "$"
 ```
 
 `type` is `"fiat" | "fund" | "metal" | "special"`. Filter on `"fiat"` for a currency picker.
+
+`main` is the country that issues the currency, like `Phone.main`. Many currencies are shared (`USD` has 20 countries, `EUR` 36), so use it to pick one flag: `USD` is `US`, `EUR` is `DE` (the ECB is in Frankfurt). Metals and special codes (`XAU`, `XXX`) have none.
 
 ## Phone
 
@@ -148,7 +150,8 @@ getCountryLanguages("CH").primary; // German, Swiss German, French, Italian
 getCountryTlds("IN"); // .in, then .भारत, .இந்தியா, ...
 
 // ... -> country
-getCurrencyCountries("EUR"); // 36 countries
+getCurrencyCountries("EUR"); // 36 countries, Germany first, then A-Z
+getCurrencyCountries("USD")[0].flag; // "🇺🇸", not American Samoa's
 getLanguageCountries("pt", { primary: true }); // PT, BR, AO, MZ, ...
 getPhoneCountries("+1"); // US first, then CA, JM, ...
 findCountryByPhone("+91 98765 43210"); // { country: India, phone, national, candidates }

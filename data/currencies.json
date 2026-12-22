@@ -5,7 +5,8 @@
 		"name": "United Arab Emirates Dirham",
 		"symbol": "AED",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "AE"
 	},
 	{
 		"code": "AFN",
@@ -14,7 +15,8 @@
 		"symbol": "AFN",
 		"narrowSymbol": "؋",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "AF"
 	},
 	{
 		"code": "ALL",
@@ -22,7 +24,8 @@
 		"name": "Albanian Lek",
 		"symbol": "ALL",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "AL"
 	},
 	{
 		"code": "AMD",
@@ -31,7 +34,8 @@
 		"symbol": "AMD",
 		"narrowSymbol": "֏",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "AM"
 	},
 	{
 		"code": "AOA",
@@ -40,7 +44,8 @@
 		"symbol": "AOA",
 		"narrowSymbol": "Kz",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "AO"
 	},
 	{
 		"code": "ARS",
@@ -49,7 +54,8 @@
 		"symbol": "ARS",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "AR"
 	},
 	{
 		"code": "AUD",
@@ -58,7 +64,8 @@
 		"symbol": "A$",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "AU"
 	},
 	{
 		"code": "AWG",
@@ -66,7 +73,8 @@
 		"name": "Aruban Florin",
 		"symbol": "AWG",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "AW"
 	},
 	{
 		"code": "AZN",
@@ -75,7 +83,8 @@
 		"symbol": "AZN",
 		"narrowSymbol": "₼",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "AZ"
 	},
 	{
 		"code": "BAM",
@@ -84,7 +93,8 @@
 		"symbol": "BAM",
 		"narrowSymbol": "KM",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BA"
 	},
 	{
 		"code": "BBD",
@@ -93,7 +103,8 @@
 		"symbol": "BBD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BB"
 	},
 	{
 		"code": "BDT",
@@ -102,7 +113,8 @@
 		"symbol": "BDT",
 		"narrowSymbol": "৳",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BD"
 	},
 	{
 		"code": "BHD",
@@ -110,7 +122,8 @@
 		"name": "Bahraini Dinar",
 		"symbol": "BHD",
 		"digits": 3,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BH"
 	},
 	{
 		"code": "BIF",
@@ -118,7 +131,8 @@
 		"name": "Burundian Franc",
 		"symbol": "BIF",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BI"
 	},
 	{
 		"code": "BMD",
@@ -127,7 +141,8 @@
 		"symbol": "BMD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BM"
 	},
 	{
 		"code": "BND",
@@ -136,7 +151,8 @@
 		"symbol": "BND",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BN"
 	},
 	{
 		"code": "BOB",
@@ -145,7 +161,8 @@
 		"symbol": "BOB",
 		"narrowSymbol": "Bs",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BO"
 	},
 	{
 		"code": "BOV",
@@ -153,7 +170,8 @@
 		"name": "Bolivian Mvdol",
 		"symbol": "BOV",
 		"digits": 2,
-		"type": "fund"
+		"type": "fund",
+		"main": "BO"
 	},
 	{
 		"code": "BRL",
@@ -161,7 +179,8 @@
 		"name": "Brazilian Real",
 		"symbol": "R$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BR"
 	},
 	{
 		"code": "BSD",
@@ -170,7 +189,8 @@
 		"symbol": "BSD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BS"
 	},
 	{
 		"code": "BTN",
@@ -178,7 +198,8 @@
 		"name": "Bhutanese Ngultrum",
 		"symbol": "BTN",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BT"
 	},
 	{
 		"code": "BWP",
@@ -187,7 +208,8 @@
 		"symbol": "BWP",
 		"narrowSymbol": "P",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BW"
 	},
 	{
 		"code": "BYN",
@@ -195,7 +217,8 @@
 		"name": "Belarusian Ruble",
 		"symbol": "BYN",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BY"
 	},
 	{
 		"code": "BZD",
@@ -204,7 +227,8 @@
 		"symbol": "BZD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "BZ"
 	},
 	{
 		"code": "CAD",
@@ -213,7 +237,8 @@
 		"symbol": "CA$",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "CA"
 	},
 	{
 		"code": "CDF",
@@ -221,7 +246,8 @@
 		"name": "Congolese Franc",
 		"symbol": "CDF",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "CD"
 	},
 	{
 		"code": "CHE",
@@ -229,7 +255,8 @@
 		"name": "WIR Euro",
 		"symbol": "CHE",
 		"digits": 2,
-		"type": "fund"
+		"type": "fund",
+		"main": "CH"
 	},
 	{
 		"code": "CHF",
@@ -237,7 +264,8 @@
 		"name": "Swiss Franc",
 		"symbol": "CHF",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "CH"
 	},
 	{
 		"code": "CHW",
@@ -245,7 +273,8 @@
 		"name": "WIR Franc",
 		"symbol": "CHW",
 		"digits": 2,
-		"type": "fund"
+		"type": "fund",
+		"main": "CH"
 	},
 	{
 		"code": "CLF",
@@ -253,7 +282,8 @@
 		"name": "Chilean Unit of Account (UF)",
 		"symbol": "CLF",
 		"digits": 4,
-		"type": "fund"
+		"type": "fund",
+		"main": "CL"
 	},
 	{
 		"code": "CLP",
@@ -262,7 +292,8 @@
 		"symbol": "CLP",
 		"narrowSymbol": "$",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "CL"
 	},
 	{
 		"code": "CNY",
@@ -271,7 +302,8 @@
 		"symbol": "CN¥",
 		"narrowSymbol": "¥",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "CN"
 	},
 	{
 		"code": "COP",
@@ -280,7 +312,8 @@
 		"symbol": "COP",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "CO"
 	},
 	{
 		"code": "COU",
@@ -288,7 +321,8 @@
 		"name": "Colombian Real Value Unit",
 		"symbol": "COU",
 		"digits": 2,
-		"type": "fund"
+		"type": "fund",
+		"main": "CO"
 	},
 	{
 		"code": "CRC",
@@ -297,7 +331,8 @@
 		"symbol": "CRC",
 		"narrowSymbol": "₡",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "CR"
 	},
 	{
 		"code": "CUP",
@@ -306,7 +341,8 @@
 		"symbol": "CUP",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "CU"
 	},
 	{
 		"code": "CVE",
@@ -314,7 +350,8 @@
 		"name": "Cape Verdean Escudo",
 		"symbol": "CVE",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "CV"
 	},
 	{
 		"code": "CZK",
@@ -323,7 +360,8 @@
 		"symbol": "CZK",
 		"narrowSymbol": "Kč",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "CZ"
 	},
 	{
 		"code": "DJF",
@@ -331,7 +369,8 @@
 		"name": "Djiboutian Franc",
 		"symbol": "DJF",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "DJ"
 	},
 	{
 		"code": "DKK",
@@ -340,7 +379,8 @@
 		"symbol": "DKK",
 		"narrowSymbol": "kr",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "DK"
 	},
 	{
 		"code": "DOP",
@@ -349,7 +389,8 @@
 		"symbol": "DOP",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "DO"
 	},
 	{
 		"code": "DZD",
@@ -357,7 +398,8 @@
 		"name": "Algerian Dinar",
 		"symbol": "DZD",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "DZ"
 	},
 	{
 		"code": "EGP",
@@ -366,7 +408,8 @@
 		"symbol": "EGP",
 		"narrowSymbol": "E£",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "EG"
 	},
 	{
 		"code": "ERN",
@@ -374,7 +417,8 @@
 		"name": "Eritrean Nakfa",
 		"symbol": "ERN",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "ER"
 	},
 	{
 		"code": "ETB",
@@ -382,7 +426,8 @@
 		"name": "Ethiopian Birr",
 		"symbol": "ETB",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "ET"
 	},
 	{
 		"code": "EUR",
@@ -390,7 +435,8 @@
 		"name": "Euro",
 		"symbol": "€",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "DE"
 	},
 	{
 		"code": "FJD",
@@ -399,7 +445,8 @@
 		"symbol": "FJD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "FJ"
 	},
 	{
 		"code": "FKP",
@@ -408,7 +455,8 @@
 		"symbol": "FKP",
 		"narrowSymbol": "£",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "FK"
 	},
 	{
 		"code": "GBP",
@@ -416,7 +464,8 @@
 		"name": "British Pound",
 		"symbol": "£",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "GB"
 	},
 	{
 		"code": "GEL",
@@ -425,7 +474,8 @@
 		"symbol": "GEL",
 		"narrowSymbol": "₾",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "GE"
 	},
 	{
 		"code": "GHS",
@@ -434,7 +484,8 @@
 		"symbol": "GHS",
 		"narrowSymbol": "GH₵",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "GH"
 	},
 	{
 		"code": "GIP",
@@ -443,7 +494,8 @@
 		"symbol": "GIP",
 		"narrowSymbol": "£",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "GI"
 	},
 	{
 		"code": "GMD",
@@ -451,7 +503,8 @@
 		"name": "Gambian Dalasi",
 		"symbol": "GMD",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "GM"
 	},
 	{
 		"code": "GNF",
@@ -460,7 +513,8 @@
 		"symbol": "GNF",
 		"narrowSymbol": "FG",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "GN"
 	},
 	{
 		"code": "GTQ",
@@ -469,7 +523,8 @@
 		"symbol": "GTQ",
 		"narrowSymbol": "Q",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "GT"
 	},
 	{
 		"code": "GYD",
@@ -478,7 +533,8 @@
 		"symbol": "GYD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "GY"
 	},
 	{
 		"code": "HKD",
@@ -487,7 +543,8 @@
 		"symbol": "HK$",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "HK"
 	},
 	{
 		"code": "HNL",
@@ -496,7 +553,8 @@
 		"symbol": "HNL",
 		"narrowSymbol": "L",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "HN"
 	},
 	{
 		"code": "HTG",
@@ -504,7 +562,8 @@
 		"name": "Haitian Gourde",
 		"symbol": "HTG",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "HT"
 	},
 	{
 		"code": "HUF",
@@ -513,7 +572,8 @@
 		"symbol": "HUF",
 		"narrowSymbol": "Ft",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "HU"
 	},
 	{
 		"code": "IDR",
@@ -522,7 +582,8 @@
 		"symbol": "IDR",
 		"narrowSymbol": "Rp",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "ID"
 	},
 	{
 		"code": "ILS",
@@ -530,7 +591,8 @@
 		"name": "Israeli New Shekel",
 		"symbol": "₪",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "IL"
 	},
 	{
 		"code": "INR",
@@ -538,7 +600,8 @@
 		"name": "Indian Rupee",
 		"symbol": "₹",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "IN"
 	},
 	{
 		"code": "IQD",
@@ -546,7 +609,8 @@
 		"name": "Iraqi Dinar",
 		"symbol": "IQD",
 		"digits": 3,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "IQ"
 	},
 	{
 		"code": "IRR",
@@ -554,7 +618,8 @@
 		"name": "Iranian Rial",
 		"symbol": "IRR",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "IR"
 	},
 	{
 		"code": "ISK",
@@ -563,7 +628,8 @@
 		"symbol": "ISK",
 		"narrowSymbol": "kr",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "IS"
 	},
 	{
 		"code": "JMD",
@@ -572,7 +638,8 @@
 		"symbol": "JMD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "JM"
 	},
 	{
 		"code": "JOD",
@@ -580,7 +647,8 @@
 		"name": "Jordanian Dinar",
 		"symbol": "JOD",
 		"digits": 3,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "JO"
 	},
 	{
 		"code": "JPY",
@@ -588,7 +656,8 @@
 		"name": "Japanese Yen",
 		"symbol": "¥",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "JP"
 	},
 	{
 		"code": "KES",
@@ -596,7 +665,8 @@
 		"name": "Kenyan Shilling",
 		"symbol": "KES",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "KE"
 	},
 	{
 		"code": "KGS",
@@ -605,7 +675,8 @@
 		"symbol": "KGS",
 		"narrowSymbol": "⃀",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "KG"
 	},
 	{
 		"code": "KHR",
@@ -614,7 +685,8 @@
 		"symbol": "KHR",
 		"narrowSymbol": "៛",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "KH"
 	},
 	{
 		"code": "KMF",
@@ -623,7 +695,8 @@
 		"symbol": "KMF",
 		"narrowSymbol": "CF",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "KM"
 	},
 	{
 		"code": "KPW",
@@ -632,7 +705,8 @@
 		"symbol": "KPW",
 		"narrowSymbol": "₩",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "KP"
 	},
 	{
 		"code": "KRW",
@@ -640,7 +714,8 @@
 		"name": "South Korean Won",
 		"symbol": "₩",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "KR"
 	},
 	{
 		"code": "KWD",
@@ -648,7 +723,8 @@
 		"name": "Kuwaiti Dinar",
 		"symbol": "KWD",
 		"digits": 3,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "KW"
 	},
 	{
 		"code": "KYD",
@@ -657,7 +733,8 @@
 		"symbol": "KYD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "KY"
 	},
 	{
 		"code": "KZT",
@@ -666,7 +743,8 @@
 		"symbol": "KZT",
 		"narrowSymbol": "₸",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "KZ"
 	},
 	{
 		"code": "LAK",
@@ -675,7 +753,8 @@
 		"symbol": "LAK",
 		"narrowSymbol": "₭",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "LA"
 	},
 	{
 		"code": "LBP",
@@ -684,7 +763,8 @@
 		"symbol": "LBP",
 		"narrowSymbol": "L£",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "LB"
 	},
 	{
 		"code": "LKR",
@@ -693,7 +773,8 @@
 		"symbol": "LKR",
 		"narrowSymbol": "Rs",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "LK"
 	},
 	{
 		"code": "LRD",
@@ -702,7 +783,8 @@
 		"symbol": "LRD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "LR"
 	},
 	{
 		"code": "LSL",
@@ -710,7 +792,8 @@
 		"name": "Lesotho Loti",
 		"symbol": "LSL",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "LS"
 	},
 	{
 		"code": "LYD",
@@ -718,7 +801,8 @@
 		"name": "Libyan Dinar",
 		"symbol": "LYD",
 		"digits": 3,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "LY"
 	},
 	{
 		"code": "MAD",
@@ -726,7 +810,8 @@
 		"name": "Moroccan Dirham",
 		"symbol": "MAD",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MA"
 	},
 	{
 		"code": "MDL",
@@ -734,7 +819,8 @@
 		"name": "Moldovan Leu",
 		"symbol": "MDL",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MD"
 	},
 	{
 		"code": "MGA",
@@ -743,7 +829,8 @@
 		"symbol": "MGA",
 		"narrowSymbol": "Ar",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MG"
 	},
 	{
 		"code": "MKD",
@@ -751,7 +838,8 @@
 		"name": "Macedonian Denar",
 		"symbol": "MKD",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MK"
 	},
 	{
 		"code": "MMK",
@@ -760,7 +848,8 @@
 		"symbol": "MMK",
 		"narrowSymbol": "K",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MM"
 	},
 	{
 		"code": "MNT",
@@ -769,7 +858,8 @@
 		"symbol": "MNT",
 		"narrowSymbol": "₮",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MN"
 	},
 	{
 		"code": "MOP",
@@ -777,7 +867,8 @@
 		"name": "Macanese Pataca",
 		"symbol": "MOP",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MO"
 	},
 	{
 		"code": "MRU",
@@ -785,7 +876,8 @@
 		"name": "Mauritanian Ouguiya",
 		"symbol": "MRU",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MR"
 	},
 	{
 		"code": "MUR",
@@ -794,7 +886,8 @@
 		"symbol": "MUR",
 		"narrowSymbol": "Rs",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MU"
 	},
 	{
 		"code": "MVR",
@@ -802,7 +895,8 @@
 		"name": "Maldivian Rufiyaa",
 		"symbol": "MVR",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MV"
 	},
 	{
 		"code": "MWK",
@@ -810,7 +904,8 @@
 		"name": "Malawian Kwacha",
 		"symbol": "MWK",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MW"
 	},
 	{
 		"code": "MXN",
@@ -819,7 +914,8 @@
 		"symbol": "MX$",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MX"
 	},
 	{
 		"code": "MXV",
@@ -827,7 +923,8 @@
 		"name": "Mexican Investment Unit",
 		"symbol": "MXV",
 		"digits": 2,
-		"type": "fund"
+		"type": "fund",
+		"main": "MX"
 	},
 	{
 		"code": "MYR",
@@ -836,7 +933,8 @@
 		"symbol": "MYR",
 		"narrowSymbol": "RM",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MY"
 	},
 	{
 		"code": "MZN",
@@ -844,7 +942,8 @@
 		"name": "Mozambican Metical",
 		"symbol": "MZN",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "MZ"
 	},
 	{
 		"code": "NAD",
@@ -853,7 +952,8 @@
 		"symbol": "NAD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "NA"
 	},
 	{
 		"code": "NGN",
@@ -862,7 +962,8 @@
 		"symbol": "NGN",
 		"narrowSymbol": "₦",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "NG"
 	},
 	{
 		"code": "NIO",
@@ -871,7 +972,8 @@
 		"symbol": "NIO",
 		"narrowSymbol": "C$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "NI"
 	},
 	{
 		"code": "NOK",
@@ -880,7 +982,8 @@
 		"symbol": "NOK",
 		"narrowSymbol": "kr",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "NO"
 	},
 	{
 		"code": "NPR",
@@ -889,7 +992,8 @@
 		"symbol": "NPR",
 		"narrowSymbol": "Rs",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "NP"
 	},
 	{
 		"code": "NZD",
@@ -898,7 +1002,8 @@
 		"symbol": "NZ$",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "NZ"
 	},
 	{
 		"code": "OMR",
@@ -906,7 +1011,8 @@
 		"name": "Omani Rial",
 		"symbol": "OMR",
 		"digits": 3,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "OM"
 	},
 	{
 		"code": "PAB",
@@ -914,7 +1020,8 @@
 		"name": "Panamanian Balboa",
 		"symbol": "PAB",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "PA"
 	},
 	{
 		"code": "PEN",
@@ -922,7 +1029,8 @@
 		"name": "Peruvian Sol",
 		"symbol": "PEN",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "PE"
 	},
 	{
 		"code": "PGK",
@@ -930,7 +1038,8 @@
 		"name": "Papua New Guinean Kina",
 		"symbol": "PGK",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "PG"
 	},
 	{
 		"code": "PHP",
@@ -938,7 +1047,8 @@
 		"name": "Philippine Peso",
 		"symbol": "₱",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "PH"
 	},
 	{
 		"code": "PKR",
@@ -947,7 +1057,8 @@
 		"symbol": "PKR",
 		"narrowSymbol": "Rs",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "PK"
 	},
 	{
 		"code": "PLN",
@@ -956,7 +1067,8 @@
 		"symbol": "PLN",
 		"narrowSymbol": "zł",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "PL"
 	},
 	{
 		"code": "PYG",
@@ -965,7 +1077,8 @@
 		"symbol": "PYG",
 		"narrowSymbol": "₲",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "PY"
 	},
 	{
 		"code": "QAR",
@@ -973,7 +1086,8 @@
 		"name": "Qatari Riyal",
 		"symbol": "QAR",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "QA"
 	},
 	{
 		"code": "RON",
@@ -982,7 +1096,8 @@
 		"symbol": "RON",
 		"narrowSymbol": "lei",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "RO"
 	},
 	{
 		"code": "RSD",
@@ -990,7 +1105,8 @@
 		"name": "Serbian Dinar",
 		"symbol": "RSD",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "RS"
 	},
 	{
 		"code": "RUB",
@@ -999,7 +1115,8 @@
 		"symbol": "RUB",
 		"narrowSymbol": "₽",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "RU"
 	},
 	{
 		"code": "RWF",
@@ -1008,7 +1125,8 @@
 		"symbol": "RWF",
 		"narrowSymbol": "RF",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "RW"
 	},
 	{
 		"code": "SAR",
@@ -1016,7 +1134,8 @@
 		"name": "Saudi Riyal",
 		"symbol": "SAR",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SA"
 	},
 	{
 		"code": "SBD",
@@ -1025,7 +1144,8 @@
 		"symbol": "SBD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SB"
 	},
 	{
 		"code": "SCR",
@@ -1033,7 +1153,8 @@
 		"name": "Seychellois Rupee",
 		"symbol": "SCR",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SC"
 	},
 	{
 		"code": "SDG",
@@ -1041,7 +1162,8 @@
 		"name": "Sudanese Pound",
 		"symbol": "SDG",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SD"
 	},
 	{
 		"code": "SEK",
@@ -1050,7 +1172,8 @@
 		"symbol": "SEK",
 		"narrowSymbol": "kr",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SE"
 	},
 	{
 		"code": "SGD",
@@ -1059,7 +1182,8 @@
 		"symbol": "SGD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SG"
 	},
 	{
 		"code": "SHP",
@@ -1068,7 +1192,8 @@
 		"symbol": "SHP",
 		"narrowSymbol": "£",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SH"
 	},
 	{
 		"code": "SLE",
@@ -1076,7 +1201,8 @@
 		"name": "Sierra Leonean Leone",
 		"symbol": "SLE",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SL"
 	},
 	{
 		"code": "SOS",
@@ -1084,7 +1210,8 @@
 		"name": "Somali Shilling",
 		"symbol": "SOS",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SO"
 	},
 	{
 		"code": "SRD",
@@ -1093,7 +1220,8 @@
 		"symbol": "SRD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SR"
 	},
 	{
 		"code": "SSP",
@@ -1102,7 +1230,8 @@
 		"symbol": "SSP",
 		"narrowSymbol": "£",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SS"
 	},
 	{
 		"code": "STN",
@@ -1111,7 +1240,8 @@
 		"symbol": "STN",
 		"narrowSymbol": "Db",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "ST"
 	},
 	{
 		"code": "SVC",
@@ -1119,7 +1249,8 @@
 		"name": "Salvadoran Colón",
 		"symbol": "SVC",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SV"
 	},
 	{
 		"code": "SYP",
@@ -1128,7 +1259,8 @@
 		"symbol": "SYP",
 		"narrowSymbol": "£",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SY"
 	},
 	{
 		"code": "SZL",
@@ -1136,7 +1268,8 @@
 		"name": "Swazi Lilangeni",
 		"symbol": "SZL",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SZ"
 	},
 	{
 		"code": "THB",
@@ -1145,7 +1278,8 @@
 		"symbol": "THB",
 		"narrowSymbol": "฿",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "TH"
 	},
 	{
 		"code": "TJS",
@@ -1153,7 +1287,8 @@
 		"name": "Tajikistani Somoni",
 		"symbol": "TJS",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "TJ"
 	},
 	{
 		"code": "TMT",
@@ -1161,7 +1296,8 @@
 		"name": "Turkmenistani Manat",
 		"symbol": "TMT",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "TM"
 	},
 	{
 		"code": "TND",
@@ -1169,7 +1305,8 @@
 		"name": "Tunisian Dinar",
 		"symbol": "TND",
 		"digits": 3,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "TN"
 	},
 	{
 		"code": "TOP",
@@ -1178,7 +1315,8 @@
 		"symbol": "TOP",
 		"narrowSymbol": "T$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "TO"
 	},
 	{
 		"code": "TRY",
@@ -1187,7 +1325,8 @@
 		"symbol": "TRY",
 		"narrowSymbol": "₺",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "TR"
 	},
 	{
 		"code": "TTD",
@@ -1196,7 +1335,8 @@
 		"symbol": "TTD",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "TT"
 	},
 	{
 		"code": "TWD",
@@ -1205,7 +1345,8 @@
 		"symbol": "NT$",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "TW"
 	},
 	{
 		"code": "TZS",
@@ -1213,7 +1354,8 @@
 		"name": "Tanzanian Shilling",
 		"symbol": "TZS",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "TZ"
 	},
 	{
 		"code": "UAH",
@@ -1222,7 +1364,8 @@
 		"symbol": "UAH",
 		"narrowSymbol": "₴",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "UA"
 	},
 	{
 		"code": "UGX",
@@ -1230,7 +1373,8 @@
 		"name": "Ugandan Shilling",
 		"symbol": "UGX",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "UG"
 	},
 	{
 		"code": "USD",
@@ -1238,7 +1382,8 @@
 		"name": "US Dollar",
 		"symbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "US"
 	},
 	{
 		"code": "USN",
@@ -1246,7 +1391,8 @@
 		"name": "US Dollar (Next day)",
 		"symbol": "USN",
 		"digits": 2,
-		"type": "fund"
+		"type": "fund",
+		"main": "US"
 	},
 	{
 		"code": "UYI",
@@ -1254,7 +1400,8 @@
 		"name": "Uruguayan Peso (Indexed Units)",
 		"symbol": "UYI",
 		"digits": 0,
-		"type": "fund"
+		"type": "fund",
+		"main": "UY"
 	},
 	{
 		"code": "UYU",
@@ -1263,7 +1410,8 @@
 		"symbol": "UYU",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "UY"
 	},
 	{
 		"code": "UYW",
@@ -1271,7 +1419,8 @@
 		"name": "Uruguayan Nominal Wage Index Unit",
 		"symbol": "UYW",
 		"digits": 4,
-		"type": "fund"
+		"type": "fund",
+		"main": "UY"
 	},
 	{
 		"code": "UZS",
@@ -1279,7 +1428,8 @@
 		"name": "Uzbekistani Som",
 		"symbol": "UZS",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "UZ"
 	},
 	{
 		"code": "VED",
@@ -1287,7 +1437,8 @@
 		"name": "Bolívar Soberano",
 		"symbol": "VED",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "VE"
 	},
 	{
 		"code": "VES",
@@ -1295,7 +1446,8 @@
 		"name": "Venezuelan Bolívar",
 		"symbol": "VES",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "VE"
 	},
 	{
 		"code": "VND",
@@ -1303,7 +1455,8 @@
 		"name": "Vietnamese Dong",
 		"symbol": "₫",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "VN"
 	},
 	{
 		"code": "VUV",
@@ -1311,7 +1464,8 @@
 		"name": "Vanuatu Vatu",
 		"symbol": "VUV",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "VU"
 	},
 	{
 		"code": "WST",
@@ -1319,7 +1473,8 @@
 		"name": "Samoan Tala",
 		"symbol": "WST",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "WS"
 	},
 	{
 		"code": "XAD",
@@ -1335,7 +1490,8 @@
 		"name": "Central African CFA Franc",
 		"symbol": "FCFA",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "CM"
 	},
 	{
 		"code": "XAG",
@@ -1392,7 +1548,8 @@
 		"symbol": "EC$",
 		"narrowSymbol": "$",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "KN"
 	},
 	{
 		"code": "XCG",
@@ -1400,7 +1557,8 @@
 		"name": "Caribbean guilder",
 		"symbol": "Cg.",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "CW"
 	},
 	{
 		"code": "XDR",
@@ -1416,7 +1574,8 @@
 		"name": "West African CFA Franc",
 		"symbol": "F CFA",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "SN"
 	},
 	{
 		"code": "XPD",
@@ -1432,7 +1591,8 @@
 		"name": "CFP Franc",
 		"symbol": "CFPF",
 		"digits": 0,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "PF"
 	},
 	{
 		"code": "XPT",
@@ -1480,7 +1640,8 @@
 		"name": "Yemeni Rial",
 		"symbol": "YER",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "YE"
 	},
 	{
 		"code": "ZAR",
@@ -1489,7 +1650,8 @@
 		"symbol": "ZAR",
 		"narrowSymbol": "R",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "ZA"
 	},
 	{
 		"code": "ZMW",
@@ -1498,7 +1660,8 @@
 		"symbol": "ZMW",
 		"narrowSymbol": "ZK",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "ZM"
 	},
 	{
 		"code": "ZWG",
@@ -1506,6 +1669,7 @@
 		"name": "Zimbabwean Gold",
 		"symbol": "ZWG",
 		"digits": 2,
-		"type": "fiat"
+		"type": "fiat",
+		"main": "ZW"
 	}
 ]

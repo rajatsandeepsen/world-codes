@@ -2,7 +2,7 @@
  * Cross-code lookups. A country is the root: everything hangs off its alpha-2 code.
  * Importing this file loads every dataset, import the single-purpose modules if you only need one.
  */
-import type { CurrencyCode, LanguageCode, PhoneCode } from "./codes";
+import type { LanguageCode, PhoneCode } from "./codes";
 import { countries, getCountry } from "./countries";
 import { getCurrency } from "./currencies";
 import { groupBy, lazy } from "./internal/util";
@@ -95,10 +95,18 @@ const byOtherLanguage = /* @__PURE__ */ lazy(() =>
 );
 const byPhone = /* @__PURE__ */ lazy(() => groupBy(countries, (c) => c.phones));
 
-/** Countries that use a currency. `getCurrencyCountries("EUR")` -> DE, FR, ... */
+/**
+ * Countries that use a currency, the issuing country (`Currency.main`) first, the rest A-Z.
+ * `getCurrencyCountries("EUR")` -> DE, AD, AT, ... and `getCurrencyCountries("USD")` -> US, AS, EC, ...
+ * Use `[0]` when you need one flag for the currency.
+ */
 export function getCurrencyCountries(currency: string): Country[] {
-	const code = getCurrency(currency)?.code as CurrencyCode | undefined;
-	return code ? [...(byCurrency().get(code) ?? [])] : [];
+	const found = getCurrency(currency);
+	if (!found) return [];
+	const all = byCurrency().get(found.code) ?? [];
+	return [...all].sort(
+		(a, b) => Number(b.code === found.main) - Number(a.code === found.main),
+	);
 }
 
 /**

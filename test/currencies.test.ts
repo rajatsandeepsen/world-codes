@@ -9,6 +9,15 @@ import {
 } from "../src/currencies";
 
 describe("currencies", () => {
+	it("main is the issuing country, like Phone.main", () => {
+		assert.equal(getCurrency("INR").main, "IN");
+		assert.equal(getCurrency("USD").main, "US");
+		assert.equal(getCurrency("EUR").main, "DE");
+		assert.equal(getCurrency("XOF").main, "SN");
+		assert.equal(getCurrency("XAU").main, undefined, "gold has no country");
+		assert.equal(getCurrency("XXX").main, undefined);
+	});
+
 	it("lists", () => {
 		assert.ok(currencies.length > 150);
 		assert.equal(currencies.length, currencyCodes.length);
