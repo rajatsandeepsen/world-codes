@@ -2070,7 +2070,15 @@
 		"currencies": ["MAD"],
 		"phones": ["212"],
 		"languages": ["ar", "fr", "tzm"],
-		"otherLanguages": ["ary", "zgh", "en", "shi", "shi-Latn", "rif", "rif-Tfng"]
+		"otherLanguages": [
+			"ary",
+			"zgh",
+			"en",
+			"shi",
+			"shi-Latn",
+			"rif",
+			"rif-Tfng"
+		]
 	},
 	{
 		"code": "MC",
@@ -2468,7 +2476,16 @@
 		"currencies": ["NGN"],
 		"phones": ["234"],
 		"languages": ["en", "yo"],
-		"otherLanguages": ["pcm", "ha", "ig", "fuv", "tiv", "efi", "ibb", "ha-Arab"]
+		"otherLanguages": [
+			"pcm",
+			"ha",
+			"ig",
+			"fuv",
+			"tiv",
+			"efi",
+			"ibb",
+			"ha-Arab"
+		]
 	},
 	{
 		"code": "NI",
@@ -2703,7 +2720,16 @@
 		"currencies": ["PKR"],
 		"phones": ["92"],
 		"languages": ["ur", "en"],
-		"otherLanguages": ["pa-Arab", "lah", "ps", "sd", "skr", "bal", "hno", "brh"]
+		"otherLanguages": [
+			"pa-Arab",
+			"lah",
+			"ps",
+			"sd",
+			"skr",
+			"bal",
+			"hno",
+			"brh"
+		]
 	},
 	{
 		"code": "PL",
@@ -3452,7 +3478,16 @@
 		"currencies": ["TZS"],
 		"phones": ["255"],
 		"languages": ["sw", "en"],
-		"otherLanguages": ["suk", "nym", "kde", "bez", "ksb", "mas", "mgy", "asa"]
+		"otherLanguages": [
+			"suk",
+			"nym",
+			"kde",
+			"bez",
+			"ksb",
+			"mas",
+			"mgy",
+			"asa"
+		]
 	},
 	{
 		"code": "UA",

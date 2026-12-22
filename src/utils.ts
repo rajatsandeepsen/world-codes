@@ -40,7 +40,9 @@ export const isFlagEmoji = (value: unknown): value is string =>
  */
 export function normalizeE164(input: string): string | undefined {
 	const trimmed = input.trim();
-	const prefixed = trimmed.startsWith("00") ? `+${trimmed.slice(2)}` : trimmed;
+	const prefixed = trimmed.startsWith("00")
+		? `+${trimmed.slice(2)}`
+		: trimmed;
 	if (!prefixed.startsWith("+")) return undefined;
 	const cleaned = `+${prefixed.replace(/\D/g, "")}`;
 	return e164Regex.test(cleaned) ? cleaned : undefined;
@@ -55,7 +57,10 @@ export function countryToFlag(code: string): string | undefined {
 	const upper = code.toUpperCase();
 	if (!alpha2Regex.test(upper)) return undefined;
 	return String.fromCodePoint(
-		...Array.from(upper, (c) => REGIONAL_INDICATOR_A + c.charCodeAt(0) - 65),
+		...Array.from(
+			upper,
+			(c) => REGIONAL_INDICATOR_A + c.charCodeAt(0) - 65,
+		),
 	);
 }
 
@@ -80,7 +85,8 @@ const title = (s: string) => s[0].toUpperCase() + s.slice(1).toLowerCase();
  */
 export function parseLocale(tag: string): ParsedLocale | undefined {
 	const normalized = tag.trim().replace(/_/g, "-");
-	if (!bcp47Regex.test(normalized) || /^x-/i.test(normalized)) return undefined;
+	if (!bcp47Regex.test(normalized) || /^x-/i.test(normalized))
+		return undefined;
 	const [language, ...rest] = normalized.split("-");
 	const result: ParsedLocale = { language: language.toLowerCase() };
 	for (const part of rest) {
@@ -88,7 +94,11 @@ export function parseLocale(tag: string): ParsedLocale | undefined {
 			result.script = title(part);
 		} else if (/^(?:[a-z]{2}|\d{3})$/i.test(part) && !result.region) {
 			result.region = part.toUpperCase();
-		} else if (/^[a-z]{3}$/i.test(part) && !result.script && !result.region) {
+		} else if (
+			/^[a-z]{3}$/i.test(part) &&
+			!result.script &&
+			!result.region
+		) {
 			// extlang: keep the primary language only
 		} else break;
 	}

@@ -20,7 +20,7 @@ Today the JS ecosystem has a package per code type (countries here, currencies t
 | Dataset    | Standard   | File                   | Records |
 | ---------- | ---------- | ---------------------- | ------- |
 | Countries  | ISO 3166-1 | `data/countries.json`  | 249     |
-| Currencies | ISO 4217   | `data/currencies.json` | 177     |
+| Currencies | ISO 4217   | `data/currencies.json` | 178     |
 | Phones     | E.164      | `data/phones.json`     | 204     |
 | Languages  | BCP 47     | `data/languages.json`  | 513     |
 
@@ -31,11 +31,11 @@ Later (not started): see [Ideas](#ideas-not-started).
 1. **`data/*.json` is the single source of truth.** Code reads it, never duplicates it. Fix wrong data by editing the JSON (then `bun run generate`), not by patching in `src/`.
 2. **Country alpha-2 is the root.** Relations are stored on the country (`currencies`, `phones`, `languages`, `otherLanguages`). Reverse lookups (currency -> countries, ...) are derived at runtime, never stored twice.
 3. **Tree-shakability is a feature, protect it.**
-   - No work at module load. Build indexes lazily with `lazy()` from `src/internal/util.ts`.
-   - Any module-level call must be annotated `/* @__PURE__ */` (see `countryCodes`).
-   - `package.json` has `"sideEffects": false`. Keep it true.
-   - A module imports only its own JSON. Only `relations.ts` and `search.ts` may import several datasets.
-   - `test/treeshake.test.ts` bundles single imports and asserts which data lands in the output. Do not weaken it.
+    - No work at module load. Build indexes lazily with `lazy()` from `src/internal/util.ts`.
+    - Any module-level call must be annotated `/* @__PURE__ */` (see `countryCodes`).
+    - `package.json` has `"sideEffects": false`. Keep it true.
+    - A module imports only its own JSON. Only `relations.ts` and `search.ts` may import several datasets.
+    - `test/treeshake.test.ts` bundles single imports and asserts which data lands in the output. Do not weaken it.
 4. **Strict types.** Codes are generated string-literal unions in `src/codes.ts`. Lookups use overloads: a known literal returns the record, any other `string` returns `Record | undefined`. No `any`, no public `string` where a code union exists.
 5. **No global types in public API.** `global.d.ts` (`Prettify`) is not shipped; do not reference it from exported types.
 6. **Zero runtime deps, minimal dev deps.** Do not add data libraries to `package.json`, not even as `devDependencies`. The data is already extracted; see [Data sources](#data-sources) for where it came from.
@@ -45,6 +45,8 @@ Later (not started): see [Ideas](#ideas-not-started).
 ```
 data/                 JSON, source of truth, published as-is (world-codes/data/*.json)
 scripts/codegen.ts    data/*.json -> src/codes.ts (literal unions)
+scripts/refresh.ts    read-only drift check: data/ vs latest upstream sources (no deps)
+.github/workflows/    stage.yml: stages the npm package for approval
 src/codes.ts          GENERATED. never edit
 src/type.ts           public interfaces (Country, Currency, Language, Phone, ...)
 src/countries.ts      countries, countryCodes, getCountry, searchCountries, isCountryCode, toAlpha2/3, toNumeric
@@ -87,6 +89,7 @@ bun run test           # bun test
 bun run lint           # biome check .
 bun run build          # tsdown -> dist/
 bun run generate       # data/*.json -> src/codes.ts
+bun run data:check     # compare data/ with the latest upstream sources (exit 1 = drift)
 ```
 
 `prepublishOnly` runs check + test + build.
@@ -98,6 +101,24 @@ bun run generate       # data/*.json -> src/codes.ts
 3. `bun run check && bun run test`.
 
 `data.test.ts` enforces: uniqueness, sort order, code formats, every cross-reference resolves, flags derive from codes, phone codes are prefix-free, `dial === "+" + code`.
+
+## Keeping data fresh
+
+`bun run data:check` fetches the latest upstream data and prints what differs from `data/`. It never writes. Run it before a release and whenever ISO / CLDR announce a change, then fix `data/*.json` by hand and `bun run generate`.
+
+| Dataset      | Compared against                                                                             |
+| ------------ | -------------------------------------------------------------------------------------------- |
+| `countries`  | Wikidata SPARQL: ISO 3166-1 alpha-2 / alpha-3 / numeric (there is no free official ISO feed) |
+| `currencies` | SIX Group list-one.xml (the ISO 4217 maintenance agency): codes, numeric, minor units        |
+| `languages`  | IANA Language Subtag Registry: every code must exist and not be deprecated                   |
+| `phones`     | libphonenumber `PhoneNumberMetadata.xml`: calling codes and main country                     |
+| `cldr`       | Unicode CLDR JSON: country currencies (tender dates) and country languages                   |
+
+Exit code 0 = in sync, 1 = drift, 2 = a source could not be fetched. `--only=currencies,cldr` limits the run. Names, symbols and native names are not checked; those come from CLDR / `Intl` and are reviewed by hand.
+
+## Releasing
+
+`.github/workflows/stage.yml` runs on a push to `main` that changes `package.json` (bump `version`), or manually. It lints, type-checks, tests, builds, then runs `npm stage publish`, which uploads the tarball **without** publishing it. A maintainer approves it on npmjs.com (or `npm stage approve <id>`), which is where 2FA happens. It skips versions already on npm. Auth is npm trusted publishing (OIDC, `id-token: write`): link this repo and workflow to the package in npm settings once.
 
 ## Adding a new code type (the pattern)
 
@@ -146,7 +167,8 @@ Keep every source permissively licensed (MIT / Unicode / CC0 / public domain).
 - Kosovo (`XK`) as an opt-in extra.
 - Currency <-> locale-aware formatting helpers.
 - JSON Schema files for `data/*.json`.
-- Keep data fresh: currencies, tender dates and languages change. To refresh, `npm i` the sources below into a temp directory (never into this repo), diff against `data/`, and apply by hand.
+- Scheduled CI: run `bun run data:check` monthly and open an issue when it exits 1.
+- Extend `data:check` to cover names / symbols / native names (CLDR JSON `main/en`).
 
 ## Known loose ends
 

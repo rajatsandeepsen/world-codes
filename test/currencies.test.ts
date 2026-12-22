@@ -31,7 +31,11 @@ describe("currencies", () => {
 		assert.equal(getCurrency("CAD").narrowSymbol, "$");
 		assert.equal(getCurrency("EUR").symbol, "€");
 		assert.equal(getCurrency("JPY").symbol, "¥");
-		assert.equal(getCurrency("KWD").symbol, "KWD", "falls back to the code");
+		assert.equal(
+			getCurrency("KWD").symbol,
+			"KWD",
+			"falls back to the code",
+		);
 	});
 
 	it("minor units", () => {

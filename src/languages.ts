@@ -36,7 +36,8 @@ export function getLanguage(code: string | null | undefined) {
 	if (!parsed) return undefined;
 	const { language, script } = parsed;
 	return (
-		(script && index().get(`${language}-${script}`)) || index().get(language)
+		(script && index().get(`${language}-${script}`)) ||
+		index().get(language)
 	);
 }
 

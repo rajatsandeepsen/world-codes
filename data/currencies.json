@@ -1322,6 +1322,14 @@
 		"type": "fiat"
 	},
 	{
+		"code": "XAD",
+		"numeric": "396",
+		"name": "Arab Accounting Dinar",
+		"symbol": "XAD",
+		"digits": 2,
+		"type": "fund"
+	},
+	{
 		"code": "XAF",
 		"numeric": "950",
 		"name": "Central African CFA Franc",

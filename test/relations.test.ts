@@ -135,9 +135,9 @@ describe("round trips", () => {
 			}
 			for (const lang of d.languages) {
 				assert.ok(
-					codes(getLanguageCountries(lang.code, { primary: true })).includes(
-						code,
-					),
+					codes(
+						getLanguageCountries(lang.code, { primary: true }),
+					).includes(code),
 					`${code}/${lang.code}`,
 				);
 			}

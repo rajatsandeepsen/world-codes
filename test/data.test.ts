@@ -61,7 +61,8 @@ describe("data/countries.json", () => {
 			currencies.filter((c) => c.type === "fiat").map((c) => c.code),
 		);
 		for (const c of countries) {
-			for (const x of c.currencies) assert.ok(fiat.has(x), `${c.code} -> ${x}`);
+			for (const x of c.currencies)
+				assert.ok(fiat.has(x), `${c.code} -> ${x}`);
 		}
 	});
 
@@ -116,7 +117,9 @@ describe("data/languages.json", () => {
 	});
 
 	it("has the right text direction", () => {
-		const dir = Object.fromEntries(languages.map((l) => [l.code, l.direction]));
+		const dir = Object.fromEntries(
+			languages.map((l) => [l.code, l.direction]),
+		);
 		for (const rtl of ["ar", "he", "fa", "ur"])
 			assert.equal(dir[rtl], "rtl", rtl);
 		for (const ltr of ["en", "hi", "zh", "ja"])
@@ -145,7 +148,8 @@ describe("data/phones.json", () => {
 		const codes = phones.map((p) => p.code);
 		for (const a of codes) {
 			for (const b of codes) {
-				if (a !== b) assert.ok(!b.startsWith(a), `+${a} is a prefix of +${b}`);
+				if (a !== b)
+					assert.ok(!b.startsWith(a), `+${a} is a prefix of +${b}`);
 			}
 		}
 	});

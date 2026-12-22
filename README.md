@@ -14,7 +14,7 @@ Country, currency, phone and language codes with names, flags and cross-lookups.
 | Dataset    | Standard            | Records |
 | ---------- | ------------------- | ------- |
 | Countries  | ISO 3166-1          | 249     |
-| Currencies | ISO 4217            | 177     |
+| Currencies | ISO 4217            | 178     |
 | Phones     | E.164 calling codes | 204     |
 | Languages  | IETF BCP 47         | 513     |
 

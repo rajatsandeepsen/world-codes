@@ -61,6 +61,10 @@ describe("phones", () => {
 		assert.equal(parsePhone("+0123456"), undefined);
 		assert.equal(parsePhone("+"), undefined);
 		assert.equal(parsePhone(""), undefined);
-		assert.equal(parsePhone("+1234567890123456"), undefined, "over 15 digits");
+		assert.equal(
+			parsePhone("+1234567890123456"),
+			undefined,
+			"over 15 digits",
+		);
 	});
 });

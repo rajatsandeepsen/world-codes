@@ -40,7 +40,8 @@ describe("tree shaking", () => {
 			`import { isE164 } from "${src}"; console.log(isE164("+1"))`,
 		);
 		assert.ok(js.length < 1000, `${js.length} bytes`);
-		for (const [name, test] of Object.entries(has)) assert.ok(!test(js), name);
+		for (const [name, test] of Object.entries(has))
+			assert.ok(!test(js), name);
 	});
 
 	it("getCountry loads countries only", async () => {
@@ -72,7 +73,9 @@ describe("tree shaking", () => {
 			`import { getPhone } from "${src}"; console.log(getPhone("91"))`,
 		);
 		assert.ok(has.phones(js));
-		assert.ok(!has.countries(js) && !has.currencies(js) && !has.languages(js));
+		assert.ok(
+			!has.countries(js) && !has.currencies(js) && !has.languages(js),
+		);
 	});
 
 	it("unused search / relations code is dropped", async () => {

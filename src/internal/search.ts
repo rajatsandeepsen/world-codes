@@ -29,7 +29,9 @@ export function rank<T>(
 					? 100
 					: value.startsWith(q)
 						? 80
-						: value.split(WORD_SPLIT).some((word) => word.startsWith(q))
+						: value
+									.split(WORD_SPLIT)
+									.some((word) => word.startsWith(q))
 							? 60
 							: value.includes(q)
 								? 40

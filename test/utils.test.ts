@@ -29,9 +29,13 @@ describe("regex", () => {
 		assert.ok(
 			countryNumericRegex.test("356") && !countryNumericRegex.test("35"),
 		);
-		assert.ok(currencyCodeRegex.test("INR") && !currencyCodeRegex.test("inr"));
+		assert.ok(
+			currencyCodeRegex.test("INR") && !currencyCodeRegex.test("inr"),
+		);
 		assert.ok(callingCodeRegex.test("91") && callingCodeRegex.test("+1"));
-		assert.ok(!callingCodeRegex.test("0") && !callingCodeRegex.test("1234"));
+		assert.ok(
+			!callingCodeRegex.test("0") && !callingCodeRegex.test("1234"),
+		);
 	});
 
 	it("E.164", () => {
@@ -115,7 +119,9 @@ describe("flag", () => {
 		assert.equal(flagToCountry("🇮🇳"), "IN");
 		assert.equal(flagToCountry("🏳️"), undefined);
 		assert.equal(flagToCountry("IN"), undefined);
-		assert.ok(isFlagEmoji("🇮🇳") && !isFlagEmoji("IN") && !isFlagEmoji("🇮🇳🇮🇳"));
+		assert.ok(
+			isFlagEmoji("🇮🇳") && !isFlagEmoji("IN") && !isFlagEmoji("🇮🇳🇮🇳"),
+		);
 	});
 });
 
@@ -138,13 +144,19 @@ describe("normalizeE164", () => {
 describe("locale", () => {
 	it("parseLocale", () => {
 		assert.deepEqual(parseLocale("en"), { language: "en" });
-		assert.deepEqual(parseLocale("en-us"), { language: "en", region: "US" });
+		assert.deepEqual(parseLocale("en-us"), {
+			language: "en",
+			region: "US",
+		});
 		assert.deepEqual(parseLocale("zh_hant_tw"), {
 			language: "zh",
 			script: "Hant",
 			region: "TW",
 		});
-		assert.deepEqual(parseLocale("es-419"), { language: "es", region: "419" });
+		assert.deepEqual(parseLocale("es-419"), {
+			language: "es",
+			region: "419",
+		});
 		assert.deepEqual(parseLocale("sr-Latn"), {
 			language: "sr",
 			script: "Latn",
