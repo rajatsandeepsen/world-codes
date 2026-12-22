@@ -15,6 +15,11 @@ describe("search (all datasets)", () => {
 		assert.deepEqual(r.languages, []);
 	});
 
+	it("finds a TLD", () => {
+		assert.equal(search(".in").tlds[0].code, "in");
+		assert.equal(search("gb").tlds[0].code, "uk");
+	});
+
 	it("one query hits several datasets", () => {
 		const r = search("dollar", { limit: 5 });
 		assert.equal(r.currencies.length, 5);
@@ -29,6 +34,7 @@ describe("search (all datasets)", () => {
 			currencies: [],
 			languages: [],
 			phones: [],
+			tlds: [],
 		});
 	});
 });

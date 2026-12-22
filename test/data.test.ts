@@ -1,10 +1,12 @@
 import { strict as assert } from "node:assert";
 import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
+import { domainToASCII, domainToUnicode } from "node:url";
 import countries from "../data/countries.json";
 import currencies from "../data/currencies.json";
 import languages from "../data/languages.json";
 import phones from "../data/phones.json";
+import tlds from "../data/tlds.json";
 import { renderCodes } from "../scripts/codegen";
 
 const unique = (values: string[]) => new Set(values).size === values.length;
@@ -163,6 +165,46 @@ describe("data/phones.json", () => {
 				`+${p.code} main ${p.main} does not use it`,
 			);
 		}
+	});
+});
+
+describe("data/tlds.json", () => {
+	const countryCodes = new Set(countries.map((c) => c.code));
+
+	it("is sorted, unique and well-formed", () => {
+		const codes = tlds.map((t) => t.code);
+		assert.ok(unique(codes));
+		assert.ok(sorted(codes));
+		assert.ok(unique(tlds.map((t) => t.domain)));
+		for (const t of tlds) {
+			assert.match(t.code, /^([a-z]{2}|xn--[a-z\d-]+)$/, t.code);
+			assert.ok(countryCodes.has(t.country), t.code);
+			assert.equal(t.idn, t.code.startsWith("xn--"), t.code);
+		}
+	});
+
+	it("domain is the Unicode form of code", () => {
+		for (const t of tlds) {
+			assert.ok(t.domain.startsWith("."), t.code);
+			assert.equal(t.domain, `.${domainToUnicode(t.code)}`, t.code);
+			assert.equal(domainToASCII(t.domain.slice(1)), t.code, t.code);
+		}
+	});
+
+	it("an ASCII TLD is its country's alpha-2, except .uk", () => {
+		for (const t of tlds.filter((x) => !x.idn)) {
+			const expected = t.code === "uk" ? "GB" : t.code.toUpperCase();
+			assert.equal(t.country, expected, t.code);
+		}
+	});
+
+	it("only five countries have no TLD (never delegated by IANA)", () => {
+		const have = new Set(tlds.map((t) => t.country));
+		const none = countries.filter((c) => !have.has(c.code));
+		assert.deepEqual(
+			none.map((c) => c.code),
+			["BL", "BQ", "EH", "MF", "UM"],
+		);
 	});
 });
 

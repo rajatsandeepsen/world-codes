@@ -1,0 +1,1820 @@
+[
+	{
+		"code": "ad",
+		"domain": ".ad",
+		"country": "AD",
+		"idn": false
+	},
+	{
+		"code": "ae",
+		"domain": ".ae",
+		"country": "AE",
+		"idn": false
+	},
+	{
+		"code": "af",
+		"domain": ".af",
+		"country": "AF",
+		"idn": false
+	},
+	{
+		"code": "ag",
+		"domain": ".ag",
+		"country": "AG",
+		"idn": false
+	},
+	{
+		"code": "ai",
+		"domain": ".ai",
+		"country": "AI",
+		"idn": false
+	},
+	{
+		"code": "al",
+		"domain": ".al",
+		"country": "AL",
+		"idn": false
+	},
+	{
+		"code": "am",
+		"domain": ".am",
+		"country": "AM",
+		"idn": false
+	},
+	{
+		"code": "ao",
+		"domain": ".ao",
+		"country": "AO",
+		"idn": false
+	},
+	{
+		"code": "aq",
+		"domain": ".aq",
+		"country": "AQ",
+		"idn": false
+	},
+	{
+		"code": "ar",
+		"domain": ".ar",
+		"country": "AR",
+		"idn": false
+	},
+	{
+		"code": "as",
+		"domain": ".as",
+		"country": "AS",
+		"idn": false
+	},
+	{
+		"code": "at",
+		"domain": ".at",
+		"country": "AT",
+		"idn": false
+	},
+	{
+		"code": "au",
+		"domain": ".au",
+		"country": "AU",
+		"idn": false
+	},
+	{
+		"code": "aw",
+		"domain": ".aw",
+		"country": "AW",
+		"idn": false
+	},
+	{
+		"code": "ax",
+		"domain": ".ax",
+		"country": "AX",
+		"idn": false
+	},
+	{
+		"code": "az",
+		"domain": ".az",
+		"country": "AZ",
+		"idn": false
+	},
+	{
+		"code": "ba",
+		"domain": ".ba",
+		"country": "BA",
+		"idn": false
+	},
+	{
+		"code": "bb",
+		"domain": ".bb",
+		"country": "BB",
+		"idn": false
+	},
+	{
+		"code": "bd",
+		"domain": ".bd",
+		"country": "BD",
+		"idn": false
+	},
+	{
+		"code": "be",
+		"domain": ".be",
+		"country": "BE",
+		"idn": false
+	},
+	{
+		"code": "bf",
+		"domain": ".bf",
+		"country": "BF",
+		"idn": false
+	},
+	{
+		"code": "bg",
+		"domain": ".bg",
+		"country": "BG",
+		"idn": false
+	},
+	{
+		"code": "bh",
+		"domain": ".bh",
+		"country": "BH",
+		"idn": false
+	},
+	{
+		"code": "bi",
+		"domain": ".bi",
+		"country": "BI",
+		"idn": false
+	},
+	{
+		"code": "bj",
+		"domain": ".bj",
+		"country": "BJ",
+		"idn": false
+	},
+	{
+		"code": "bm",
+		"domain": ".bm",
+		"country": "BM",
+		"idn": false
+	},
+	{
+		"code": "bn",
+		"domain": ".bn",
+		"country": "BN",
+		"idn": false
+	},
+	{
+		"code": "bo",
+		"domain": ".bo",
+		"country": "BO",
+		"idn": false
+	},
+	{
+		"code": "br",
+		"domain": ".br",
+		"country": "BR",
+		"idn": false
+	},
+	{
+		"code": "bs",
+		"domain": ".bs",
+		"country": "BS",
+		"idn": false
+	},
+	{
+		"code": "bt",
+		"domain": ".bt",
+		"country": "BT",
+		"idn": false
+	},
+	{
+		"code": "bv",
+		"domain": ".bv",
+		"country": "BV",
+		"idn": false
+	},
+	{
+		"code": "bw",
+		"domain": ".bw",
+		"country": "BW",
+		"idn": false
+	},
+	{
+		"code": "by",
+		"domain": ".by",
+		"country": "BY",
+		"idn": false
+	},
+	{
+		"code": "bz",
+		"domain": ".bz",
+		"country": "BZ",
+		"idn": false
+	},
+	{
+		"code": "ca",
+		"domain": ".ca",
+		"country": "CA",
+		"idn": false
+	},
+	{
+		"code": "cc",
+		"domain": ".cc",
+		"country": "CC",
+		"idn": false
+	},
+	{
+		"code": "cd",
+		"domain": ".cd",
+		"country": "CD",
+		"idn": false
+	},
+	{
+		"code": "cf",
+		"domain": ".cf",
+		"country": "CF",
+		"idn": false
+	},
+	{
+		"code": "cg",
+		"domain": ".cg",
+		"country": "CG",
+		"idn": false
+	},
+	{
+		"code": "ch",
+		"domain": ".ch",
+		"country": "CH",
+		"idn": false
+	},
+	{
+		"code": "ci",
+		"domain": ".ci",
+		"country": "CI",
+		"idn": false
+	},
+	{
+		"code": "ck",
+		"domain": ".ck",
+		"country": "CK",
+		"idn": false
+	},
+	{
+		"code": "cl",
+		"domain": ".cl",
+		"country": "CL",
+		"idn": false
+	},
+	{
+		"code": "cm",
+		"domain": ".cm",
+		"country": "CM",
+		"idn": false
+	},
+	{
+		"code": "cn",
+		"domain": ".cn",
+		"country": "CN",
+		"idn": false
+	},
+	{
+		"code": "co",
+		"domain": ".co",
+		"country": "CO",
+		"idn": false
+	},
+	{
+		"code": "cr",
+		"domain": ".cr",
+		"country": "CR",
+		"idn": false
+	},
+	{
+		"code": "cu",
+		"domain": ".cu",
+		"country": "CU",
+		"idn": false
+	},
+	{
+		"code": "cv",
+		"domain": ".cv",
+		"country": "CV",
+		"idn": false
+	},
+	{
+		"code": "cw",
+		"domain": ".cw",
+		"country": "CW",
+		"idn": false
+	},
+	{
+		"code": "cx",
+		"domain": ".cx",
+		"country": "CX",
+		"idn": false
+	},
+	{
+		"code": "cy",
+		"domain": ".cy",
+		"country": "CY",
+		"idn": false
+	},
+	{
+		"code": "cz",
+		"domain": ".cz",
+		"country": "CZ",
+		"idn": false
+	},
+	{
+		"code": "de",
+		"domain": ".de",
+		"country": "DE",
+		"idn": false
+	},
+	{
+		"code": "dj",
+		"domain": ".dj",
+		"country": "DJ",
+		"idn": false
+	},
+	{
+		"code": "dk",
+		"domain": ".dk",
+		"country": "DK",
+		"idn": false
+	},
+	{
+		"code": "dm",
+		"domain": ".dm",
+		"country": "DM",
+		"idn": false
+	},
+	{
+		"code": "do",
+		"domain": ".do",
+		"country": "DO",
+		"idn": false
+	},
+	{
+		"code": "dz",
+		"domain": ".dz",
+		"country": "DZ",
+		"idn": false
+	},
+	{
+		"code": "ec",
+		"domain": ".ec",
+		"country": "EC",
+		"idn": false
+	},
+	{
+		"code": "ee",
+		"domain": ".ee",
+		"country": "EE",
+		"idn": false
+	},
+	{
+		"code": "eg",
+		"domain": ".eg",
+		"country": "EG",
+		"idn": false
+	},
+	{
+		"code": "er",
+		"domain": ".er",
+		"country": "ER",
+		"idn": false
+	},
+	{
+		"code": "es",
+		"domain": ".es",
+		"country": "ES",
+		"idn": false
+	},
+	{
+		"code": "et",
+		"domain": ".et",
+		"country": "ET",
+		"idn": false
+	},
+	{
+		"code": "fi",
+		"domain": ".fi",
+		"country": "FI",
+		"idn": false
+	},
+	{
+		"code": "fj",
+		"domain": ".fj",
+		"country": "FJ",
+		"idn": false
+	},
+	{
+		"code": "fk",
+		"domain": ".fk",
+		"country": "FK",
+		"idn": false
+	},
+	{
+		"code": "fm",
+		"domain": ".fm",
+		"country": "FM",
+		"idn": false
+	},
+	{
+		"code": "fo",
+		"domain": ".fo",
+		"country": "FO",
+		"idn": false
+	},
+	{
+		"code": "fr",
+		"domain": ".fr",
+		"country": "FR",
+		"idn": false
+	},
+	{
+		"code": "ga",
+		"domain": ".ga",
+		"country": "GA",
+		"idn": false
+	},
+	{
+		"code": "gd",
+		"domain": ".gd",
+		"country": "GD",
+		"idn": false
+	},
+	{
+		"code": "ge",
+		"domain": ".ge",
+		"country": "GE",
+		"idn": false
+	},
+	{
+		"code": "gf",
+		"domain": ".gf",
+		"country": "GF",
+		"idn": false
+	},
+	{
+		"code": "gg",
+		"domain": ".gg",
+		"country": "GG",
+		"idn": false
+	},
+	{
+		"code": "gh",
+		"domain": ".gh",
+		"country": "GH",
+		"idn": false
+	},
+	{
+		"code": "gi",
+		"domain": ".gi",
+		"country": "GI",
+		"idn": false
+	},
+	{
+		"code": "gl",
+		"domain": ".gl",
+		"country": "GL",
+		"idn": false
+	},
+	{
+		"code": "gm",
+		"domain": ".gm",
+		"country": "GM",
+		"idn": false
+	},
+	{
+		"code": "gn",
+		"domain": ".gn",
+		"country": "GN",
+		"idn": false
+	},
+	{
+		"code": "gp",
+		"domain": ".gp",
+		"country": "GP",
+		"idn": false
+	},
+	{
+		"code": "gq",
+		"domain": ".gq",
+		"country": "GQ",
+		"idn": false
+	},
+	{
+		"code": "gr",
+		"domain": ".gr",
+		"country": "GR",
+		"idn": false
+	},
+	{
+		"code": "gs",
+		"domain": ".gs",
+		"country": "GS",
+		"idn": false
+	},
+	{
+		"code": "gt",
+		"domain": ".gt",
+		"country": "GT",
+		"idn": false
+	},
+	{
+		"code": "gu",
+		"domain": ".gu",
+		"country": "GU",
+		"idn": false
+	},
+	{
+		"code": "gw",
+		"domain": ".gw",
+		"country": "GW",
+		"idn": false
+	},
+	{
+		"code": "gy",
+		"domain": ".gy",
+		"country": "GY",
+		"idn": false
+	},
+	{
+		"code": "hk",
+		"domain": ".hk",
+		"country": "HK",
+		"idn": false
+	},
+	{
+		"code": "hm",
+		"domain": ".hm",
+		"country": "HM",
+		"idn": false
+	},
+	{
+		"code": "hn",
+		"domain": ".hn",
+		"country": "HN",
+		"idn": false
+	},
+	{
+		"code": "hr",
+		"domain": ".hr",
+		"country": "HR",
+		"idn": false
+	},
+	{
+		"code": "ht",
+		"domain": ".ht",
+		"country": "HT",
+		"idn": false
+	},
+	{
+		"code": "hu",
+		"domain": ".hu",
+		"country": "HU",
+		"idn": false
+	},
+	{
+		"code": "id",
+		"domain": ".id",
+		"country": "ID",
+		"idn": false
+	},
+	{
+		"code": "ie",
+		"domain": ".ie",
+		"country": "IE",
+		"idn": false
+	},
+	{
+		"code": "il",
+		"domain": ".il",
+		"country": "IL",
+		"idn": false
+	},
+	{
+		"code": "im",
+		"domain": ".im",
+		"country": "IM",
+		"idn": false
+	},
+	{
+		"code": "in",
+		"domain": ".in",
+		"country": "IN",
+		"idn": false
+	},
+	{
+		"code": "io",
+		"domain": ".io",
+		"country": "IO",
+		"idn": false
+	},
+	{
+		"code": "iq",
+		"domain": ".iq",
+		"country": "IQ",
+		"idn": false
+	},
+	{
+		"code": "ir",
+		"domain": ".ir",
+		"country": "IR",
+		"idn": false
+	},
+	{
+		"code": "is",
+		"domain": ".is",
+		"country": "IS",
+		"idn": false
+	},
+	{
+		"code": "it",
+		"domain": ".it",
+		"country": "IT",
+		"idn": false
+	},
+	{
+		"code": "je",
+		"domain": ".je",
+		"country": "JE",
+		"idn": false
+	},
+	{
+		"code": "jm",
+		"domain": ".jm",
+		"country": "JM",
+		"idn": false
+	},
+	{
+		"code": "jo",
+		"domain": ".jo",
+		"country": "JO",
+		"idn": false
+	},
+	{
+		"code": "jp",
+		"domain": ".jp",
+		"country": "JP",
+		"idn": false
+	},
+	{
+		"code": "ke",
+		"domain": ".ke",
+		"country": "KE",
+		"idn": false
+	},
+	{
+		"code": "kg",
+		"domain": ".kg",
+		"country": "KG",
+		"idn": false
+	},
+	{
+		"code": "kh",
+		"domain": ".kh",
+		"country": "KH",
+		"idn": false
+	},
+	{
+		"code": "ki",
+		"domain": ".ki",
+		"country": "KI",
+		"idn": false
+	},
+	{
+		"code": "km",
+		"domain": ".km",
+		"country": "KM",
+		"idn": false
+	},
+	{
+		"code": "kn",
+		"domain": ".kn",
+		"country": "KN",
+		"idn": false
+	},
+	{
+		"code": "kp",
+		"domain": ".kp",
+		"country": "KP",
+		"idn": false
+	},
+	{
+		"code": "kr",
+		"domain": ".kr",
+		"country": "KR",
+		"idn": false
+	},
+	{
+		"code": "kw",
+		"domain": ".kw",
+		"country": "KW",
+		"idn": false
+	},
+	{
+		"code": "ky",
+		"domain": ".ky",
+		"country": "KY",
+		"idn": false
+	},
+	{
+		"code": "kz",
+		"domain": ".kz",
+		"country": "KZ",
+		"idn": false
+	},
+	{
+		"code": "la",
+		"domain": ".la",
+		"country": "LA",
+		"idn": false
+	},
+	{
+		"code": "lb",
+		"domain": ".lb",
+		"country": "LB",
+		"idn": false
+	},
+	{
+		"code": "lc",
+		"domain": ".lc",
+		"country": "LC",
+		"idn": false
+	},
+	{
+		"code": "li",
+		"domain": ".li",
+		"country": "LI",
+		"idn": false
+	},
+	{
+		"code": "lk",
+		"domain": ".lk",
+		"country": "LK",
+		"idn": false
+	},
+	{
+		"code": "lr",
+		"domain": ".lr",
+		"country": "LR",
+		"idn": false
+	},
+	{
+		"code": "ls",
+		"domain": ".ls",
+		"country": "LS",
+		"idn": false
+	},
+	{
+		"code": "lt",
+		"domain": ".lt",
+		"country": "LT",
+		"idn": false
+	},
+	{
+		"code": "lu",
+		"domain": ".lu",
+		"country": "LU",
+		"idn": false
+	},
+	{
+		"code": "lv",
+		"domain": ".lv",
+		"country": "LV",
+		"idn": false
+	},
+	{
+		"code": "ly",
+		"domain": ".ly",
+		"country": "LY",
+		"idn": false
+	},
+	{
+		"code": "ma",
+		"domain": ".ma",
+		"country": "MA",
+		"idn": false
+	},
+	{
+		"code": "mc",
+		"domain": ".mc",
+		"country": "MC",
+		"idn": false
+	},
+	{
+		"code": "md",
+		"domain": ".md",
+		"country": "MD",
+		"idn": false
+	},
+	{
+		"code": "me",
+		"domain": ".me",
+		"country": "ME",
+		"idn": false
+	},
+	{
+		"code": "mg",
+		"domain": ".mg",
+		"country": "MG",
+		"idn": false
+	},
+	{
+		"code": "mh",
+		"domain": ".mh",
+		"country": "MH",
+		"idn": false
+	},
+	{
+		"code": "mk",
+		"domain": ".mk",
+		"country": "MK",
+		"idn": false
+	},
+	{
+		"code": "ml",
+		"domain": ".ml",
+		"country": "ML",
+		"idn": false
+	},
+	{
+		"code": "mm",
+		"domain": ".mm",
+		"country": "MM",
+		"idn": false
+	},
+	{
+		"code": "mn",
+		"domain": ".mn",
+		"country": "MN",
+		"idn": false
+	},
+	{
+		"code": "mo",
+		"domain": ".mo",
+		"country": "MO",
+		"idn": false
+	},
+	{
+		"code": "mp",
+		"domain": ".mp",
+		"country": "MP",
+		"idn": false
+	},
+	{
+		"code": "mq",
+		"domain": ".mq",
+		"country": "MQ",
+		"idn": false
+	},
+	{
+		"code": "mr",
+		"domain": ".mr",
+		"country": "MR",
+		"idn": false
+	},
+	{
+		"code": "ms",
+		"domain": ".ms",
+		"country": "MS",
+		"idn": false
+	},
+	{
+		"code": "mt",
+		"domain": ".mt",
+		"country": "MT",
+		"idn": false
+	},
+	{
+		"code": "mu",
+		"domain": ".mu",
+		"country": "MU",
+		"idn": false
+	},
+	{
+		"code": "mv",
+		"domain": ".mv",
+		"country": "MV",
+		"idn": false
+	},
+	{
+		"code": "mw",
+		"domain": ".mw",
+		"country": "MW",
+		"idn": false
+	},
+	{
+		"code": "mx",
+		"domain": ".mx",
+		"country": "MX",
+		"idn": false
+	},
+	{
+		"code": "my",
+		"domain": ".my",
+		"country": "MY",
+		"idn": false
+	},
+	{
+		"code": "mz",
+		"domain": ".mz",
+		"country": "MZ",
+		"idn": false
+	},
+	{
+		"code": "na",
+		"domain": ".na",
+		"country": "NA",
+		"idn": false
+	},
+	{
+		"code": "nc",
+		"domain": ".nc",
+		"country": "NC",
+		"idn": false
+	},
+	{
+		"code": "ne",
+		"domain": ".ne",
+		"country": "NE",
+		"idn": false
+	},
+	{
+		"code": "nf",
+		"domain": ".nf",
+		"country": "NF",
+		"idn": false
+	},
+	{
+		"code": "ng",
+		"domain": ".ng",
+		"country": "NG",
+		"idn": false
+	},
+	{
+		"code": "ni",
+		"domain": ".ni",
+		"country": "NI",
+		"idn": false
+	},
+	{
+		"code": "nl",
+		"domain": ".nl",
+		"country": "NL",
+		"idn": false
+	},
+	{
+		"code": "no",
+		"domain": ".no",
+		"country": "NO",
+		"idn": false
+	},
+	{
+		"code": "np",
+		"domain": ".np",
+		"country": "NP",
+		"idn": false
+	},
+	{
+		"code": "nr",
+		"domain": ".nr",
+		"country": "NR",
+		"idn": false
+	},
+	{
+		"code": "nu",
+		"domain": ".nu",
+		"country": "NU",
+		"idn": false
+	},
+	{
+		"code": "nz",
+		"domain": ".nz",
+		"country": "NZ",
+		"idn": false
+	},
+	{
+		"code": "om",
+		"domain": ".om",
+		"country": "OM",
+		"idn": false
+	},
+	{
+		"code": "pa",
+		"domain": ".pa",
+		"country": "PA",
+		"idn": false
+	},
+	{
+		"code": "pe",
+		"domain": ".pe",
+		"country": "PE",
+		"idn": false
+	},
+	{
+		"code": "pf",
+		"domain": ".pf",
+		"country": "PF",
+		"idn": false
+	},
+	{
+		"code": "pg",
+		"domain": ".pg",
+		"country": "PG",
+		"idn": false
+	},
+	{
+		"code": "ph",
+		"domain": ".ph",
+		"country": "PH",
+		"idn": false
+	},
+	{
+		"code": "pk",
+		"domain": ".pk",
+		"country": "PK",
+		"idn": false
+	},
+	{
+		"code": "pl",
+		"domain": ".pl",
+		"country": "PL",
+		"idn": false
+	},
+	{
+		"code": "pm",
+		"domain": ".pm",
+		"country": "PM",
+		"idn": false
+	},
+	{
+		"code": "pn",
+		"domain": ".pn",
+		"country": "PN",
+		"idn": false
+	},
+	{
+		"code": "pr",
+		"domain": ".pr",
+		"country": "PR",
+		"idn": false
+	},
+	{
+		"code": "ps",
+		"domain": ".ps",
+		"country": "PS",
+		"idn": false
+	},
+	{
+		"code": "pt",
+		"domain": ".pt",
+		"country": "PT",
+		"idn": false
+	},
+	{
+		"code": "pw",
+		"domain": ".pw",
+		"country": "PW",
+		"idn": false
+	},
+	{
+		"code": "py",
+		"domain": ".py",
+		"country": "PY",
+		"idn": false
+	},
+	{
+		"code": "qa",
+		"domain": ".qa",
+		"country": "QA",
+		"idn": false
+	},
+	{
+		"code": "re",
+		"domain": ".re",
+		"country": "RE",
+		"idn": false
+	},
+	{
+		"code": "ro",
+		"domain": ".ro",
+		"country": "RO",
+		"idn": false
+	},
+	{
+		"code": "rs",
+		"domain": ".rs",
+		"country": "RS",
+		"idn": false
+	},
+	{
+		"code": "ru",
+		"domain": ".ru",
+		"country": "RU",
+		"idn": false
+	},
+	{
+		"code": "rw",
+		"domain": ".rw",
+		"country": "RW",
+		"idn": false
+	},
+	{
+		"code": "sa",
+		"domain": ".sa",
+		"country": "SA",
+		"idn": false
+	},
+	{
+		"code": "sb",
+		"domain": ".sb",
+		"country": "SB",
+		"idn": false
+	},
+	{
+		"code": "sc",
+		"domain": ".sc",
+		"country": "SC",
+		"idn": false
+	},
+	{
+		"code": "sd",
+		"domain": ".sd",
+		"country": "SD",
+		"idn": false
+	},
+	{
+		"code": "se",
+		"domain": ".se",
+		"country": "SE",
+		"idn": false
+	},
+	{
+		"code": "sg",
+		"domain": ".sg",
+		"country": "SG",
+		"idn": false
+	},
+	{
+		"code": "sh",
+		"domain": ".sh",
+		"country": "SH",
+		"idn": false
+	},
+	{
+		"code": "si",
+		"domain": ".si",
+		"country": "SI",
+		"idn": false
+	},
+	{
+		"code": "sj",
+		"domain": ".sj",
+		"country": "SJ",
+		"idn": false
+	},
+	{
+		"code": "sk",
+		"domain": ".sk",
+		"country": "SK",
+		"idn": false
+	},
+	{
+		"code": "sl",
+		"domain": ".sl",
+		"country": "SL",
+		"idn": false
+	},
+	{
+		"code": "sm",
+		"domain": ".sm",
+		"country": "SM",
+		"idn": false
+	},
+	{
+		"code": "sn",
+		"domain": ".sn",
+		"country": "SN",
+		"idn": false
+	},
+	{
+		"code": "so",
+		"domain": ".so",
+		"country": "SO",
+		"idn": false
+	},
+	{
+		"code": "sr",
+		"domain": ".sr",
+		"country": "SR",
+		"idn": false
+	},
+	{
+		"code": "ss",
+		"domain": ".ss",
+		"country": "SS",
+		"idn": false
+	},
+	{
+		"code": "st",
+		"domain": ".st",
+		"country": "ST",
+		"idn": false
+	},
+	{
+		"code": "sv",
+		"domain": ".sv",
+		"country": "SV",
+		"idn": false
+	},
+	{
+		"code": "sx",
+		"domain": ".sx",
+		"country": "SX",
+		"idn": false
+	},
+	{
+		"code": "sy",
+		"domain": ".sy",
+		"country": "SY",
+		"idn": false
+	},
+	{
+		"code": "sz",
+		"domain": ".sz",
+		"country": "SZ",
+		"idn": false
+	},
+	{
+		"code": "tc",
+		"domain": ".tc",
+		"country": "TC",
+		"idn": false
+	},
+	{
+		"code": "td",
+		"domain": ".td",
+		"country": "TD",
+		"idn": false
+	},
+	{
+		"code": "tf",
+		"domain": ".tf",
+		"country": "TF",
+		"idn": false
+	},
+	{
+		"code": "tg",
+		"domain": ".tg",
+		"country": "TG",
+		"idn": false
+	},
+	{
+		"code": "th",
+		"domain": ".th",
+		"country": "TH",
+		"idn": false
+	},
+	{
+		"code": "tj",
+		"domain": ".tj",
+		"country": "TJ",
+		"idn": false
+	},
+	{
+		"code": "tk",
+		"domain": ".tk",
+		"country": "TK",
+		"idn": false
+	},
+	{
+		"code": "tl",
+		"domain": ".tl",
+		"country": "TL",
+		"idn": false
+	},
+	{
+		"code": "tm",
+		"domain": ".tm",
+		"country": "TM",
+		"idn": false
+	},
+	{
+		"code": "tn",
+		"domain": ".tn",
+		"country": "TN",
+		"idn": false
+	},
+	{
+		"code": "to",
+		"domain": ".to",
+		"country": "TO",
+		"idn": false
+	},
+	{
+		"code": "tr",
+		"domain": ".tr",
+		"country": "TR",
+		"idn": false
+	},
+	{
+		"code": "tt",
+		"domain": ".tt",
+		"country": "TT",
+		"idn": false
+	},
+	{
+		"code": "tv",
+		"domain": ".tv",
+		"country": "TV",
+		"idn": false
+	},
+	{
+		"code": "tw",
+		"domain": ".tw",
+		"country": "TW",
+		"idn": false
+	},
+	{
+		"code": "tz",
+		"domain": ".tz",
+		"country": "TZ",
+		"idn": false
+	},
+	{
+		"code": "ua",
+		"domain": ".ua",
+		"country": "UA",
+		"idn": false
+	},
+	{
+		"code": "ug",
+		"domain": ".ug",
+		"country": "UG",
+		"idn": false
+	},
+	{
+		"code": "uk",
+		"domain": ".uk",
+		"country": "GB",
+		"idn": false
+	},
+	{
+		"code": "us",
+		"domain": ".us",
+		"country": "US",
+		"idn": false
+	},
+	{
+		"code": "uy",
+		"domain": ".uy",
+		"country": "UY",
+		"idn": false
+	},
+	{
+		"code": "uz",
+		"domain": ".uz",
+		"country": "UZ",
+		"idn": false
+	},
+	{
+		"code": "va",
+		"domain": ".va",
+		"country": "VA",
+		"idn": false
+	},
+	{
+		"code": "vc",
+		"domain": ".vc",
+		"country": "VC",
+		"idn": false
+	},
+	{
+		"code": "ve",
+		"domain": ".ve",
+		"country": "VE",
+		"idn": false
+	},
+	{
+		"code": "vg",
+		"domain": ".vg",
+		"country": "VG",
+		"idn": false
+	},
+	{
+		"code": "vi",
+		"domain": ".vi",
+		"country": "VI",
+		"idn": false
+	},
+	{
+		"code": "vn",
+		"domain": ".vn",
+		"country": "VN",
+		"idn": false
+	},
+	{
+		"code": "vu",
+		"domain": ".vu",
+		"country": "VU",
+		"idn": false
+	},
+	{
+		"code": "wf",
+		"domain": ".wf",
+		"country": "WF",
+		"idn": false
+	},
+	{
+		"code": "ws",
+		"domain": ".ws",
+		"country": "WS",
+		"idn": false
+	},
+	{
+		"code": "xn--2scrj9c",
+		"domain": ".ಭಾರತ",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--3e0b707e",
+		"domain": ".한국",
+		"country": "KR",
+		"idn": true
+	},
+	{
+		"code": "xn--3hcrj9c",
+		"domain": ".ଭାରତ",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--45br5cyl",
+		"domain": ".ভাৰত",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--45brj9c",
+		"domain": ".ভারত",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--4dbrk0ce",
+		"domain": ".ישראל",
+		"country": "IL",
+		"idn": true
+	},
+	{
+		"code": "xn--54b7fta0cc",
+		"domain": ".বাংলা",
+		"country": "BD",
+		"idn": true
+	},
+	{
+		"code": "xn--80ao21a",
+		"domain": ".қаз",
+		"country": "KZ",
+		"idn": true
+	},
+	{
+		"code": "xn--90a3ac",
+		"domain": ".срб",
+		"country": "RS",
+		"idn": true
+	},
+	{
+		"code": "xn--90ae",
+		"domain": ".бг",
+		"country": "BG",
+		"idn": true
+	},
+	{
+		"code": "xn--90ais",
+		"domain": ".бел",
+		"country": "BY",
+		"idn": true
+	},
+	{
+		"code": "xn--clchc0ea0b2g2a9gcd",
+		"domain": ".சிங்கப்பூர்",
+		"country": "SG",
+		"idn": true
+	},
+	{
+		"code": "xn--d1alf",
+		"domain": ".мкд",
+		"country": "MK",
+		"idn": true
+	},
+	{
+		"code": "xn--fiqs8s",
+		"domain": ".中国",
+		"country": "CN",
+		"idn": true
+	},
+	{
+		"code": "xn--fiqz9s",
+		"domain": ".中國",
+		"country": "CN",
+		"idn": true
+	},
+	{
+		"code": "xn--fpcrj9c3d",
+		"domain": ".భారత్",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--fzc2c9e2c",
+		"domain": ".ලංකා",
+		"country": "LK",
+		"idn": true
+	},
+	{
+		"code": "xn--gecrj9c",
+		"domain": ".ભારત",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--h2breg3eve",
+		"domain": ".भारतम्",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--h2brj9c",
+		"domain": ".भारत",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--h2brj9c8c",
+		"domain": ".भारोत",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--j1amh",
+		"domain": ".укр",
+		"country": "UA",
+		"idn": true
+	},
+	{
+		"code": "xn--j6w193g",
+		"domain": ".香港",
+		"country": "HK",
+		"idn": true
+	},
+	{
+		"code": "xn--kprw13d",
+		"domain": ".台湾",
+		"country": "TW",
+		"idn": true
+	},
+	{
+		"code": "xn--kpry57d",
+		"domain": ".台灣",
+		"country": "TW",
+		"idn": true
+	},
+	{
+		"code": "xn--l1acc",
+		"domain": ".мон",
+		"country": "MN",
+		"idn": true
+	},
+	{
+		"code": "xn--lgbbat1ad8j",
+		"domain": ".الجزائر",
+		"country": "DZ",
+		"idn": true
+	},
+	{
+		"code": "xn--mgb9awbf",
+		"domain": ".عمان",
+		"country": "OM",
+		"idn": true
+	},
+	{
+		"code": "xn--mgba3a4f16a",
+		"domain": ".ایران",
+		"country": "IR",
+		"idn": true
+	},
+	{
+		"code": "xn--mgbaam7a8h",
+		"domain": ".امارات",
+		"country": "AE",
+		"idn": true
+	},
+	{
+		"code": "xn--mgbah1a3hjkrd",
+		"domain": ".موريتانيا",
+		"country": "MR",
+		"idn": true
+	},
+	{
+		"code": "xn--mgbai9azgqp6j",
+		"domain": ".پاکستان",
+		"country": "PK",
+		"idn": true
+	},
+	{
+		"code": "xn--mgbayh7gpa",
+		"domain": ".الاردن",
+		"country": "JO",
+		"idn": true
+	},
+	{
+		"code": "xn--mgbbh1a",
+		"domain": ".بارت",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--mgbbh1a71e",
+		"domain": ".بھارت",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--mgbc0a9azcg",
+		"domain": ".المغرب",
+		"country": "MA",
+		"idn": true
+	},
+	{
+		"code": "xn--mgbcpq6gpa1a",
+		"domain": ".البحرين",
+		"country": "BH",
+		"idn": true
+	},
+	{
+		"code": "xn--mgberp4a5d4ar",
+		"domain": ".السعودية",
+		"country": "SA",
+		"idn": true
+	},
+	{
+		"code": "xn--mgbgu82a",
+		"domain": ".ڀارت",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--mgbpl2fh",
+		"domain": ".سودان",
+		"country": "SD",
+		"idn": true
+	},
+	{
+		"code": "xn--mgbtx2b",
+		"domain": ".عراق",
+		"country": "IQ",
+		"idn": true
+	},
+	{
+		"code": "xn--mgbx4cd0ab",
+		"domain": ".مليسيا",
+		"country": "MY",
+		"idn": true
+	},
+	{
+		"code": "xn--mix891f",
+		"domain": ".澳門",
+		"country": "MO",
+		"idn": true
+	},
+	{
+		"code": "xn--node",
+		"domain": ".გე",
+		"country": "GE",
+		"idn": true
+	},
+	{
+		"code": "xn--o3cw4h",
+		"domain": ".ไทย",
+		"country": "TH",
+		"idn": true
+	},
+	{
+		"code": "xn--ogbpf8fl",
+		"domain": ".سورية",
+		"country": "SY",
+		"idn": true
+	},
+	{
+		"code": "xn--p1ai",
+		"domain": ".рф",
+		"country": "RU",
+		"idn": true
+	},
+	{
+		"code": "xn--pgbs0dh",
+		"domain": ".تونس",
+		"country": "TN",
+		"idn": true
+	},
+	{
+		"code": "xn--q7ce6a",
+		"domain": ".ລາວ",
+		"country": "LA",
+		"idn": true
+	},
+	{
+		"code": "xn--qxam",
+		"domain": ".ελ",
+		"country": "GR",
+		"idn": true
+	},
+	{
+		"code": "xn--rvc1e0am3e",
+		"domain": ".ഭാരതം",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--s9brj9c",
+		"domain": ".ਭਾਰਤ",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--wgbh1c",
+		"domain": ".مصر",
+		"country": "EG",
+		"idn": true
+	},
+	{
+		"code": "xn--wgbl6a",
+		"domain": ".قطر",
+		"country": "QA",
+		"idn": true
+	},
+	{
+		"code": "xn--xkc2al3hye2a",
+		"domain": ".இலங்கை",
+		"country": "LK",
+		"idn": true
+	},
+	{
+		"code": "xn--xkc2dl3a5ee0h",
+		"domain": ".இந்தியா",
+		"country": "IN",
+		"idn": true
+	},
+	{
+		"code": "xn--y9a3aq",
+		"domain": ".հայ",
+		"country": "AM",
+		"idn": true
+	},
+	{
+		"code": "xn--yfro4i67o",
+		"domain": ".新加坡",
+		"country": "SG",
+		"idn": true
+	},
+	{
+		"code": "xn--ygbi2ammx",
+		"domain": ".فلسطين",
+		"country": "PS",
+		"idn": true
+	},
+	{
+		"code": "ye",
+		"domain": ".ye",
+		"country": "YE",
+		"idn": false
+	},
+	{
+		"code": "yt",
+		"domain": ".yt",
+		"country": "YT",
+		"idn": false
+	},
+	{
+		"code": "za",
+		"domain": ".za",
+		"country": "ZA",
+		"idn": false
+	},
+	{
+		"code": "zm",
+		"domain": ".zm",
+		"country": "ZM",
+		"idn": false
+	},
+	{
+		"code": "zw",
+		"domain": ".zw",
+		"country": "ZW",
+		"idn": false
+	}
+]

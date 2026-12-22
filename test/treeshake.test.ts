@@ -32,6 +32,7 @@ const has = {
 		js.includes("Zimbabwe Gold") || js.includes("Gold"),
 	languages: (js: string) => js.includes("Bhojpuri"),
 	phones: (js: string) => js.includes("North America (NANP)"),
+	tlds: (js: string) => js.includes("xn--h2brj9c"),
 };
 
 describe("tree shaking", () => {
@@ -49,7 +50,12 @@ describe("tree shaking", () => {
 			`import { getCountry } from "${src}"; console.log(getCountry("IN"))`,
 		);
 		assert.ok(has.countries(js));
-		assert.ok(!has.currencies(js) && !has.languages(js) && !has.phones(js));
+		assert.ok(
+			!has.currencies(js) &&
+				!has.languages(js) &&
+				!has.phones(js) &&
+				!has.tlds(js),
+		);
 	});
 
 	it("getCurrency loads currencies only", async () => {
@@ -57,7 +63,12 @@ describe("tree shaking", () => {
 			`import { getCurrency } from "${src}"; console.log(getCurrency("INR"))`,
 		);
 		assert.ok(has.currencies(js));
-		assert.ok(!has.countries(js) && !has.languages(js) && !has.phones(js));
+		assert.ok(
+			!has.countries(js) &&
+				!has.languages(js) &&
+				!has.phones(js) &&
+				!has.tlds(js),
+		);
 	});
 
 	it("getLanguage loads languages only", async () => {
@@ -65,7 +76,12 @@ describe("tree shaking", () => {
 			`import { getLanguage } from "${src}"; console.log(getLanguage("hi"))`,
 		);
 		assert.ok(has.languages(js));
-		assert.ok(!has.countries(js) && !has.currencies(js) && !has.phones(js));
+		assert.ok(
+			!has.countries(js) &&
+				!has.currencies(js) &&
+				!has.phones(js) &&
+				!has.tlds(js),
+		);
 	});
 
 	it("getPhone loads phones only", async () => {
@@ -74,7 +90,23 @@ describe("tree shaking", () => {
 		);
 		assert.ok(has.phones(js));
 		assert.ok(
-			!has.countries(js) && !has.currencies(js) && !has.languages(js),
+			!has.countries(js) &&
+				!has.currencies(js) &&
+				!has.languages(js) &&
+				!has.tlds(js),
+		);
+	});
+
+	it("getTld loads tlds only", async () => {
+		const js = await bundle(
+			`import { getTld } from "${src}"; console.log(getTld(".in"))`,
+		);
+		assert.ok(has.tlds(js));
+		assert.ok(
+			!has.countries(js) &&
+				!has.currencies(js) &&
+				!has.languages(js) &&
+				!has.phones(js),
 		);
 	});
 
@@ -83,6 +115,11 @@ describe("tree shaking", () => {
 			`import { searchCountries } from "${src}"; console.log(searchCountries("in"))`,
 		);
 		assert.ok(has.countries(js));
-		assert.ok(!has.currencies(js) && !has.languages(js) && !has.phones(js));
+		assert.ok(
+			!has.currencies(js) &&
+				!has.languages(js) &&
+				!has.phones(js) &&
+				!has.tlds(js),
+		);
 	});
 });

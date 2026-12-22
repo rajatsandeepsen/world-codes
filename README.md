@@ -9,7 +9,7 @@
 
 One package for every code the world runs on.
 
-Country, currency, phone and language codes with names, flags and cross-lookups. Country is the root, so you can hop from any code to any other. Strictly typed, tree-shakable, no dependencies.
+Country, currency, phone, language and domain (TLD) codes with names, flags and cross-lookups. Country is the root, so you can hop from any code to any other. Strictly typed, tree-shakable, no dependencies.
 
 | Dataset    | Standard            | Records |
 | ---------- | ------------------- | ------- |
@@ -17,6 +17,7 @@ Country, currency, phone and language codes with names, flags and cross-lookups.
 | Currencies | ISO 4217            | 178     |
 | Phones     | E.164 calling codes | 204     |
 | Languages  | IETF BCP 47         | 513     |
+| TLDs       | IANA ccTLDs         | 303     |
 
 ```bash
 npm i world-codes
@@ -80,6 +81,26 @@ getLanguage("en-US"); // English (locales fall back to the language)
 getLanguage("zh-Hant-TW"); // Traditional Chinese
 ```
 
+## TLD
+
+```ts
+import { getTld, parseTld } from "world-codes";
+
+getTld(".in"); // or "in" or ".IN"
+// { code: "in", domain: ".in", country: "IN", idn: false }
+
+getTld(".भारत"); // internationalized domains work too, in Unicode or punycode
+// { code: "xn--h2brj9c", domain: ".भारत", country: "IN", idn: true }
+
+getTld(".uk").country; // "GB"
+
+parseTld("https://shop.example.co.in/cart"); // .in
+parseTld("me@example.co.uk"); // .uk
+parseTld("example.com"); // undefined (generic TLDs are not country codes)
+```
+
+Only country-code TLDs from the IANA root zone are included. `.eu`, `.su` and `.ac` are not ISO countries, so they are left out. Five countries have no TLD at all (BL, BQ, EH, MF, UM).
+
 ## Jump between codes
 
 ```ts
@@ -89,8 +110,11 @@ import {
 	getCountryLanguages,
 	getCurrencyCountries,
 	getLanguageCountries,
+	getCountryTlds,
 	getPhoneCountries,
+	getTldCountry,
 	findCountryByPhone,
+	findCountryByDomain,
 } from "world-codes";
 
 // country -> everything, fully resolved
@@ -100,12 +124,15 @@ getCountryDetails("IN").languages[0].name; // "Hindi"
 // country -> one thing
 getCountryCurrencies("PA"); // [PAB, USD]
 getCountryLanguages("CH").primary; // German, Swiss German, French, Italian
+getCountryTlds("IN"); // .in, then .भारत, .இந்தியா, ...
 
 // ... -> country
 getCurrencyCountries("EUR"); // 36 countries
 getLanguageCountries("pt", { primary: true }); // PT, BR, AO, MZ, ...
 getPhoneCountries("+1"); // US first, then CA, JM, ...
 findCountryByPhone("+91 98765 43210"); // { country: India, phone, national, candidates }
+getTldCountry(".uk"); // United Kingdom
+findCountryByDomain("https://shop.example.co.in"); // { country: India, tld: .in }
 ```
 
 > Shared codes (`+1`, `+7`, `+44`, ...) resolve to the main country. Area codes are not looked at. `candidates` lists everyone sharing the code.
@@ -120,6 +147,7 @@ import {
 	searchCurrencies,
 	searchLanguages,
 	searchPhones,
+	searchTlds,
 	search,
 } from "world-codes";
 
@@ -128,9 +156,10 @@ searchCountries("cote d")[0].name; // "Côte d'Ivoire"
 searchCurrencies("₹")[0].code; // "INR"
 searchLanguages("español")[0].code; // "es"
 searchPhones("+44")[0].name; // "United Kingdom"
+searchTlds("भारत")[0].country; // "IN"
 searchCountries("land", { limit: 5 });
 
-search("rupee"); // { countries, currencies, languages, phones }
+search("rupee"); // { countries, currencies, languages, phones, tlds }
 ```
 
 ## Convert
@@ -203,6 +232,7 @@ import type {
 	CurrencyCode,
 	LanguageCode,
 	PhoneCode,
+	TldCode,
 } from "world-codes";
 
 const code: CountryCode = "XX"; // error
@@ -220,7 +250,7 @@ import { getCurrency } from "world-codes"; // ~4 kB gzip, no country or language
 import { isE164 } from "world-codes"; // ~100 B
 ```
 
-Each module is also its own entry: `world-codes/countries`, `/currencies`, `/phones`, `/languages`, `/relations`, `/search`, `/utils`, `/type`.
+Each module is also its own entry: `world-codes/countries`, `/currencies`, `/phones`, `/languages`, `/tlds`, `/relations`, `/search`, `/utils`, `/type`.
 
 Everything under "Jump between codes" and `search()` touches several datasets, so it loads them all (~29 kB gzip).
 
@@ -233,6 +263,7 @@ import countries from "world-codes/data/countries.json";
 import currencies from "world-codes/data/currencies.json";
 import phones from "world-codes/data/phones.json";
 import languages from "world-codes/data/languages.json";
+import tlds from "world-codes/data/tlds.json";
 ```
 
 ## Contributing

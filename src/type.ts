@@ -6,6 +6,7 @@ import type {
 	CurrencyNumeric,
 	LanguageCode,
 	PhoneCode,
+	TldCode,
 } from "./codes";
 
 export type {
@@ -16,6 +17,7 @@ export type {
 	CurrencyNumeric,
 	LanguageCode,
 	PhoneCode,
+	TldCode,
 };
 
 /** Any of the three ISO 3166-1 representations of a country. */
@@ -98,6 +100,18 @@ export interface Phone {
 	main: CountryCode;
 }
 
+/** Country-code top-level domain (ccTLD), from the IANA root zone. */
+export interface Tld {
+	/** DNS form: lowercase, ASCII, no dot. `"in"`, or punycode for IDNs: `"xn--h2brj9c"` */
+	code: TldCode;
+	/** As people write it, with the dot: `".in"`, `".भारत"` */
+	domain: string;
+	/** The country the domain belongs to. `.uk` belongs to `GB`. */
+	country: CountryCode;
+	/** `true` for internationalized (non-ASCII) domains such as `.भारत` */
+	idn: boolean;
+}
+
 export interface SearchOptions {
 	/** Max results. Default: no limit */
 	limit?: number;
@@ -118,6 +132,8 @@ export interface CountryDetails
 	> {
 	currencies: Currency[];
 	phones: Phone[];
+	/** ccTLDs, the ASCII one first. `[]` when the country has none (BL, BQ, EH, MF, UM). */
+	tlds: Tld[];
 	languages: Language[];
 	otherLanguages: Language[];
 }

@@ -15,11 +15,14 @@ import {
 	getCurrency,
 	getLanguage,
 	getPhone,
+	getTld,
 	isCountryCode,
 	type Language,
 	type LanguageCode,
 	type Phone,
 	type PhoneCode,
+	type Tld,
+	type TldCode,
 	toAlpha3,
 } from "../src";
 
@@ -63,6 +66,16 @@ it("types", () => {
 	expectType<Country>(getCountry("NOPE"));
 	expectType<CountryAlpha3>(toAlpha3("US"));
 	expectType<Currency>(getCountryDetails("IN").currencies[0]);
+
+	// tlds
+	yes<Equal<Tld["code"], TldCode>>();
+	yes<Equal<Tld["country"], CountryCode>>();
+	expectType<Tld>(getTld("in"));
+	expectType<Tld>(getTld(".in"));
+	expectType<Tld | undefined>(getTld(".भारत"));
+	expectType<Tld[]>(getCountryDetails("IN").tlds);
+	// @ts-expect-error not a country-code TLD
+	expectType<TldCode>("com");
 
 	// guards narrow
 	const input: unknown = "IN";

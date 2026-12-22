@@ -14,6 +14,7 @@
  *   languages   IANA Language Subtag Registry (BCP 47)
  *   phones      Google libphonenumber PhoneNumberMetadata.xml
  *   cldr        Unicode CLDR: country currencies (tender dates) and country languages
+ *   tlds        IANA Root Zone Database: country-code TLDs
  */
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -45,11 +46,16 @@ interface Phone {
 	code: string;
 	main: string;
 }
+interface Tld {
+	code: string;
+	country: string;
+}
 
 const countries = load<Country>("countries");
 const currencies = load<Currency>("currencies");
 const languages = load<Language>("languages");
 const phones = load<Phone>("phones");
+const tlds = load<Tld>("tlds");
 
 const UA = "world-codes-refresh-script";
 const get = async (url: string, headers: Record<string, string> = {}) => {
@@ -374,6 +380,58 @@ const checkCldr: Check = async () => {
 	return out.length === 1 ? [] : out;
 };
 
+// --------------------------------------------------------------------- tlds
+
+// Country-code TLDs that are not ISO 3166-1 countries: .ac (Ascension), .eu / .ею / .ευ (EU), .su (USSR).
+const NOT_A_COUNTRY = new Set(["ac", "eu", "su", "xn--e1a4c", "xn--qxa6a"]);
+
+const checkTlds: Check = async () => {
+	const html = await text("https://www.iana.org/domains/root/db");
+	const upstream = new Map<string, string>();
+	for (const [row] of html.matchAll(/<tr>.*?<\/tr>/gs)) {
+		const cells = [...row.matchAll(/<td[^>]*>(.*?)<\/td>/gs)].map((c) =>
+			c[1]
+				.replace(/<[^>]*>/g, " ")
+				.replace(/\s+/g, " ")
+				.trim(),
+		);
+		const code = row.match(/db\/([^"]+)"/)?.[1];
+		if (!code || cells[2] !== "Country Code" || cells[1] !== "Active")
+			continue;
+		if (/^Reserved/.test(cells[3])) continue; // .gb
+		upstream.set(code, cells[3]);
+	}
+	if (upstream.size < 250) throw new Error("IANA page layout changed");
+
+	const out: string[] = [];
+	const ours = new Set(tlds.map((t) => t.code));
+	for (const code of upstream.keys()) {
+		if (!ours.has(code) && !NOT_A_COUNTRY.has(code))
+			out.push(
+				code.startsWith("xn--")
+					? `.${code}: new IDN ccTLD, add it with its country`
+					: `.${code}: new ccTLD upstream, we don't have it`,
+			);
+	}
+	for (const t of tlds) {
+		if (!upstream.has(t.code))
+			out.push(
+				`.${t.code}: in data/tlds.json but not an active ccTLD upstream`,
+			);
+	}
+	// ASCII ccTLDs are the country's alpha-2 (except .uk).
+	const iso = new Set(countries.map((c) => c.code));
+	for (const code of upstream.keys()) {
+		if (code.length !== 2 || NOT_A_COUNTRY.has(code)) continue;
+		const country = code === "uk" ? "GB" : code.toUpperCase();
+		if (!iso.has(country))
+			out.push(
+				`.${code}: not an ISO 3166-1 country, add to NOT_A_COUNTRY?`,
+			);
+	}
+	return out;
+};
+
 // ---------------------------------------------------------------------- main
 
 const checks: Record<string, Check> = {
@@ -382,6 +440,7 @@ const checks: Record<string, Check> = {
 	languages: checkLanguages,
 	phones: checkPhones,
 	cldr: checkCldr,
+	tlds: checkTlds,
 };
 
 const only = process.argv

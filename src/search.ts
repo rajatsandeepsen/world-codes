@@ -2,13 +2,22 @@ import { searchCountries } from "./countries";
 import { searchCurrencies } from "./currencies";
 import { searchLanguages } from "./languages";
 import { searchPhones } from "./phones";
-import type { Country, Currency, Language, Phone, SearchOptions } from "./type";
+import { searchTlds } from "./tlds";
+import type {
+	Country,
+	Currency,
+	Language,
+	Phone,
+	SearchOptions,
+	Tld,
+} from "./type";
 
 export interface SearchResults {
 	countries: Country[];
 	currencies: Currency[];
 	languages: Language[];
 	phones: Phone[];
+	tlds: Tld[];
 }
 
 /**
@@ -24,5 +33,6 @@ export function search(
 		currencies: searchCurrencies(query, options),
 		languages: searchLanguages(query, options),
 		phones: searchPhones(query, options),
+		tlds: searchTlds(query, options),
 	};
 }

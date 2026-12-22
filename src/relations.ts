@@ -8,6 +8,7 @@ import { getCurrency } from "./currencies";
 import { groupBy, lazy } from "./internal/util";
 import { getLanguage } from "./languages";
 import { getPhone, parsePhone } from "./phones";
+import { getTld, parseTld, tlds } from "./tlds";
 import type {
 	AnyCountryCode,
 	Country,
@@ -15,6 +16,7 @@ import type {
 	Currency,
 	Language,
 	Phone,
+	Tld,
 } from "./type";
 
 const resolve = <T>(
@@ -23,6 +25,15 @@ const resolve = <T>(
 ): T[] => codes.flatMap((code) => get(code) ?? []);
 
 // --------------------------------------------------------- country -> ...
+
+// A TLD belongs to one country, so the link is stored on the TLD and grouped here.
+// Stable sort keeps the ASCII domain (.in) ahead of its IDNs (.भारत).
+const byCountry = /* @__PURE__ */ lazy(() =>
+	groupBy(
+		[...tlds].sort((a, b) => Number(a.idn) - Number(b.idn)),
+		(t) => [t.country],
+	),
+);
 
 /** Currencies a country uses today, main one first. `[]` for unknown countries. */
 export function getCountryCurrencies(country: string): Currency[] {
@@ -46,6 +57,12 @@ export function getCountryPhones(country: string): Phone[] {
 	return resolve(getCountry(country)?.phones ?? [], getPhone);
 }
 
+/** ccTLDs of a country, the ASCII one first. `[]` for unknown countries and those without one. */
+export function getCountryTlds(country: string): Tld[] {
+	const code = getCountry(country)?.code;
+	return code ? [...(byCountry().get(code) ?? [])] : [];
+}
+
 /** The country with every code replaced by its full record. */
 export function getCountryDetails(code: AnyCountryCode): CountryDetails;
 export function getCountryDetails(
@@ -59,6 +76,7 @@ export function getCountryDetails(code: string | null | undefined) {
 		...country,
 		currencies: getCountryCurrencies(country.code),
 		phones: getCountryPhones(country.code),
+		tlds: getCountryTlds(country.code),
 		languages: primary,
 		otherLanguages: other,
 	} satisfies CountryDetails;
@@ -130,4 +148,22 @@ export function findCountryByPhone(number: string):
 	if (!match) return undefined;
 	const candidates = getPhoneCountries(match.phone.code as PhoneCode);
 	return { ...match, country: candidates[0], candidates };
+}
+
+/** The country a ccTLD belongs to. Accepts `"in"`, `".in"`, `".भारत"` or `"xn--h2brj9c"`. */
+export function getTldCountry(tld: string): Country | undefined {
+	return getCountry(getTld(tld)?.country);
+}
+
+/**
+ * Resolve a hostname, URL or email address to the country of its ccTLD.
+ * `findCountryByDomain("https://shop.example.co.in/cart")` -> India.
+ * Generic domains (`.com`, `.dev`) and non-country ones (`.eu`) return `undefined`.
+ */
+export function findCountryByDomain(
+	input: string,
+): { country: Country; tld: Tld } | undefined {
+	const tld = parseTld(input);
+	const country = tld && getCountry(tld.country);
+	return tld && country ? { country, tld } : undefined;
 }

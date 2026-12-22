@@ -11,6 +11,7 @@ export default defineConfig([
 			"src/phones.ts",
 			"src/relations.ts",
 			"src/search.ts",
+			"src/tlds.ts",
 			"src/utils.ts",
 			"src/type.ts",
 		],

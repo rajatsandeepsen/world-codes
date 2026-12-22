@@ -1,14 +1,17 @@
 import { strict as assert } from "node:assert";
 import { describe, it } from "node:test";
 import {
+	findCountryByDomain,
 	findCountryByPhone,
 	getCountryCurrencies,
 	getCountryDetails,
 	getCountryLanguages,
 	getCountryPhones,
+	getCountryTlds,
 	getCurrencyCountries,
 	getLanguageCountries,
 	getPhoneCountries,
+	getTldCountry,
 } from "../src/relations";
 
 const codes = (list: { code: string }[]) => list.map((x) => x.code);
@@ -40,12 +43,23 @@ describe("country -> other codes", () => {
 		assert.deepEqual(getCountryPhones("ZZ"), []);
 	});
 
+	it("tlds: ASCII first, then internationalized ones", () => {
+		const india = getCountryTlds("IN");
+		assert.equal(india[0].code, "in");
+		assert.ok(india.length > 10 && india.slice(1).every((t) => t.idn));
+		assert.deepEqual(codes(getCountryTlds("GB")), ["uk"]);
+		assert.deepEqual(codes(getCountryTlds("GBR")), ["uk"], "any format");
+		assert.deepEqual(getCountryTlds("EH"), [], "never delegated");
+		assert.deepEqual(getCountryTlds("ZZ"), []);
+	});
+
 	it("details resolves everything in one call", () => {
 		const d = getCountryDetails("IN");
 		assert.equal(d.name, "India");
 		assert.equal(d.flag, "🇮🇳");
 		assert.equal(d.currencies[0].name, "Indian Rupee");
 		assert.equal(d.phones[0].dial, "+91");
+		assert.equal(d.tlds[0].domain, ".in");
 		assert.equal(d.languages[0].nativeName, "हिन्दी");
 		assert.ok(d.otherLanguages.length > 5);
 		assert.equal(getCountryDetails("ZZ"), undefined);
@@ -108,6 +122,24 @@ describe("other codes -> country", () => {
 		assert.deepEqual(getPhoneCountries("999"), []);
 	});
 
+	it("tld", () => {
+		assert.equal(getTldCountry(".uk")?.code, "GB");
+		assert.equal(getTldCountry("भारत")?.code, "IN");
+		assert.equal(getTldCountry(".com"), undefined);
+	});
+
+	it("findCountryByDomain", () => {
+		const hit = findCountryByDomain("https://shop.example.co.in/cart");
+		assert.equal(hit?.country.code, "IN");
+		assert.equal(hit?.tld.domain, ".in");
+		assert.equal(
+			findCountryByDomain("me@example.co.uk")?.country.code,
+			"GB",
+		);
+		assert.equal(findCountryByDomain("example.com"), undefined);
+		assert.equal(findCountryByDomain("example.eu"), undefined);
+	});
+
 	it("findCountryByPhone", () => {
 		const m = findCountryByPhone("+91 98765 43210");
 		assert.equal(m?.country.code, "IN");
@@ -147,6 +179,8 @@ describe("round trips", () => {
 					`${code}/+${phone.code}`,
 				);
 			}
+			for (const tld of d.tlds)
+				assert.equal(getTldCountry(tld.code)?.code, code, tld.code);
 		}
 	});
 });

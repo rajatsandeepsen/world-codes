@@ -23,6 +23,7 @@ Today the JS ecosystem has a package per code type (countries here, currencies t
 | Currencies | ISO 4217   | `data/currencies.json` | 178     |
 | Phones     | E.164      | `data/phones.json`     | 204     |
 | Languages  | BCP 47     | `data/languages.json`  | 513     |
+| TLDs       | IANA ccTLD | `data/tlds.json`       | 303     |
 
 Later (not started): see [Ideas](#ideas-not-started).
 
@@ -53,6 +54,7 @@ src/countries.ts      countries, countryCodes, getCountry, searchCountries, isCo
 src/currencies.ts     currencies, currencyCodes, getCurrency, searchCurrencies, isCurrencyCode
 src/languages.ts      languages, languageCodes, getLanguage, searchLanguages, isLanguageCode
 src/phones.ts         phones, phoneCodes, getPhone, parsePhone, searchPhones, isPhoneCode
+src/tlds.ts           tlds, tldCodes, getTld, parseTld, searchTlds, isTldCode
 src/relations.ts      cross-lookups (country <-> currency / language / phone). loads all data
 src/search.ts         search() across every dataset. loads all data
 src/utils.ts          regex, E.164 / BCP 47 / flag helpers. loads NO data
@@ -71,12 +73,14 @@ All records are arrays of plain objects, sorted by code. `code` is always the pr
 - **Currency**: `code`, `numeric`, `name`, `symbol`, `narrowSymbol?`, `digits` (minor units), `type` (`fiat | fund | metal | special`). Country relations only reference `fiat`.
 - **Language**: `code` (BCP 47 language or language-script tag, e.g. `hi`, `zh-Hant`), `name`, `nativeName?`, `direction`.
 - **Phone**: `code` (digits), `dial` (`+91`), `name`, `main` (country that owns the code; shared codes like `+1` list every country via `Country.phones`).
+- **Tld**: `code` (DNS form: lowercase ASCII, no dot, punycode for IDNs, e.g. `in`, `xn--h2brj9c`), `domain` (display form with the dot, `.भारत`), `country`, `idn`. A TLD has exactly one country, so the link is stored **on the TLD** and `Country.tlds` is not a field: `getCountryTlds` groups at runtime (ASCII first). That is the one place the "relations live on the country" rule is inverted, because the relation is many-to-one the other way round.
 
 Decisions worth knowing:
 
 - **249 countries = official ISO 3166-1.** Kosovo (`XK`, user-assigned) is excluded. Add it if a use case needs it, but it has no ISO numeric/alpha-3.
 - **Languages are BCP 47 language tags, not locales.** `en-US` style tags are built with `toLocale()`; `getLanguage("en-US")` falls back to `en`. Country `languages` = official + de facto official (CLDR `_officialStatus`); `otherLanguages` = regionally official or >= 1% of population.
 - **Currency list excludes withdrawn codes** (`ANG`, `BGN`, `CUC`, ...). Country currencies are legal tender as of the initial extraction (2026-12-22): Bulgaria is `EUR` since 2026-01-01, Curaçao/Sint Maarten `XCG`.
+- **TLDs are ccTLDs only**, active in the IANA root zone and mapped to an ISO 3166-1 country. ASCII code = lowercase alpha-2, except `.uk` (`GB`). Left out on purpose: `.gb` (reserved, never delegated), `.ac` / `.eu` / `.su` and the IDNs `.ею` / `.ευ` (not ISO countries), and generic TLDs. BL, BQ, EH, MF and UM have no delegated TLD. Each IDN was mapped to its country by hand from the IANA registry's sponsoring organisation; `data:check` flags a new one.
 - **Phone codes are prefix-free** (E.164 guarantees it), so `parsePhone` is unambiguous. NANP area codes are _not_ modelled: `+1` resolves to `US` with every NANP country in `candidates`.
 - `nativeName` is missing for languages CLDR has no locale data for. That is intentional, do not invent values.
 
@@ -113,6 +117,7 @@ bun run data:check     # compare data/ with the latest upstream sources (exit 1 
 | `languages`  | IANA Language Subtag Registry: every code must exist and not be deprecated                   |
 | `phones`     | libphonenumber `PhoneNumberMetadata.xml`: calling codes and main country                     |
 | `cldr`       | Unicode CLDR JSON: country currencies (tender dates) and country languages                   |
+| `tlds`       | IANA Root Zone Database: active country-code TLDs, new / removed / non-ISO ones              |
 
 Exit code 0 = in sync, 1 = drift, 2 = a source could not be fetched. `--only=currencies,cldr` limits the run. Names, symbols and native names are not checked; those come from CLDR / `Intl` and are reviewed by hand.
 
@@ -146,12 +151,14 @@ The JSON was generated once from the open-source datasets below (installed in a 
 | `cldr-core` (Unicode CLDR) | Unicode-3.0 | country languages, currency tender dates                 |
 | Node `Intl` (ICU/CLDR)     | Unicode-3.0 | English / native names, currency symbols, text direction |
 | `iso-639-1`, `iso-639-3`   | MIT         | fallback language names                                  |
+| IANA Root Zone Database    | Public data | ccTLD list (`iana.org/domains/root/db`, scraped once)    |
 
 How it was derived, in case you need to redo or audit it:
 
 - Countries: ISO list from `i18n-iso-countries` minus `XK`; short names from `countries-list` with diacritics restored for AX, BL, BQ, CI, CW, RE, ST, TL; flags computed from the code.
 - Currencies: `currency-codes` plus `XCG`, minus `ANG`, `BGN`, `CUC`. Country currencies: CLDR `currencyData` entries that are tender on the extraction date, fiat only. Symbols from `Intl.NumberFormat`.
 - Languages: CLDR `territoryInfo`. Primary = `official` / `de_facto_official` (else the top language if >= 50%); other = `official_regional` or >= 1% of population; `und` dropped. Names from `Intl.DisplayNames`, falling back to ISO 639-1/3.
+- TLDs: IANA root zone DB rows with type "Country Code", status "Active", sponsor not "Reserved". ASCII ones map by alpha-2; IDNs by hand. `domain` is `url.domainToUnicode(code)`; a test checks both directions.
 - Phones: `libphonenumber-js` calling codes; `+1` and `+7` get zone names; Antarctica (`+672`) added from `countries-list`.
 
 Evaluated and **not used**: `world-countries` (mledoze/countries) is ODbL, whose share-alike terms would infect this package's data. Do not copy from it.

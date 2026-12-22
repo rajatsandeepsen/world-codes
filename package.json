@@ -94,6 +94,16 @@
 				"default": "./dist/search.js"
 			}
 		},
+		"./tlds": {
+			"import": {
+				"types": "./dist/tlds.d.mts",
+				"default": "./dist/tlds.mjs"
+			},
+			"require": {
+				"types": "./dist/tlds.d.ts",
+				"default": "./dist/tlds.js"
+			}
+		},
 		"./utils": {
 			"import": {
 				"types": "./dist/utils.d.mts",
@@ -135,6 +145,9 @@
 			],
 			"search": [
 				"./dist/search.d.ts"
+			],
+			"tlds": [
+				"./dist/tlds.d.ts"
 			],
 			"utils": [
 				"./dist/utils.d.ts"
@@ -180,6 +193,9 @@
 		"phone",
 		"calling-code",
 		"e164",
+		"tld",
+		"domain",
+		"cctld",
 		"language",
 		"bcp47",
 		"locale",
