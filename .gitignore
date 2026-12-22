@@ -39,4 +39,4 @@ test.ts
 *.test.ts
 !test/**/*
 
-*/**/.mcmd
+*.ignore.*

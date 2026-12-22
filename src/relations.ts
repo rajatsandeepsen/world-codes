@@ -1,0 +1,133 @@
+/**
+ * Cross-code lookups. A country is the root: everything hangs off its alpha-2 code.
+ * Importing this file loads every dataset, import the single-purpose modules if you only need one.
+ */
+import type { CurrencyCode, LanguageCode, PhoneCode } from "./codes";
+import { countries, getCountry } from "./countries";
+import { getCurrency } from "./currencies";
+import { groupBy, lazy } from "./internal/util";
+import { getLanguage } from "./languages";
+import { getPhone, parsePhone } from "./phones";
+import type {
+	AnyCountryCode,
+	Country,
+	CountryDetails,
+	Currency,
+	Language,
+	Phone,
+} from "./type";
+
+const resolve = <T>(
+	codes: readonly string[],
+	get: (code: string) => T | undefined,
+): T[] => codes.flatMap((code) => get(code) ?? []);
+
+// --------------------------------------------------------- country -> ...
+
+/** Currencies a country uses today, main one first. `[]` for unknown countries. */
+export function getCountryCurrencies(country: string): Currency[] {
+	return resolve(getCountry(country)?.currencies ?? [], getCurrency);
+}
+
+/** Official languages (`primary`) and other widely spoken ones (`other`). */
+export function getCountryLanguages(country: string): {
+	primary: Language[];
+	other: Language[];
+} {
+	const c = getCountry(country);
+	return {
+		primary: resolve(c?.languages ?? [], getLanguage),
+		other: resolve(c?.otherLanguages ?? [], getLanguage),
+	};
+}
+
+/** Calling codes of a country. `[]` for unknown countries. */
+export function getCountryPhones(country: string): Phone[] {
+	return resolve(getCountry(country)?.phones ?? [], getPhone);
+}
+
+/** The country with every code replaced by its full record. */
+export function getCountryDetails(code: AnyCountryCode): CountryDetails;
+export function getCountryDetails(
+	code: string | null | undefined,
+): CountryDetails | undefined;
+export function getCountryDetails(code: string | null | undefined) {
+	const country = getCountry(code);
+	if (!country) return undefined;
+	const { primary, other } = getCountryLanguages(country.code);
+	return {
+		...country,
+		currencies: getCountryCurrencies(country.code),
+		phones: getCountryPhones(country.code),
+		languages: primary,
+		otherLanguages: other,
+	} satisfies CountryDetails;
+}
+
+// --------------------------------------------------------- ... -> country
+
+const byCurrency = /* @__PURE__ */ lazy(() =>
+	groupBy(countries, (c) => c.currencies),
+);
+const byPrimaryLanguage = /* @__PURE__ */ lazy(() =>
+	groupBy(countries, (c) => c.languages),
+);
+const byOtherLanguage = /* @__PURE__ */ lazy(() =>
+	groupBy(countries, (c) => c.otherLanguages),
+);
+const byPhone = /* @__PURE__ */ lazy(() => groupBy(countries, (c) => c.phones));
+
+/** Countries that use a currency. `getCurrencyCountries("EUR")` -> DE, FR, ... */
+export function getCurrencyCountries(currency: string): Country[] {
+	const code = getCurrency(currency)?.code as CurrencyCode | undefined;
+	return code ? [...(byCurrency().get(code) ?? [])] : [];
+}
+
+/**
+ * Countries where a language is spoken. Official-language countries come first.
+ * Pass `{ primary: true }` for official / de facto official only.
+ * Accepts locales too: `"en-US"` is treated as `"en"`.
+ */
+export function getLanguageCountries(
+	language: string,
+	{ primary = false }: { primary?: boolean } = {},
+): Country[] {
+	const code = getLanguage(language)?.code as LanguageCode | undefined;
+	if (!code) return [];
+	const official = byPrimaryLanguage().get(code) ?? [];
+	return primary
+		? [...official]
+		: [...official, ...(byOtherLanguage().get(code) ?? [])];
+}
+
+/**
+ * Countries that share a calling code, main country first.
+ * `getPhoneCountries("+1")` -> US, then CA, JM, ...
+ */
+export function getPhoneCountries(code: string | number): Country[] {
+	const phone = getPhone(code);
+	if (!phone) return [];
+	const all = byPhone().get(phone.code) ?? [];
+	return [...all].sort(
+		(a, b) => Number(b.code === phone.main) - Number(a.code === phone.main),
+	);
+}
+
+/**
+ * Resolve a full international number to its country.
+ * Shared codes (`+1`, `+7`, `+44`, ...) resolve to the main country; every candidate is in `candidates`.
+ * This does not look at area codes.
+ */
+export function findCountryByPhone(number: string):
+	| {
+			country: Country;
+			phone: Phone;
+			national: string;
+			candidates: Country[];
+	  }
+	| undefined {
+	const match = parsePhone(number);
+	if (!match) return undefined;
+	const candidates = getPhoneCountries(match.phone.code as PhoneCode);
+	return { ...match, country: candidates[0], candidates };
+}

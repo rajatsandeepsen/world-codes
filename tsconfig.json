@@ -6,6 +6,7 @@
 		"declaration": true,
 		"declarationMap": true,
 		"esModuleInterop": true,
+		"resolveJsonModule": true,
 		"forceConsistentCasingInFileNames": true,
 		"inlineSources": false,
 		"isolatedModules": true,
@@ -23,7 +24,7 @@
 		"target": "ES2021",
 		"stripInternal": true,
 		"paths": {
-			"package": ["./src/index"]
+			"world-codes": ["./src/index"]
 		}
 	},
 	"include": ["."],

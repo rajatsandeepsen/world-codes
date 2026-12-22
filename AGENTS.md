@@ -1,0 +1,153 @@
+# AGENTS.md
+
+Read this first if you are picking this project up.
+
+## The idea
+
+**world-codes: one package for every code the world runs on.**
+
+Today the JS ecosystem has a package per code type (countries here, currencies there, phone codes somewhere else), none of them link to each other, most ship names/flags as an afterthought, and most are big and not tree-shakable. This package fixes that:
+
+- **One package**, one data model, consistent API.
+- **Country is the root.** Every other code hangs off an ISO 3166-1 alpha-2 code, so you can go country -> currency / language / phone and back.
+- **Codes carry their name, flag, symbol, native name** so a frontend can render them directly.
+- **Importing one function ships only the data that function needs.**
+- **Fully strictly typed**: every code is a string-literal union.
+- **Zero runtime dependencies.**
+
+## MVP scope (done)
+
+| Dataset    | Standard   | File                   | Records |
+| ---------- | ---------- | ---------------------- | ------- |
+| Countries  | ISO 3166-1 | `data/countries.json`  | 249     |
+| Currencies | ISO 4217   | `data/currencies.json` | 177     |
+| Phones     | E.164      | `data/phones.json`     | 204     |
+| Languages  | BCP 47     | `data/languages.json`  | 513     |
+
+Later (not started): see [Ideas](#ideas-not-started).
+
+## Golden rules
+
+1. **`data/*.json` is the single source of truth.** Code reads it, never duplicates it. Fix wrong data by editing the JSON (then `bun run generate`), not by patching in `src/`.
+2. **Country alpha-2 is the root.** Relations are stored on the country (`currencies`, `phones`, `languages`, `otherLanguages`). Reverse lookups (currency -> countries, ...) are derived at runtime, never stored twice.
+3. **Tree-shakability is a feature, protect it.**
+   - No work at module load. Build indexes lazily with `lazy()` from `src/internal/util.ts`.
+   - Any module-level call must be annotated `/* @__PURE__ */` (see `countryCodes`).
+   - `package.json` has `"sideEffects": false`. Keep it true.
+   - A module imports only its own JSON. Only `relations.ts` and `search.ts` may import several datasets.
+   - `test/treeshake.test.ts` bundles single imports and asserts which data lands in the output. Do not weaken it.
+4. **Strict types.** Codes are generated string-literal unions in `src/codes.ts`. Lookups use overloads: a known literal returns the record, any other `string` returns `Record | undefined`. No `any`, no public `string` where a code union exists.
+5. **No global types in public API.** `global.d.ts` (`Prettify`) is not shipped; do not reference it from exported types.
+6. **Zero runtime deps, minimal dev deps.** Do not add data libraries to `package.json`, not even as `devDependencies`. The data is already extracted; see [Data sources](#data-sources) for where it came from.
+
+## Layout
+
+```
+data/                 JSON, source of truth, published as-is (world-codes/data/*.json)
+scripts/codegen.ts    data/*.json -> src/codes.ts (literal unions)
+src/codes.ts          GENERATED. never edit
+src/type.ts           public interfaces (Country, Currency, Language, Phone, ...)
+src/countries.ts      countries, countryCodes, getCountry, searchCountries, isCountryCode, toAlpha2/3, toNumeric
+src/currencies.ts     currencies, currencyCodes, getCurrency, searchCurrencies, isCurrencyCode
+src/languages.ts      languages, languageCodes, getLanguage, searchLanguages, isLanguageCode
+src/phones.ts         phones, phoneCodes, getPhone, parsePhone, searchPhones, isPhoneCode
+src/relations.ts      cross-lookups (country <-> currency / language / phone). loads all data
+src/search.ts         search() across every dataset. loads all data
+src/utils.ts          regex, E.164 / BCP 47 / flag helpers. loads NO data
+src/internal/         lazy(), groupBy(), rank() / normalize(). not exported
+src/index.ts          re-exports everything
+test/                 node:test via `bun test`
+```
+
+Every `src/<module>.ts` (except `internal/` and `codes.ts`) is a separate build entry (`tsdown.config.ts`) and a package subpath export (`package.json` `exports` + `typesVersions` for node10 resolution).
+
+## Data model
+
+All records are arrays of plain objects, sorted by code. `code` is always the primary key.
+
+- **Country**: `code` (alpha-2), `alpha3`, `numeric` (string, zero-padded), `name`, `nativeName?`, `flag`, `capital?`, `continent`, `currencies[]` (ISO 4217), `phones[]` (calling codes, digits), `languages[]` (official / de facto official, most spoken first), `otherLanguages[]`.
+- **Currency**: `code`, `numeric`, `name`, `symbol`, `narrowSymbol?`, `digits` (minor units), `type` (`fiat | fund | metal | special`). Country relations only reference `fiat`.
+- **Language**: `code` (BCP 47 language or language-script tag, e.g. `hi`, `zh-Hant`), `name`, `nativeName?`, `direction`.
+- **Phone**: `code` (digits), `dial` (`+91`), `name`, `main` (country that owns the code; shared codes like `+1` list every country via `Country.phones`).
+
+Decisions worth knowing:
+
+- **249 countries = official ISO 3166-1.** Kosovo (`XK`, user-assigned) is excluded. Add it if a use case needs it, but it has no ISO numeric/alpha-3.
+- **Languages are BCP 47 language tags, not locales.** `en-US` style tags are built with `toLocale()`; `getLanguage("en-US")` falls back to `en`. Country `languages` = official + de facto official (CLDR `_officialStatus`); `otherLanguages` = regionally official or >= 1% of population.
+- **Currency list excludes withdrawn codes** (`ANG`, `BGN`, `CUC`, ...). Country currencies are legal tender as of the initial extraction (2026-12-22): Bulgaria is `EUR` since 2026-01-01, Curaçao/Sint Maarten `XCG`.
+- **Phone codes are prefix-free** (E.164 guarantees it), so `parsePhone` is unambiguous. NANP area codes are _not_ modelled: `+1` resolves to `US` with every NANP country in `candidates`.
+- `nativeName` is missing for languages CLDR has no locale data for. That is intentional, do not invent values.
+
+## Commands
+
+```bash
+bun install
+bun run check          # tsc --noEmit (includes test/types.test.ts compile-time tests)
+bun run test           # bun test
+bun run lint           # biome check .
+bun run build          # tsdown -> dist/
+bun run generate       # data/*.json -> src/codes.ts
+```
+
+`prepublishOnly` runs check + test + build.
+
+## Changing data
+
+1. Edit `data/*.json` by hand. Keep arrays sorted by `code`.
+2. `bun run generate` (updates `src/codes.ts`; `test/data.test.ts` fails if you forget).
+3. `bun run check && bun run test`.
+
+`data.test.ts` enforces: uniqueness, sort order, code formats, every cross-reference resolves, flags derive from codes, phone codes are prefix-free, `dial === "+" + code`.
+
+## Adding a new code type (the pattern)
+
+e.g. timezones, ISO 3166-2 subdivisions, airport codes, MCC/MNC.
+
+1. `data/<name>.json`: array of records sorted by `code`. If it relates to countries, store the relation **on the country** (new field), not on the new record.
+2. `scripts/codegen.ts`: add `<Name>Code` union. Run `bun run generate`.
+3. `src/type.ts`: add the interface.
+4. `src/<name>.ts`: copy `src/currencies.ts` as the template: list, `<name>Codes`, lazy index, `get<Name>` overloads, `search<Name>s`, `is<Name>Code`.
+5. `src/relations.ts`: add `getCountry<Name>s` and `get<Name>Countries`. `src/search.ts`: add a bucket.
+6. `src/index.ts` re-export; `tsdown.config.ts` entry; `package.json` `exports` + `typesVersions`.
+7. Tests: data integrity, module, relations, plus a case in `test/treeshake.test.ts`.
+8. README section (short, code first).
+
+## Data sources
+
+The JSON was generated once from the open-source datasets below (installed in a throwaway directory, then removed) and is now maintained by hand. They are credited here, not depended on.
+
+| Source                     | License     | Used for                                                 |
+| -------------------------- | ----------- | -------------------------------------------------------- |
+| `i18n-iso-countries`       | MIT         | alpha-2 / alpha-3 / numeric                              |
+| `countries-list`           | MIT         | native name, capital, continent, short names             |
+| `currency-codes`           | MIT         | ISO 4217 numeric + minor units                           |
+| `libphonenumber-js`        | MIT         | E.164 calling codes                                      |
+| `cldr-core` (Unicode CLDR) | Unicode-3.0 | country languages, currency tender dates                 |
+| Node `Intl` (ICU/CLDR)     | Unicode-3.0 | English / native names, currency symbols, text direction |
+| `iso-639-1`, `iso-639-3`   | MIT         | fallback language names                                  |
+
+How it was derived, in case you need to redo or audit it:
+
+- Countries: ISO list from `i18n-iso-countries` minus `XK`; short names from `countries-list` with diacritics restored for AX, BL, BQ, CI, CW, RE, ST, TL; flags computed from the code.
+- Currencies: `currency-codes` plus `XCG`, minus `ANG`, `BGN`, `CUC`. Country currencies: CLDR `currencyData` entries that are tender on the extraction date, fiat only. Symbols from `Intl.NumberFormat`.
+- Languages: CLDR `territoryInfo`. Primary = `official` / `de_facto_official` (else the top language if >= 50%); other = `official_regional` or >= 1% of population; `und` dropped. Names from `Intl.DisplayNames`, falling back to ISO 639-1/3.
+- Phones: `libphonenumber-js` calling codes; `+1` and `+7` get zone names; Antarctica (`+672`) added from `countries-list`.
+
+Evaluated and **not used**: `world-countries` (mledoze/countries) is ODbL, whose share-alike terms would infect this package's data. Do not copy from it.
+Also considered: `country-data`, `country-codes-list`.
+
+Keep every source permissively licensed (MIT / Unicode / CC0 / public domain).
+
+## Ideas (not started)
+
+- Localized names: `getCountryName("IN", "hi")`. Ship as separate per-locale JSON so it stays opt-in and tree-shakable (`Intl.DisplayNames` is the zero-data alternative).
+- ISO 3166-2 subdivisions, timezones (IANA), MCC/MNC, airports (IATA/ICAO), postal code formats + regex per country.
+- Phone: NANP area codes -> country, national number length / formatting per country, `toE164(country, local)`.
+- Kosovo (`XK`) as an opt-in extra.
+- Currency <-> locale-aware formatting helpers.
+- JSON Schema files for `data/*.json`.
+- Keep data fresh: currencies, tender dates and languages change. To refresh, `npm i` the sources below into a temp directory (never into this repo), diff against `data/`, and apply by hand.
+
+## Known loose ends
+
+- `package.json` `repository` / `bugs` / `homepage` still point at the template repo. No `license` field or LICENSE file yet (all sources are permissive, MIT is the natural fit).

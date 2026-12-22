@@ -1,0 +1,152 @@
+import { strict as assert } from "node:assert";
+import { describe, it } from "node:test";
+import {
+	findCountryByPhone,
+	getCountryCurrencies,
+	getCountryDetails,
+	getCountryLanguages,
+	getCountryPhones,
+	getCurrencyCountries,
+	getLanguageCountries,
+	getPhoneCountries,
+} from "../src/relations";
+
+const codes = (list: { code: string }[]) => list.map((x) => x.code);
+
+describe("country -> other codes", () => {
+	it("currencies", () => {
+		assert.deepEqual(codes(getCountryCurrencies("IN")), ["INR"]);
+		assert.deepEqual(
+			codes(getCountryCurrencies("IND")),
+			["INR"],
+			"any country format",
+		);
+		assert.deepEqual(codes(getCountryCurrencies("PA")), ["PAB", "USD"]);
+		assert.equal(getCountryCurrencies("IN")[0].symbol, "₹");
+		assert.deepEqual(getCountryCurrencies("ZZ"), []);
+	});
+
+	it("languages", () => {
+		const { primary, other } = getCountryLanguages("IN");
+		assert.deepEqual(codes(primary), ["hi", "en"]);
+		assert.equal(primary[0].name, "Hindi");
+		assert.ok(codes(other).includes("ta"));
+		assert.deepEqual(getCountryLanguages("ZZ"), { primary: [], other: [] });
+	});
+
+	it("phones", () => {
+		assert.deepEqual(codes(getCountryPhones("IN")), ["91"]);
+		assert.equal(getCountryPhones("US")[0].dial, "+1");
+		assert.deepEqual(getCountryPhones("ZZ"), []);
+	});
+
+	it("details resolves everything in one call", () => {
+		const d = getCountryDetails("IN");
+		assert.equal(d.name, "India");
+		assert.equal(d.flag, "🇮🇳");
+		assert.equal(d.currencies[0].name, "Indian Rupee");
+		assert.equal(d.phones[0].dial, "+91");
+		assert.equal(d.languages[0].nativeName, "हिन्दी");
+		assert.ok(d.otherLanguages.length > 5);
+		assert.equal(getCountryDetails("ZZ"), undefined);
+		assert.equal(getCountryDetails("356").code, "IN");
+	});
+});
+
+describe("other codes -> country", () => {
+	it("currency", () => {
+		const eur = codes(getCurrencyCountries("EUR"));
+		for (const c of ["DE", "FR", "IT", "ES", "HR", "BG", "VA", "ME"]) {
+			assert.ok(eur.includes(c), c);
+		}
+		assert.ok(!eur.includes("GB"));
+		assert.deepEqual(
+			codes(getCurrencyCountries("INR")),
+			["BT", "IN"],
+			"Bhutan also accepts the rupee",
+		);
+		assert.deepEqual(
+			codes(getCurrencyCountries("356")),
+			["BT", "IN"],
+			"numeric works too",
+		);
+		assert.ok(codes(getCurrencyCountries("USD")).includes("PA"));
+		assert.deepEqual(getCurrencyCountries("ZZZ"), []);
+		assert.deepEqual(getCurrencyCountries("XAU"), []);
+	});
+
+	it("language", () => {
+		const es = codes(getLanguageCountries("es", { primary: true }));
+		assert.ok(es.includes("ES") && es.includes("MX") && es.includes("AR"));
+		assert.ok(!es.includes("US"));
+		assert.ok(
+			codes(getLanguageCountries("es")).includes("US"),
+			"other languages count by default",
+		);
+		assert.ok(codes(getLanguageCountries("hi")).includes("IN"));
+		assert.deepEqual(
+			codes(getLanguageCountries("en-GB", { primary: true })),
+			codes(getLanguageCountries("en", { primary: true })),
+			"locale falls back to language",
+		);
+		assert.deepEqual(getLanguageCountries("xx"), []);
+	});
+
+	it("language: official-language countries come first", () => {
+		const all = codes(getLanguageCountries("en"));
+		const primary = codes(getLanguageCountries("en", { primary: true }));
+		assert.deepEqual(all.slice(0, primary.length), primary);
+	});
+
+	it("phone", () => {
+		assert.deepEqual(codes(getPhoneCountries("+91")), ["IN"]);
+		assert.deepEqual(codes(getPhoneCountries(91)), ["IN"]);
+		const nanp = codes(getPhoneCountries("+1"));
+		assert.equal(nanp[0], "US", "main country first");
+		assert.ok(nanp.includes("CA") && nanp.includes("JM"));
+		assert.equal(codes(getPhoneCountries("44"))[0], "GB");
+		assert.deepEqual(getPhoneCountries("999"), []);
+	});
+
+	it("findCountryByPhone", () => {
+		const m = findCountryByPhone("+91 98765 43210");
+		assert.equal(m?.country.code, "IN");
+		assert.equal(m?.phone.dial, "+91");
+		assert.equal(m?.national, "9876543210");
+		assert.deepEqual(codes(m?.candidates ?? []), ["IN"]);
+
+		const uk = findCountryByPhone("+442071838750");
+		assert.equal(uk?.country.code, "GB");
+		assert.ok(codes(uk?.candidates ?? []).includes("JE"));
+
+		assert.equal(findCountryByPhone("98765 43210"), undefined);
+	});
+});
+
+describe("round trips", () => {
+	it("every country's codes point back at it", () => {
+		for (const code of ["IN", "US", "GB", "CH", "ZW", "JP", "BR", "AE"]) {
+			const d = getCountryDetails(code as "IN");
+			for (const cur of d.currencies) {
+				assert.ok(
+					codes(getCurrencyCountries(cur.code)).includes(code),
+					`${code}/${cur.code}`,
+				);
+			}
+			for (const lang of d.languages) {
+				assert.ok(
+					codes(getLanguageCountries(lang.code, { primary: true })).includes(
+						code,
+					),
+					`${code}/${lang.code}`,
+				);
+			}
+			for (const phone of d.phones) {
+				assert.ok(
+					codes(getPhoneCountries(phone.code)).includes(code),
+					`${code}/+${phone.code}`,
+				);
+			}
+		}
+	});
+});
