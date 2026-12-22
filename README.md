@@ -1,7 +1,7 @@
 <a href="https://github.com/rajatsandeepsen/world-codes">
 	<picture>
-	  <source srcset="./cover.png" type="image/webp">
-	  <img src="https://github.com/rajatsandeepsen/world-codes/blob/main/cover.png?raw=true" alt="cover">
+		<source srcset="./cover.png" type="image/png">
+		<img src="https://github.com/rajatsandeepsen/world-codes/blob/main/cover.png?raw=true" alt="cover">
 	</picture>
 </a>
 
@@ -81,6 +81,27 @@ getLanguage("en-US"); // English (locales fall back to the language)
 getLanguage("zh-Hant-TW"); // Traditional Chinese
 ```
 
+## Locale
+
+A language used in a country: `ml-IN`, `en-IN`, `zh-Hant-TW`.
+
+```ts
+import { getLocale, getCountryLocales, getLanguageLocales } from "world-codes";
+
+getLocale("ml-IN");
+// { code: "ml-IN", name: "Malayalam (India)", language: {...}, country: {...}, primary: false }
+
+getLocale("en-in"); // case and "_" don't matter
+getLocale("zh-TW").code; // "zh-Hant-TW" (uses the country's own script)
+getLocale("fr-IN"); // undefined: a valid tag, but not a language India lists
+
+getCountryLocales("IN"); // hi-IN, en-IN, then bn-IN, te-IN, ml-IN, ...
+getLanguageLocales("en"); // en-US, en-GB, en-IN, ... (official countries first)
+getLanguageLocales("en", { primary: true }); // only where English is official
+```
+
+`primary` is `true` when the language is official in that country. There are 1,037 locales: every language a country lists, joined with its code. `new Intl.NumberFormat(getLocale("en-IN").code)` works with all of them.
+
 ## TLD
 
 ```ts
@@ -146,6 +167,7 @@ import {
 	searchCountries,
 	searchCurrencies,
 	searchLanguages,
+	searchLocales,
 	searchPhones,
 	searchTlds,
 	search,
@@ -155,6 +177,7 @@ searchCountries("deutschland")[0].code; // "DE"
 searchCountries("cote d")[0].name; // "Côte d'Ivoire"
 searchCurrencies("₹")[0].code; // "INR"
 searchLanguages("español")[0].code; // "es"
+searchLocales("malayalam")[0].code; // "ml-IN" (or ml-AE, ml-BH, ...)
 searchPhones("+44")[0].name; // "United Kingdom"
 searchTlds("भारत")[0].country; // "IN"
 searchCountries("land", { limit: 5 });
@@ -231,6 +254,7 @@ import type {
 	CountryCode,
 	CurrencyCode,
 	LanguageCode,
+	LocaleCode,
 	PhoneCode,
 	TldCode,
 } from "world-codes";
@@ -250,7 +274,7 @@ import { getCurrency } from "world-codes"; // ~4 kB gzip, no country or language
 import { isE164 } from "world-codes"; // ~100 B
 ```
 
-Each module is also its own entry: `world-codes/countries`, `/currencies`, `/phones`, `/languages`, `/tlds`, `/relations`, `/search`, `/utils`, `/type`.
+Each module is also its own entry: `world-codes/countries`, `/currencies`, `/phones`, `/languages`, `/locales`, `/tlds`, `/relations`, `/search`, `/utils`, `/type`.
 
 Everything under "Jump between codes" and `search()` touches several datasets, so it loads them all (~29 kB gzip).
 

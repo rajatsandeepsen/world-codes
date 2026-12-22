@@ -8,6 +8,7 @@ export default defineConfig([
 			"src/countries.ts",
 			"src/currencies.ts",
 			"src/languages.ts",
+			"src/locales.ts",
 			"src/phones.ts",
 			"src/relations.ts",
 			"src/search.ts",

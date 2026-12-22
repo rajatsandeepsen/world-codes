@@ -5,6 +5,7 @@ import type {
 	CurrencyCode,
 	CurrencyNumeric,
 	LanguageCode,
+	LocaleCode,
 	PhoneCode,
 	TldCode,
 } from "./codes";
@@ -16,6 +17,7 @@ export type {
 	CurrencyCode,
 	CurrencyNumeric,
 	LanguageCode,
+	LocaleCode,
 	PhoneCode,
 	TldCode,
 };
@@ -86,6 +88,18 @@ export interface Language {
 	/** Name in that language, e.g. `"हिन्दी"`. Missing when no source has it. */
 	nativeName?: string;
 	direction: "ltr" | "rtl";
+}
+
+/** A language used in a country: `ml-IN`, `en-IN`, `zh-Hant-TW`. A valid BCP 47 tag, usable with `Intl`. */
+export interface Locale {
+	/** Language tag + alpha-2 region, e.g. `"ml-IN"` */
+	code: LocaleCode;
+	/** English name, e.g. `"Malayalam (India)"` */
+	name: string;
+	language: Language;
+	country: Country;
+	/** `true` when the language is official (or de facto official) in the country */
+	primary: boolean;
 }
 
 /** E.164 country calling code */

@@ -14,11 +14,14 @@ import {
 	getCountryDetails,
 	getCurrency,
 	getLanguage,
+	getLocale,
 	getPhone,
 	getTld,
 	isCountryCode,
 	type Language,
 	type LanguageCode,
+	type Locale,
+	type LocaleCode,
 	type Phone,
 	type PhoneCode,
 	type Tld,
@@ -76,6 +79,17 @@ it("types", () => {
 	expectType<Tld[]>(getCountryDetails("IN").tlds);
 	// @ts-expect-error not a country-code TLD
 	expectType<TldCode>("com");
+
+	// locales
+	yes<Equal<Locale["code"], LocaleCode>>();
+	expectType<Locale>(getLocale("ml-IN"));
+	expectType<Locale | undefined>(getLocale("fr-IN"));
+	expectType<Language>(getLocale("en-IN").language);
+	expectType<Country>(getLocale("en-IN").country);
+	// @ts-expect-error language alone is not a locale
+	expectType<LocaleCode>("ml");
+	// @ts-expect-error not listed (valid BCP 47, but nobody speaks it in India)
+	expectType<LocaleCode>("fr-IN");
 
 	// guards narrow
 	const input: unknown = "IN";

@@ -1,6 +1,7 @@
 export * from "./countries";
 export * from "./currencies";
 export * from "./languages";
+export * from "./locales";
 export * from "./phones";
 export * from "./relations";
 export * from "./search";

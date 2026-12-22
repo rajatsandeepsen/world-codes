@@ -35,7 +35,7 @@ Later (not started): see [Ideas](#ideas-not-started).
     - No work at module load. Build indexes lazily with `lazy()` from `src/internal/util.ts`.
     - Any module-level call must be annotated `/* @__PURE__ */` (see `countryCodes`).
     - `package.json` has `"sideEffects": false`. Keep it true.
-    - A module imports only its own JSON. Only `relations.ts` and `search.ts` may import several datasets.
+    - A module imports only its own JSON. Only `relations.ts`, `search.ts` and `locales.ts` may import several datasets (`locales.ts` loads countries + languages and nothing else; `test/treeshake.test.ts` checks).
     - `test/treeshake.test.ts` bundles single imports and asserts which data lands in the output. Do not weaken it.
 4. **Strict types.** Codes are generated string-literal unions in `src/codes.ts`. Lookups use overloads: a known literal returns the record, any other `string` returns `Record | undefined`. No `any`, no public `string` where a code union exists.
 5. **No global types in public API.** `global.d.ts` (`Prettify`) is not shipped; do not reference it from exported types.
@@ -55,6 +55,7 @@ src/currencies.ts     currencies, currencyCodes, getCurrency, searchCurrencies, 
 src/languages.ts      languages, languageCodes, getLanguage, searchLanguages, isLanguageCode
 src/phones.ts         phones, phoneCodes, getPhone, parsePhone, searchPhones, isPhoneCode
 src/tlds.ts           tlds, tldCodes, getTld, parseTld, searchTlds, isTldCode
+src/locales.ts        locales, localeCodes, getLocale, getCountryLocales, getLanguageLocales, searchLocales, isLocaleCode. derived from countries + languages, no JSON of its own
 src/relations.ts      cross-lookups (country <-> currency / language / phone). loads all data
 src/search.ts         search() across every dataset. loads all data
 src/utils.ts          regex, E.164 / BCP 47 / flag helpers. loads NO data
@@ -78,7 +79,8 @@ All records are arrays of plain objects, sorted by code. `code` is always the pr
 Decisions worth knowing:
 
 - **249 countries = official ISO 3166-1.** Kosovo (`XK`, user-assigned) is excluded. Add it if a use case needs it, but it has no ISO numeric/alpha-3.
-- **Languages are BCP 47 language tags, not locales.** `en-US` style tags are built with `toLocale()`; `getLanguage("en-US")` falls back to `en`. Country `languages` = official + de facto official (CLDR `_officialStatus`); `otherLanguages` = regionally official or >= 1% of population.
+- **Languages are BCP 47 language tags, not locales.** `getLanguage("en-US")` falls back to `en`.
+- **Locales (`ml-IN`) are derived, not stored.** A locale is every `Country.languages` + `Country.otherLanguages` entry joined with the country code (1,037 today), built at runtime in `src/locales.ts`. Only the `LocaleCode` union is generated (`scripts/codegen.ts`, same formula; a test checks they agree). `primary` = the language is in `Country.languages`. `getLocale` resolves shorthands (`zh-TW` -> `zh-Hant-TW`) but returns `undefined` for valid-but-unlisted pairs such as `fr-IN`, and for non-country regions (`es-419`, `en-001`). To list a pair, fix the country's language lists in `data/countries.json`. Country `languages` = official + de facto official (CLDR `_officialStatus`); `otherLanguages` = regionally official or >= 1% of population.
 - **Currency list excludes withdrawn codes** (`ANG`, `BGN`, `CUC`, ...). Country currencies are legal tender as of the initial extraction (2026-12-22): Bulgaria is `EUR` since 2026-01-01, Curaçao/Sint Maarten `XCG`.
 - **TLDs are ccTLDs only**, active in the IANA root zone and mapped to an ISO 3166-1 country. ASCII code = lowercase alpha-2, except `.uk` (`GB`). Left out on purpose: `.gb` (reserved, never delegated), `.ac` / `.eu` / `.su` and the IDNs `.ею` / `.ευ` (not ISO countries), and generic TLDs. BL, BQ, EH, MF and UM have no delegated TLD. Each IDN was mapped to its country by hand from the IANA registry's sponsoring organisation; `data:check` flags a new one.
 - **Phone codes are prefix-free** (E.164 guarantees it), so `parsePhone` is unambiguous. NANP area codes are _not_ modelled: `+1` resolves to `US` with every NANP country in `candidates`.

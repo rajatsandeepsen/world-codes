@@ -30,6 +30,8 @@ Each is one JSON file and one field on the country (or a lookup by country). Bes
 - [ ] **Scripts (ISO 15924).** `Latn`, `Deva`, ... with name, numeric code and direction. Source: IANA registry (already used by `data:check`). Lets `Language` link to its script(s).
 - [ ] **ISO 639-3 / 639-2 for languages.** `Language.alpha3`, so `eng` <-> `en`. Source: SIL ISO 639-3 tables (check terms) or CLDR `languageAlias`.
 
+- [x] **Regioned language tags (locales).** Done: `ml-IN`, `en-IN`, `zh-Hant-TW`, derived from country languages (`getLocale`, `getCountryLocales`, `getLanguageLocales`, `searchLocales`). Follow-up: `Intl` per-locale date / number formats, and `en-001` / `es-419` (UN M49 regions) if region support lands.
+
 ## Tier 2: country-rooted, medium
 
 - [ ] **IBAN formats.** Per-country length, structure and regex, `isIban(value)` with mod-97 check. Source: SWIFT IBAN registry (facts; confirm we can re-publish).

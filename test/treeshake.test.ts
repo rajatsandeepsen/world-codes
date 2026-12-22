@@ -97,6 +97,14 @@ describe("tree shaking", () => {
 		);
 	});
 
+	it("getLocale loads countries and languages, never the rest", async () => {
+		const js = await bundle(
+			`import { getLocale } from "${src}"; console.log(getLocale("ml-IN"))`,
+		);
+		assert.ok(has.countries(js) && has.languages(js));
+		assert.ok(!has.currencies(js) && !has.phones(js) && !has.tlds(js));
+	});
+
 	it("getTld loads tlds only", async () => {
 		const js = await bundle(
 			`import { getTld } from "${src}"; console.log(getTld(".in"))`,
