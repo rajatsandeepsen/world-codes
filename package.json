@@ -1,7 +1,7 @@
 {
 	"name": "world-codes",
 	"description": "One package for every code the world runs on.",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"sideEffects": false,
 	"main": "./dist/index.js",
 	"module": "./dist/index.mjs",

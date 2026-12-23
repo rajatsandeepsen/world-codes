@@ -39,7 +39,7 @@ Each is one JSON file and one field on the country (or a lookup by country). Bes
 - [ ] **ISO 3166-2 subdivisions.** States and provinces (`IN-KA`), `getSubdivisions("IN")`, `getSubdivision("IN-KA")`. Source: Wikidata (CC0) and CLDR subdivision names. Roughly 5,000 records, so a separate subpath and its own JSON.
 - [ ] **Stock exchanges (ISO 10383 MIC).** `XNAS`, `XNSE`, ... with country, city, name. Source: ISO 10383 free MIC list.
 - [ ] **Vehicle registration, IOC and FIFA codes.** Short alternate country codes, stored as extra fields on `Country`.
-- [ ] **Calling code extras.** NANP area codes -> country, national number length and formatting, `toE164(country, local)`.
+- [ ] **Calling code extras.** NANP area codes -> country, national number formatting, `toE164(country, local)`. (Lengths are done: `Country.phoneLengths`, `isPossiblePhone`.).
 - [ ] **Driving side, plug types, voltage.** Useful for travel and e-commerce apps. Needs a clean permissive source first; Wikipedia is CC BY-SA, so do not copy from it.
 
 ## Tier 3: large datasets (opt-in subpaths, never in the root bundle)

@@ -71,6 +71,22 @@ parsePhone("+91 98765-43210");
 // { phone: { code: "91", ... }, national: "9876543210" }
 ```
 
+Number lengths differ by country, so they live on the country: `phoneLengths` is every valid length of a fixed-line or mobile number after the calling code, without the trunk prefix.
+
+```ts
+import { getCountry, isPossiblePhone } from "world-codes";
+
+getCountry("IN").phoneLengths; // [10]
+getCountry("GB").phoneLengths; // [9, 10]
+getCountry("DE").phoneLengths; // [5, 6, 7, ... 15]
+
+isPossiblePhone("+91 98765 43210"); // true
+isPossiblePhone("+91 98765"); // false
+isPossiblePhone("+44 207183875", "GG"); // false: Guernsey numbers are 10 digits
+```
+
+> Only the length is checked. It does not know area codes or whether a number is assigned. Toll-free, premium and short codes are not counted. `phoneLengths` is `[]` for AQ, BV, GS, HM, PN, TF and UM.
+
 ## Language
 
 ```ts

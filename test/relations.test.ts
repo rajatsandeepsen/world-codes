@@ -1,5 +1,6 @@
 import { strict as assert } from "node:assert";
 import { describe, it } from "node:test";
+import { getCountry } from "../src/countries";
 import { getCurrency } from "../src/currencies";
 import {
 	findCountryByDomain,
@@ -13,6 +14,7 @@ import {
 	getLanguageCountries,
 	getPhoneCountries,
 	getTldCountry,
+	isPossiblePhone,
 } from "../src/relations";
 
 const codes = (list: { code: string }[]) => list.map((x) => x.code);
@@ -176,6 +178,45 @@ describe("other codes -> country", () => {
 		assert.ok(codes(uk?.candidates ?? []).includes("JE"));
 
 		assert.equal(findCountryByPhone("98765 43210"), undefined);
+	});
+});
+
+describe("phone lengths", () => {
+	it("lives on the country", () => {
+		assert.deepEqual(getCountry("IN").phoneLengths, [10]);
+		assert.deepEqual(getCountry("US").phoneLengths, [10]);
+		assert.deepEqual(getCountry("GB").phoneLengths, [9, 10]);
+		assert.deepEqual(getCountry("AQ").phoneLengths, []);
+	});
+
+	it("isPossiblePhone checks the national length", () => {
+		assert.equal(isPossiblePhone("+91 98765 43210"), true);
+		assert.equal(isPossiblePhone("+91 98765 4321"), false, "too short");
+		assert.equal(isPossiblePhone("+91 98765 432100"), false, "too long");
+		assert.equal(isPossiblePhone("+1 (202) 555-0123"), true);
+		assert.equal(isPossiblePhone("+1 202 555"), false);
+		assert.equal(isPossiblePhone("0091 9876543210"), true, "00 prefix");
+		assert.equal(isPossiblePhone("9876543210"), false, "no calling code");
+		assert.equal(
+			isPossiblePhone("+999 123"),
+			false,
+			"unknown calling code",
+		);
+	});
+
+	it("isPossiblePhone can pin a country that shares the calling code", () => {
+		// 9 digits is fine for GB but not GG ([10] only)
+		assert.equal(isPossiblePhone("+44 207183875"), true);
+		assert.equal(isPossiblePhone("+44 207183875", "GB"), true);
+		assert.equal(isPossiblePhone("+44 207183875", "GG"), false);
+		assert.equal(isPossiblePhone("+44 7911123456", "GG"), true);
+		assert.equal(
+			isPossiblePhone("+44 7911123456", "IN"),
+			false,
+			"wrong code",
+		);
+		assert.equal(isPossiblePhone("+44 7911123456", "ZZ"), false);
+		assert.equal(isPossiblePhone("+44 7911123456", "GBR"), true, "alpha-3");
 	});
 });
 

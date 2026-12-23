@@ -30,6 +30,7 @@ interface Country {
 	numeric: string;
 	currencies: string[];
 	phones: string[];
+	phoneLengths: number[];
 	languages: string[];
 	otherLanguages: string[];
 }
@@ -163,18 +164,51 @@ const checkLanguages: Check = async () => {
 
 // -------------------------------------------------------------------- phones
 
+/** "7,[9-11]" -> [7, 9, 10, 11] */
+const expandLengths = (spec: string): number[] =>
+	spec
+		.replace(/[[\]]/g, "")
+		.split(",")
+		.flatMap((part) => {
+			const range = part.match(/^(\d+)-(\d+)$/);
+			if (!range) return /^\d+$/.test(part) ? [Number(part)] : [];
+			return Array.from(
+				{ length: Number(range[2]) - Number(range[1]) + 1 },
+				(_, i) => Number(range[1]) + i,
+			);
+		});
+
+/** Fixed-line + mobile national lengths of one <territory> body, ascending. */
+const subscriberLengths = (body: string): number[] => {
+	const found = new Set<number>();
+	for (const type of ["fixedLine", "mobile"]) {
+		const block = body.match(
+			new RegExp(`<${type}>([\\s\\S]*?)</${type}>`),
+		)?.[1];
+		const spec = block?.match(
+			/<possibleLengths[^>]*\bnational="([^"]*)"/,
+		)?.[1];
+		if (spec) for (const n of expandLengths(spec)) found.add(n);
+	}
+	return [...found].sort((a, b) => a - b);
+};
+
 const checkPhones: Check = async () => {
 	const xml = await text(
 		"https://raw.githubusercontent.com/google/libphonenumber/master/resources/PhoneNumberMetadata.xml",
 	);
 	const byId = new Map<string, string>();
+	const lengthsOf = new Map<string, number[]>();
 	const mainOf = new Map<string, string>();
 	const idsOf = new Map<string, string[]>();
-	for (const [, attrs] of xml.matchAll(/<territory\s+([^>]*)>/g)) {
+	for (const [, attrs, body] of xml.matchAll(
+		/<territory\s+([^>]*)>([\s\S]*?)<\/territory>/g,
+	)) {
 		const id = attrs.match(/\bid="([A-Z]{2})"/)?.[1];
 		const code = attrs.match(/\bcountryCode="(\d+)"/)?.[1];
 		if (!id || !code) continue;
 		byId.set(id, code);
+		lengthsOf.set(id, subscriberLengths(body));
 		idsOf.set(code, [...(idsOf.get(code) ?? []), id]);
 		if (/mainCountryForCode="true"/.test(attrs)) mainOf.set(code, id);
 	}
@@ -186,6 +220,12 @@ const checkPhones: Check = async () => {
 		if (!c.phones.includes(upstream)) {
 			out.push(
 				`${c.code}: calling code ${c.phones.join(",")} -> ${upstream}`,
+			);
+		}
+		const lengths = lengthsOf.get(c.code) ?? [];
+		if (lengths.join() !== c.phoneLengths.join()) {
+			out.push(
+				`${c.code}: phone lengths [${c.phoneLengths}] -> [${lengths}]`,
 			);
 		}
 	}

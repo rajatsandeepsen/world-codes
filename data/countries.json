@@ -10,6 +10,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["376"],
+		"phoneLengths": [6, 9],
 		"languages": ["ca"],
 		"otherLanguages": ["es", "fr"]
 	},
@@ -24,6 +25,7 @@
 		"continent": "Asia",
 		"currencies": ["AED"],
 		"phones": ["971"],
+		"phoneLengths": [8, 9],
 		"languages": ["ar"],
 		"otherLanguages": ["en", "ml", "ps", "bal", "fa"]
 	},
@@ -38,6 +40,7 @@
 		"continent": "Asia",
 		"currencies": ["AFN"],
 		"phones": ["93"],
+		"phoneLengths": [9],
 		"languages": ["fa", "ps"],
 		"otherLanguages": ["haz", "uz-Arab", "tk", "prd"]
 	},
@@ -52,6 +55,7 @@
 		"continent": "North America",
 		"currencies": ["XCD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": ["pt"]
 	},
@@ -66,6 +70,7 @@
 		"continent": "North America",
 		"currencies": ["XCD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -80,6 +85,7 @@
 		"continent": "Europe",
 		"currencies": ["ALL"],
 		"phones": ["355"],
+		"phoneLengths": [8, 9],
 		"languages": ["sq"],
 		"otherLanguages": ["el"]
 	},
@@ -94,6 +100,7 @@
 		"continent": "Asia",
 		"currencies": ["AMD"],
 		"phones": ["374"],
+		"phoneLengths": [8],
 		"languages": ["hy"],
 		"otherLanguages": ["ru", "ku", "ku-Cyrl"]
 	},
@@ -108,6 +115,7 @@
 		"continent": "Africa",
 		"currencies": ["AOA"],
 		"phones": ["244"],
+		"phoneLengths": [9],
 		"languages": ["pt"],
 		"otherLanguages": ["umb", "kmb"]
 	},
@@ -121,6 +129,7 @@
 		"continent": "Antarctica",
 		"currencies": [],
 		"phones": ["672"],
+		"phoneLengths": [],
 		"languages": [],
 		"otherLanguages": []
 	},
@@ -135,6 +144,7 @@
 		"continent": "South America",
 		"currencies": ["ARS"],
 		"phones": ["54"],
+		"phoneLengths": [10, 11],
 		"languages": ["es"],
 		"otherLanguages": ["en"]
 	},
@@ -149,6 +159,7 @@
 		"continent": "Oceania",
 		"currencies": ["USD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["sm", "en"],
 		"otherLanguages": []
 	},
@@ -163,6 +174,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["43"],
+		"phoneLengths": [4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
 		"languages": ["de"],
 		"otherLanguages": ["bar", "en", "fr", "it", "hr", "sl", "hu"]
 	},
@@ -177,6 +189,7 @@
 		"continent": "Oceania",
 		"currencies": ["AUD"],
 		"phones": ["61"],
+		"phoneLengths": [9],
 		"languages": ["en"],
 		"otherLanguages": ["zh-Hant", "it"]
 	},
@@ -191,6 +204,7 @@
 		"continent": "North America",
 		"currencies": ["AWG"],
 		"phones": ["297"],
+		"phoneLengths": [7],
 		"languages": ["nl", "pap"],
 		"otherLanguages": ["en"]
 	},
@@ -205,6 +219,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["358"],
+		"phoneLengths": [6, 7, 8, 9, 10],
 		"languages": ["sv"],
 		"otherLanguages": []
 	},
@@ -219,6 +234,7 @@
 		"continent": "Asia",
 		"currencies": ["AZN"],
 		"phones": ["994"],
+		"phoneLengths": [9],
 		"languages": ["az", "az-Cyrl"],
 		"otherLanguages": ["tly"]
 	},
@@ -233,6 +249,7 @@
 		"continent": "Europe",
 		"currencies": ["BAM"],
 		"phones": ["387"],
+		"phoneLengths": [8, 9],
 		"languages": ["bs", "bs-Cyrl", "hr", "sr", "sr-Latn"],
 		"otherLanguages": ["en"]
 	},
@@ -247,6 +264,7 @@
 		"continent": "North America",
 		"currencies": ["BBD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -261,6 +279,7 @@
 		"continent": "Asia",
 		"currencies": ["BDT"],
 		"phones": ["880"],
+		"phoneLengths": [6, 7, 8, 9, 10],
 		"languages": ["bn"],
 		"otherLanguages": ["en", "rkt", "syl"]
 	},
@@ -275,6 +294,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["32"],
+		"phoneLengths": [8, 9],
 		"languages": ["nl", "fr", "de"],
 		"otherLanguages": ["en", "vls", "wa"]
 	},
@@ -289,6 +309,7 @@
 		"continent": "Africa",
 		"currencies": ["XOF"],
 		"phones": ["226"],
+		"phoneLengths": [8],
 		"languages": ["fr"],
 		"otherLanguages": ["mos", "dyu"]
 	},
@@ -303,6 +324,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["359"],
+		"phoneLengths": [6, 7, 8, 9],
 		"languages": ["bg"],
 		"otherLanguages": ["en", "ru", "tr", "de"]
 	},
@@ -317,6 +339,7 @@
 		"continent": "Asia",
 		"currencies": ["BHD"],
 		"phones": ["973"],
+		"phoneLengths": [8],
 		"languages": ["ar"],
 		"otherLanguages": ["ml"]
 	},
@@ -331,6 +354,7 @@
 		"continent": "Africa",
 		"currencies": ["BIF"],
 		"phones": ["257"],
+		"phoneLengths": [8],
 		"languages": ["rn", "fr", "en"],
 		"otherLanguages": []
 	},
@@ -345,6 +369,7 @@
 		"continent": "Africa",
 		"currencies": ["XOF"],
 		"phones": ["229"],
+		"phoneLengths": [10],
 		"languages": ["fr"],
 		"otherLanguages": ["fon", "yo"]
 	},
@@ -359,6 +384,7 @@
 		"continent": "North America",
 		"currencies": ["EUR"],
 		"phones": ["590"],
+		"phoneLengths": [9],
 		"languages": ["fr"],
 		"otherLanguages": []
 	},
@@ -373,6 +399,7 @@
 		"continent": "North America",
 		"currencies": ["BMD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -387,6 +414,7 @@
 		"continent": "Asia",
 		"currencies": ["BND"],
 		"phones": ["673"],
+		"phoneLengths": [7],
 		"languages": ["ms", "ms-Arab"],
 		"otherLanguages": ["zh-Hant", "en"]
 	},
@@ -401,6 +429,7 @@
 		"continent": "South America",
 		"currencies": ["BOB"],
 		"phones": ["591"],
+		"phoneLengths": [8],
 		"languages": ["es", "qu", "ay"],
 		"otherLanguages": []
 	},
@@ -415,6 +444,7 @@
 		"continent": "North America",
 		"currencies": ["USD"],
 		"phones": ["599"],
+		"phoneLengths": [7],
 		"languages": ["nl"],
 		"otherLanguages": ["pap"]
 	},
@@ -429,6 +459,7 @@
 		"continent": "South America",
 		"currencies": ["BRL"],
 		"phones": ["55"],
+		"phoneLengths": [10, 11],
 		"languages": ["pt"],
 		"otherLanguages": ["en", "vec"]
 	},
@@ -443,6 +474,7 @@
 		"continent": "North America",
 		"currencies": ["BSD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -457,6 +489,7 @@
 		"continent": "Asia",
 		"currencies": ["BTN", "INR"],
 		"phones": ["975"],
+		"phoneLengths": [7, 8],
 		"languages": ["dz"],
 		"otherLanguages": ["ne", "tsj", "en", "lep"]
 	},
@@ -470,6 +503,7 @@
 		"continent": "Antarctica",
 		"currencies": ["NOK"],
 		"phones": ["47"],
+		"phoneLengths": [],
 		"languages": ["no"],
 		"otherLanguages": []
 	},
@@ -484,6 +518,7 @@
 		"continent": "Africa",
 		"currencies": ["BWP"],
 		"phones": ["267"],
+		"phoneLengths": [7, 8],
 		"languages": ["en", "tn"],
 		"otherLanguages": []
 	},
@@ -498,6 +533,7 @@
 		"continent": "Europe",
 		"currencies": ["BYN"],
 		"phones": ["375"],
+		"phoneLengths": [9],
 		"languages": ["ru", "be"],
 		"otherLanguages": []
 	},
@@ -512,6 +548,7 @@
 		"continent": "North America",
 		"currencies": ["BZD"],
 		"phones": ["501"],
+		"phoneLengths": [7],
 		"languages": ["en"],
 		"otherLanguages": ["es", "bzj", "kek", "mop", "cab"]
 	},
@@ -526,6 +563,7 @@
 		"continent": "North America",
 		"currencies": ["CAD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en", "fr"],
 		"otherLanguages": [
 			"es",
@@ -558,6 +596,7 @@
 		"continent": "Asia",
 		"currencies": ["AUD"],
 		"phones": ["61"],
+		"phoneLengths": [9],
 		"languages": ["en"],
 		"otherLanguages": ["ms-Arab"]
 	},
@@ -572,6 +611,7 @@
 		"continent": "Africa",
 		"currencies": ["CDF"],
 		"phones": ["243"],
+		"phoneLengths": [7, 8, 9, 10],
 		"languages": ["fr"],
 		"otherLanguages": ["sw", "lua", "ln", "lu", "kg"]
 	},
@@ -586,6 +626,7 @@
 		"continent": "Africa",
 		"currencies": ["XAF"],
 		"phones": ["236"],
+		"phoneLengths": [8],
 		"languages": ["sg", "fr"],
 		"otherLanguages": []
 	},
@@ -600,6 +641,7 @@
 		"continent": "Africa",
 		"currencies": ["XAF"],
 		"phones": ["242"],
+		"phoneLengths": [9],
 		"languages": ["fr"],
 		"otherLanguages": ["ln"]
 	},
@@ -614,6 +656,7 @@
 		"continent": "Europe",
 		"currencies": ["CHF"],
 		"phones": ["41"],
+		"phoneLengths": [9],
 		"languages": ["de", "gsw", "fr", "it"],
 		"otherLanguages": ["en", "lmo", "pt", "rm"]
 	},
@@ -628,6 +671,7 @@
 		"continent": "Africa",
 		"currencies": ["XOF"],
 		"phones": ["225"],
+		"phoneLengths": [10],
 		"languages": ["fr"],
 		"otherLanguages": ["bci", "sef", "dnj"]
 	},
@@ -642,6 +686,7 @@
 		"continent": "Oceania",
 		"currencies": ["NZD"],
 		"phones": ["682"],
+		"phoneLengths": [5],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -656,6 +701,7 @@
 		"continent": "South America",
 		"currencies": ["CLP"],
 		"phones": ["56"],
+		"phoneLengths": [9],
 		"languages": ["es"],
 		"otherLanguages": ["en", "arn"]
 	},
@@ -670,6 +716,7 @@
 		"continent": "Africa",
 		"currencies": ["XAF"],
 		"phones": ["237"],
+		"phoneLengths": [9],
 		"languages": ["fr", "en"],
 		"otherLanguages": [
 			"bum",
@@ -696,6 +743,7 @@
 		"continent": "Asia",
 		"currencies": ["CNY"],
 		"phones": ["86"],
+		"phoneLengths": [7, 8, 9, 10, 11],
 		"languages": ["zh"],
 		"otherLanguages": [
 			"wuu",
@@ -723,6 +771,7 @@
 		"continent": "South America",
 		"currencies": ["COP"],
 		"phones": ["57"],
+		"phoneLengths": [8, 10],
 		"languages": ["es"],
 		"otherLanguages": []
 	},
@@ -737,6 +786,7 @@
 		"continent": "North America",
 		"currencies": ["CRC"],
 		"phones": ["506"],
+		"phoneLengths": [8],
 		"languages": ["es"],
 		"otherLanguages": []
 	},
@@ -751,6 +801,7 @@
 		"continent": "North America",
 		"currencies": ["CUP"],
 		"phones": ["53"],
+		"phoneLengths": [6, 7, 8, 10],
 		"languages": ["es"],
 		"otherLanguages": []
 	},
@@ -765,6 +816,7 @@
 		"continent": "Africa",
 		"currencies": ["CVE"],
 		"phones": ["238"],
+		"phoneLengths": [7],
 		"languages": ["pt"],
 		"otherLanguages": ["kea"]
 	},
@@ -779,6 +831,7 @@
 		"continent": "North America",
 		"currencies": ["XCG"],
 		"phones": ["599"],
+		"phoneLengths": [7, 8],
 		"languages": ["pap", "nl"],
 		"otherLanguages": ["es"]
 	},
@@ -793,6 +846,7 @@
 		"continent": "Asia",
 		"currencies": ["AUD"],
 		"phones": ["61"],
+		"phoneLengths": [9],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -807,6 +861,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["357"],
+		"phoneLengths": [8],
 		"languages": ["el", "tr"],
 		"otherLanguages": ["en", "fr"]
 	},
@@ -821,6 +876,7 @@
 		"continent": "Europe",
 		"currencies": ["CZK"],
 		"phones": ["420"],
+		"phoneLengths": [9],
 		"languages": ["cs"],
 		"otherLanguages": ["en", "sk", "de"]
 	},
@@ -835,6 +891,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["49"],
+		"phoneLengths": [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
 		"languages": ["de"],
 		"otherLanguages": [
 			"en",
@@ -864,6 +921,7 @@
 		"continent": "Africa",
 		"currencies": ["DJF"],
 		"phones": ["253"],
+		"phoneLengths": [8],
 		"languages": ["fr", "ar"],
 		"otherLanguages": ["aa", "so"]
 	},
@@ -878,6 +936,7 @@
 		"continent": "Europe",
 		"currencies": ["DKK"],
 		"phones": ["45"],
+		"phoneLengths": [8],
 		"languages": ["da"],
 		"otherLanguages": ["en", "de", "sv", "kl"]
 	},
@@ -892,6 +951,7 @@
 		"continent": "North America",
 		"currencies": ["XCD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -906,6 +966,7 @@
 		"continent": "North America",
 		"currencies": ["DOP"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["es"],
 		"otherLanguages": []
 	},
@@ -920,6 +981,7 @@
 		"continent": "Africa",
 		"currencies": ["DZD"],
 		"phones": ["213"],
+		"phoneLengths": [8, 9],
 		"languages": ["ar", "fr"],
 		"otherLanguages": ["arq", "mey", "kab", "en"]
 	},
@@ -934,6 +996,7 @@
 		"continent": "South America",
 		"currencies": ["USD"],
 		"phones": ["593"],
+		"phoneLengths": [8, 9],
 		"languages": ["es", "qu"],
 		"otherLanguages": ["qug"]
 	},
@@ -948,6 +1011,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["372"],
+		"phoneLengths": [7, 8],
 		"languages": ["et"],
 		"otherLanguages": ["ru", "en", "fi", "vro"]
 	},
@@ -962,6 +1026,7 @@
 		"continent": "Africa",
 		"currencies": ["EGP"],
 		"phones": ["20"],
+		"phoneLengths": [8, 9, 10],
 		"languages": ["ar"],
 		"otherLanguages": ["arz", "en", "cop"]
 	},
@@ -976,6 +1041,7 @@
 		"continent": "Africa",
 		"currencies": ["MAD"],
 		"phones": ["212"],
+		"phoneLengths": [9],
 		"languages": ["ar"],
 		"otherLanguages": []
 	},
@@ -990,6 +1056,7 @@
 		"continent": "Africa",
 		"currencies": ["ERN"],
 		"phones": ["291"],
+		"phoneLengths": [7],
 		"languages": ["ti", "en", "ar"],
 		"otherLanguages": ["tig", "aa", "ssy", "byn"]
 	},
@@ -1004,6 +1071,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["34"],
+		"phoneLengths": [9],
 		"languages": ["es"],
 		"otherLanguages": ["en", "ca", "gl", "eu", "ast", "oc"]
 	},
@@ -1018,6 +1086,7 @@
 		"continent": "Africa",
 		"currencies": ["ETB"],
 		"phones": ["251"],
+		"phoneLengths": [9],
 		"languages": ["am"],
 		"otherLanguages": ["en", "om", "so", "ti", "sid", "wal", "aa"]
 	},
@@ -1032,6 +1101,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["358"],
+		"phoneLengths": [5, 6, 7, 8, 9, 10],
 		"languages": ["fi", "sv"],
 		"otherLanguages": ["en", "de", "sms"]
 	},
@@ -1046,6 +1116,7 @@
 		"continent": "Oceania",
 		"currencies": ["FJD"],
 		"phones": ["679"],
+		"phoneLengths": [7],
 		"languages": ["en", "hif", "fj"],
 		"otherLanguages": ["hi"]
 	},
@@ -1060,6 +1131,7 @@
 		"continent": "South America",
 		"currencies": ["FKP"],
 		"phones": ["500"],
+		"phoneLengths": [5],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -1074,6 +1146,7 @@
 		"continent": "Oceania",
 		"currencies": ["USD"],
 		"phones": ["691"],
+		"phoneLengths": [7],
 		"languages": ["en"],
 		"otherLanguages": ["chk", "pon", "kos", "yap", "uli"]
 	},
@@ -1088,6 +1161,7 @@
 		"continent": "Europe",
 		"currencies": ["DKK"],
 		"phones": ["298"],
+		"phoneLengths": [6],
 		"languages": ["fo"],
 		"otherLanguages": []
 	},
@@ -1102,6 +1176,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["33"],
+		"phoneLengths": [9],
 		"languages": ["fr"],
 		"otherLanguages": ["en", "es", "de", "oc", "it", "pt", "pcd"]
 	},
@@ -1116,6 +1191,7 @@
 		"continent": "Africa",
 		"currencies": ["XAF"],
 		"phones": ["241"],
+		"phoneLengths": [7, 8],
 		"languages": ["fr"],
 		"otherLanguages": ["puu"]
 	},
@@ -1130,6 +1206,7 @@
 		"continent": "Europe",
 		"currencies": ["GBP"],
 		"phones": ["44"],
+		"phoneLengths": [9, 10],
 		"languages": ["en"],
 		"otherLanguages": [
 			"fr",
@@ -1157,6 +1234,7 @@
 		"continent": "North America",
 		"currencies": ["XCD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -1171,6 +1249,7 @@
 		"continent": "Asia",
 		"currencies": ["GEL"],
 		"phones": ["995"],
+		"phoneLengths": [9],
 		"languages": ["ka"],
 		"otherLanguages": ["xmf", "ru", "hy", "ab", "os"]
 	},
@@ -1185,6 +1264,7 @@
 		"continent": "South America",
 		"currencies": ["EUR"],
 		"phones": ["594"],
+		"phoneLengths": [9],
 		"languages": ["fr"],
 		"otherLanguages": ["gcr", "zh-Hant", "hnj"]
 	},
@@ -1199,6 +1279,7 @@
 		"continent": "Europe",
 		"currencies": ["GBP"],
 		"phones": ["44"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -1213,6 +1294,7 @@
 		"continent": "Africa",
 		"currencies": ["GHS"],
 		"phones": ["233"],
+		"phoneLengths": [9],
 		"languages": ["en"],
 		"otherLanguages": ["ak", "ee", "abr", "gur", "ada", "gaa", "nzi"]
 	},
@@ -1227,6 +1309,7 @@
 		"continent": "Europe",
 		"currencies": ["GIP"],
 		"phones": ["350"],
+		"phoneLengths": [8],
 		"languages": ["en"],
 		"otherLanguages": ["es"]
 	},
@@ -1241,6 +1324,7 @@
 		"continent": "North America",
 		"currencies": ["DKK"],
 		"phones": ["299"],
+		"phoneLengths": [6],
 		"languages": ["kl"],
 		"otherLanguages": ["da"]
 	},
@@ -1255,6 +1339,7 @@
 		"continent": "Africa",
 		"currencies": ["GMD"],
 		"phones": ["220"],
+		"phoneLengths": [7, 9],
 		"languages": ["en"],
 		"otherLanguages": ["man", "man-Nkoo"]
 	},
@@ -1269,6 +1354,7 @@
 		"continent": "Africa",
 		"currencies": ["GNF"],
 		"phones": ["224"],
+		"phoneLengths": [8, 9],
 		"languages": ["fr"],
 		"otherLanguages": ["ff", "sus", "man", "man-Nkoo", "nqo", "kpe"]
 	},
@@ -1283,6 +1369,7 @@
 		"continent": "North America",
 		"currencies": ["EUR"],
 		"phones": ["590"],
+		"phoneLengths": [9],
 		"languages": ["fr"],
 		"otherLanguages": []
 	},
@@ -1297,6 +1384,7 @@
 		"continent": "Africa",
 		"currencies": ["XAF"],
 		"phones": ["240"],
+		"phoneLengths": [9],
 		"languages": ["es", "fr", "pt"],
 		"otherLanguages": ["fan", "bvb"]
 	},
@@ -1311,6 +1399,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["30"],
+		"phoneLengths": [10],
 		"languages": ["el"],
 		"otherLanguages": ["en", "fr", "de", "pnt", "mk", "tr"]
 	},
@@ -1325,6 +1414,7 @@
 		"continent": "Antarctica",
 		"currencies": ["GBP"],
 		"phones": ["500"],
+		"phoneLengths": [],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -1339,6 +1429,7 @@
 		"continent": "North America",
 		"currencies": ["GTQ"],
 		"phones": ["502"],
+		"phoneLengths": [8],
 		"languages": ["es"],
 		"otherLanguages": [
 			"cak",
@@ -1367,6 +1458,7 @@
 		"continent": "Oceania",
 		"currencies": ["USD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en", "ch"],
 		"otherLanguages": []
 	},
@@ -1381,6 +1473,7 @@
 		"continent": "Africa",
 		"currencies": ["XOF"],
 		"phones": ["245"],
+		"phoneLengths": [9],
 		"languages": ["pt"],
 		"otherLanguages": ["fr", "knf"]
 	},
@@ -1395,6 +1488,7 @@
 		"continent": "South America",
 		"currencies": ["GYD"],
 		"phones": ["592"],
+		"phoneLengths": [7],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -1409,6 +1503,7 @@
 		"continent": "Asia",
 		"currencies": ["HKD"],
 		"phones": ["852"],
+		"phoneLengths": [8],
 		"languages": ["zh-Hant", "en"],
 		"otherLanguages": ["yue", "zh"]
 	},
@@ -1422,6 +1517,7 @@
 		"continent": "Antarctica",
 		"currencies": ["AUD"],
 		"phones": ["61"],
+		"phoneLengths": [],
 		"languages": [],
 		"otherLanguages": []
 	},
@@ -1436,6 +1532,7 @@
 		"continent": "North America",
 		"currencies": ["HNL"],
 		"phones": ["504"],
+		"phoneLengths": [8],
 		"languages": ["es"],
 		"otherLanguages": []
 	},
@@ -1450,6 +1547,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["385"],
+		"phoneLengths": [8, 9],
 		"languages": ["hr"],
 		"otherLanguages": ["en", "it", "vec"]
 	},
@@ -1464,6 +1562,7 @@
 		"continent": "North America",
 		"currencies": ["HTG", "USD"],
 		"phones": ["509"],
+		"phoneLengths": [8],
 		"languages": ["ht", "fr"],
 		"otherLanguages": []
 	},
@@ -1478,6 +1577,7 @@
 		"continent": "Europe",
 		"currencies": ["HUF"],
 		"phones": ["36"],
+		"phoneLengths": [8, 9],
 		"languages": ["hu"],
 		"otherLanguages": ["en", "de", "fr"]
 	},
@@ -1492,6 +1592,7 @@
 		"continent": "Asia",
 		"currencies": ["IDR"],
 		"phones": ["62"],
+		"phoneLengths": [7, 8, 9, 10, 11, 12],
 		"languages": ["id"],
 		"otherLanguages": [
 			"jv",
@@ -1518,6 +1619,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["353"],
+		"phoneLengths": [7, 8, 9, 10],
 		"languages": ["en", "ga"],
 		"otherLanguages": ["fr"]
 	},
@@ -1532,6 +1634,7 @@
 		"continent": "Asia",
 		"currencies": ["ILS"],
 		"phones": ["972"],
+		"phoneLengths": [8, 9, 11, 12],
 		"languages": ["he", "ar"],
 		"otherLanguages": ["en", "apc", "ru", "ro", "yi", "pl", "lad", "hu"]
 	},
@@ -1546,6 +1649,7 @@
 		"continent": "Europe",
 		"currencies": ["GBP"],
 		"phones": ["44"],
+		"phoneLengths": [10],
 		"languages": ["en", "gv"],
 		"otherLanguages": []
 	},
@@ -1560,6 +1664,7 @@
 		"continent": "Asia",
 		"currencies": ["INR"],
 		"phones": ["91"],
+		"phoneLengths": [10],
 		"languages": ["hi", "en"],
 		"otherLanguages": [
 			"bn",
@@ -1601,6 +1706,7 @@
 		"continent": "Asia",
 		"currencies": ["USD"],
 		"phones": ["246"],
+		"phoneLengths": [7],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -1615,6 +1721,7 @@
 		"continent": "Asia",
 		"currencies": ["IQD"],
 		"phones": ["964"],
+		"phoneLengths": [8, 9, 10],
 		"languages": ["ar"],
 		"otherLanguages": ["en", "ckb", "ku-Arab", "az-Arab"]
 	},
@@ -1629,6 +1736,7 @@
 		"continent": "Asia",
 		"currencies": ["IRR"],
 		"phones": ["98"],
+		"phoneLengths": [6, 7, 10],
 		"languages": ["fa"],
 		"otherLanguages": [
 			"az-Arab",
@@ -1655,6 +1763,7 @@
 		"continent": "Europe",
 		"currencies": ["ISK"],
 		"phones": ["354"],
+		"phoneLengths": [7, 9],
 		"languages": ["is"],
 		"otherLanguages": []
 	},
@@ -1669,6 +1778,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["39"],
+		"phoneLengths": [6, 7, 8, 9, 10, 11, 12],
 		"languages": ["it"],
 		"otherLanguages": ["en", "fr", "lmo", "sc", "de", "vec", "pms"]
 	},
@@ -1683,6 +1793,7 @@
 		"continent": "Europe",
 		"currencies": ["GBP"],
 		"phones": ["44"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -1697,6 +1808,7 @@
 		"continent": "North America",
 		"currencies": ["JMD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": ["jam"]
 	},
@@ -1711,6 +1823,7 @@
 		"continent": "Asia",
 		"currencies": ["JOD"],
 		"phones": ["962"],
+		"phoneLengths": [8, 9],
 		"languages": ["ar"],
 		"otherLanguages": ["apc", "en", "ady"]
 	},
@@ -1725,6 +1838,7 @@
 		"continent": "Asia",
 		"currencies": ["JPY"],
 		"phones": ["81"],
+		"phoneLengths": [9, 10],
 		"languages": ["ja"],
 		"otherLanguages": []
 	},
@@ -1739,6 +1853,7 @@
 		"continent": "Africa",
 		"currencies": ["KES"],
 		"phones": ["254"],
+		"phoneLengths": [7, 8, 9],
 		"languages": ["sw", "en"],
 		"otherLanguages": [
 			"ki",
@@ -1764,6 +1879,7 @@
 		"continent": "Asia",
 		"currencies": ["KGS"],
 		"phones": ["996"],
+		"phoneLengths": [9],
 		"languages": ["ky", "ru"],
 		"otherLanguages": []
 	},
@@ -1778,6 +1894,7 @@
 		"continent": "Asia",
 		"currencies": ["KHR"],
 		"phones": ["855"],
+		"phoneLengths": [8, 9],
 		"languages": ["km"],
 		"otherLanguages": ["cja"]
 	},
@@ -1792,6 +1909,7 @@
 		"continent": "Oceania",
 		"currencies": ["AUD"],
 		"phones": ["686"],
+		"phoneLengths": [5, 8],
 		"languages": ["en", "gil"],
 		"otherLanguages": []
 	},
@@ -1806,6 +1924,7 @@
 		"continent": "Africa",
 		"currencies": ["KMF"],
 		"phones": ["269"],
+		"phoneLengths": [7],
 		"languages": ["ar", "zdj", "wni", "fr"],
 		"otherLanguages": []
 	},
@@ -1820,6 +1939,7 @@
 		"continent": "North America",
 		"currencies": ["XCD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -1834,6 +1954,7 @@
 		"continent": "Asia",
 		"currencies": ["KPW"],
 		"phones": ["850"],
+		"phoneLengths": [8, 10],
 		"languages": ["ko"],
 		"otherLanguages": []
 	},
@@ -1848,6 +1969,7 @@
 		"continent": "Asia",
 		"currencies": ["KRW"],
 		"phones": ["82"],
+		"phoneLengths": [5, 6, 8, 9, 10],
 		"languages": ["ko"],
 		"otherLanguages": []
 	},
@@ -1862,6 +1984,7 @@
 		"continent": "Asia",
 		"currencies": ["KWD"],
 		"phones": ["965"],
+		"phoneLengths": [8],
 		"languages": ["ar"],
 		"otherLanguages": []
 	},
@@ -1876,6 +1999,7 @@
 		"continent": "North America",
 		"currencies": ["KYD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -1890,6 +2014,7 @@
 		"continent": "Asia",
 		"currencies": ["KZT"],
 		"phones": ["7"],
+		"phoneLengths": [10],
 		"languages": ["ru", "kk"],
 		"otherLanguages": ["en", "de", "ug-Cyrl"]
 	},
@@ -1904,6 +2029,7 @@
 		"continent": "Asia",
 		"currencies": ["LAK"],
 		"phones": ["856"],
+		"phoneLengths": [8, 9, 10],
 		"languages": ["lo"],
 		"otherLanguages": ["kjg", "hnj", "mww"]
 	},
@@ -1918,6 +2044,7 @@
 		"continent": "Asia",
 		"currencies": ["LBP"],
 		"phones": ["961"],
+		"phoneLengths": [7, 8],
 		"languages": ["ar"],
 		"otherLanguages": ["apc", "en", "fr", "hy", "ku-Arab"]
 	},
@@ -1932,6 +2059,7 @@
 		"continent": "North America",
 		"currencies": ["XCD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -1946,6 +2074,7 @@
 		"continent": "Europe",
 		"currencies": ["CHF"],
 		"phones": ["423"],
+		"phoneLengths": [7, 9],
 		"languages": ["de", "gsw"],
 		"otherLanguages": ["wae"]
 	},
@@ -1960,6 +2089,7 @@
 		"continent": "Asia",
 		"currencies": ["LKR"],
 		"phones": ["94"],
+		"phoneLengths": [9],
 		"languages": ["si", "ta"],
 		"otherLanguages": ["en"]
 	},
@@ -1974,6 +2104,7 @@
 		"continent": "Africa",
 		"currencies": ["LRD"],
 		"phones": ["231"],
+		"phoneLengths": [7, 8, 9],
 		"languages": ["en"],
 		"otherLanguages": [
 			"lir",
@@ -1999,6 +2130,7 @@
 		"continent": "Africa",
 		"currencies": ["ZAR", "LSL"],
 		"phones": ["266"],
+		"phoneLengths": [8],
 		"languages": ["st", "en"],
 		"otherLanguages": ["zu", "ss"]
 	},
@@ -2013,6 +2145,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["370"],
+		"phoneLengths": [8],
 		"languages": ["lt"],
 		"otherLanguages": ["ru", "en", "de"]
 	},
@@ -2027,6 +2160,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["352"],
+		"phoneLengths": [4, 5, 6, 7, 8, 9, 10, 11],
 		"languages": ["fr", "lb", "de"],
 		"otherLanguages": ["en", "pt"]
 	},
@@ -2041,6 +2175,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["371"],
+		"phoneLengths": [8],
 		"languages": ["lv"],
 		"otherLanguages": ["en", "ru", "ltg"]
 	},
@@ -2055,6 +2190,7 @@
 		"continent": "Africa",
 		"currencies": ["LYD"],
 		"phones": ["218"],
+		"phoneLengths": [9],
 		"languages": ["ar"],
 		"otherLanguages": []
 	},
@@ -2069,6 +2205,7 @@
 		"continent": "Africa",
 		"currencies": ["MAD"],
 		"phones": ["212"],
+		"phoneLengths": [9],
 		"languages": ["ar", "fr", "tzm"],
 		"otherLanguages": [
 			"ary",
@@ -2091,6 +2228,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["377"],
+		"phoneLengths": [8, 9],
 		"languages": ["fr"],
 		"otherLanguages": []
 	},
@@ -2105,6 +2243,7 @@
 		"continent": "Europe",
 		"currencies": ["MDL"],
 		"phones": ["373"],
+		"phoneLengths": [8],
 		"languages": ["ro"],
 		"otherLanguages": ["uk", "bg", "gag", "ru"]
 	},
@@ -2119,6 +2258,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["382"],
+		"phoneLengths": [8],
 		"languages": ["sr-Latn"],
 		"otherLanguages": ["sq", "sr"]
 	},
@@ -2133,6 +2273,7 @@
 		"continent": "North America",
 		"currencies": ["EUR"],
 		"phones": ["590"],
+		"phoneLengths": [9],
 		"languages": ["fr"],
 		"otherLanguages": []
 	},
@@ -2147,6 +2288,7 @@
 		"continent": "Africa",
 		"currencies": ["MGA"],
 		"phones": ["261"],
+		"phoneLengths": [9],
 		"languages": ["mg", "fr", "en"],
 		"otherLanguages": []
 	},
@@ -2161,6 +2303,7 @@
 		"continent": "Oceania",
 		"currencies": ["USD"],
 		"phones": ["692"],
+		"phoneLengths": [7],
 		"languages": ["en", "mh"],
 		"otherLanguages": []
 	},
@@ -2175,6 +2318,7 @@
 		"continent": "Europe",
 		"currencies": ["MKD"],
 		"phones": ["389"],
+		"phoneLengths": [8],
 		"languages": ["mk"],
 		"otherLanguages": ["sq", "tr"]
 	},
@@ -2189,6 +2333,7 @@
 		"continent": "Africa",
 		"currencies": ["XOF"],
 		"phones": ["223"],
+		"phoneLengths": [8],
 		"languages": ["fr"],
 		"otherLanguages": [
 			"bm",
@@ -2214,6 +2359,7 @@
 		"continent": "Asia",
 		"currencies": ["MMK"],
 		"phones": ["95"],
+		"phoneLengths": [6, 7, 8, 9, 10],
 		"languages": ["my"],
 		"otherLanguages": ["shn", "kac", "rhg", "mnw"]
 	},
@@ -2228,6 +2374,7 @@
 		"continent": "Asia",
 		"currencies": ["MNT"],
 		"phones": ["976"],
+		"phoneLengths": [8, 9, 10],
 		"languages": ["mn"],
 		"otherLanguages": ["kk-Arab", "zh"]
 	},
@@ -2241,6 +2388,7 @@
 		"continent": "Asia",
 		"currencies": ["MOP"],
 		"phones": ["853"],
+		"phoneLengths": [8],
 		"languages": ["zh-Hant", "yue", "pt"],
 		"otherLanguages": ["en", "zh", "nan-Hant", "fil"]
 	},
@@ -2255,6 +2403,7 @@
 		"continent": "Oceania",
 		"currencies": ["USD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": ["ch"]
 	},
@@ -2269,6 +2418,7 @@
 		"continent": "North America",
 		"currencies": ["EUR"],
 		"phones": ["596"],
+		"phoneLengths": [9],
 		"languages": ["fr"],
 		"otherLanguages": []
 	},
@@ -2283,6 +2433,7 @@
 		"continent": "Africa",
 		"currencies": ["MRU"],
 		"phones": ["222"],
+		"phoneLengths": [8],
 		"languages": ["ar"],
 		"otherLanguages": ["mey", "fr", "ff"]
 	},
@@ -2297,6 +2448,7 @@
 		"continent": "North America",
 		"currencies": ["XCD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -2311,6 +2463,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["356"],
+		"phoneLengths": [8],
 		"languages": ["mt", "en"],
 		"otherLanguages": ["it", "fr"]
 	},
@@ -2325,6 +2478,7 @@
 		"continent": "Africa",
 		"currencies": ["MUR"],
 		"phones": ["230"],
+		"phoneLengths": [7, 8],
 		"languages": ["fr", "en"],
 		"otherLanguages": ["mfe", "bho", "ur", "ta"]
 	},
@@ -2339,6 +2493,7 @@
 		"continent": "Asia",
 		"currencies": ["MVR"],
 		"phones": ["960"],
+		"phoneLengths": [7],
 		"languages": ["dv"],
 		"otherLanguages": ["en"]
 	},
@@ -2353,6 +2508,7 @@
 		"continent": "Africa",
 		"currencies": ["MWK"],
 		"phones": ["265"],
+		"phoneLengths": [7, 9],
 		"languages": ["en", "ny"],
 		"otherLanguages": ["tum"]
 	},
@@ -2367,6 +2523,7 @@
 		"continent": "North America",
 		"currencies": ["MXN"],
 		"phones": ["52"],
+		"phoneLengths": [10],
 		"languages": ["es"],
 		"otherLanguages": ["en"]
 	},
@@ -2381,6 +2538,7 @@
 		"continent": "Asia",
 		"currencies": ["MYR"],
 		"phones": ["60"],
+		"phoneLengths": [8, 9, 10],
 		"languages": ["ms"],
 		"otherLanguages": ["en", "zh", "ta", "iba", "jv", "zmi"]
 	},
@@ -2395,6 +2553,7 @@
 		"continent": "Africa",
 		"currencies": ["MZN"],
 		"phones": ["258"],
+		"phoneLengths": [8, 9],
 		"languages": ["pt"],
 		"otherLanguages": [
 			"vmw",
@@ -2419,6 +2578,7 @@
 		"continent": "Africa",
 		"currencies": ["NAD", "ZAR"],
 		"phones": ["264"],
+		"phoneLengths": [8, 9],
 		"languages": ["en"],
 		"otherLanguages": ["af", "kj", "ng", "naq", "hz"]
 	},
@@ -2433,6 +2593,7 @@
 		"continent": "Oceania",
 		"currencies": ["XPF"],
 		"phones": ["687"],
+		"phoneLengths": [6],
 		"languages": ["fr"],
 		"otherLanguages": []
 	},
@@ -2447,6 +2608,7 @@
 		"continent": "Africa",
 		"currencies": ["XOF"],
 		"phones": ["227"],
+		"phoneLengths": [8],
 		"languages": ["fr"],
 		"otherLanguages": ["ha", "dje", "fuq", "tmh"]
 	},
@@ -2461,6 +2623,7 @@
 		"continent": "Oceania",
 		"currencies": ["AUD"],
 		"phones": ["672"],
+		"phoneLengths": [6],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -2475,6 +2638,7 @@
 		"continent": "Africa",
 		"currencies": ["NGN"],
 		"phones": ["234"],
+		"phoneLengths": [10],
 		"languages": ["en", "yo"],
 		"otherLanguages": [
 			"pcm",
@@ -2498,6 +2662,7 @@
 		"continent": "North America",
 		"currencies": ["NIO"],
 		"phones": ["505"],
+		"phoneLengths": [8],
 		"languages": ["es"],
 		"otherLanguages": []
 	},
@@ -2512,6 +2677,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["31"],
+		"phoneLengths": [9, 11],
 		"languages": ["nl"],
 		"otherLanguages": [
 			"en",
@@ -2538,6 +2704,7 @@
 		"continent": "Europe",
 		"currencies": ["NOK"],
 		"phones": ["47"],
+		"phoneLengths": [8],
 		"languages": ["nb", "no", "nn"],
 		"otherLanguages": ["se"]
 	},
@@ -2552,6 +2719,7 @@
 		"continent": "Asia",
 		"currencies": ["NPR"],
 		"phones": ["977"],
+		"phoneLengths": [8, 10],
 		"languages": ["ne"],
 		"otherLanguages": [
 			"mai",
@@ -2581,6 +2749,7 @@
 		"continent": "Oceania",
 		"currencies": ["AUD"],
 		"phones": ["674"],
+		"phoneLengths": [7],
 		"languages": ["en", "na"],
 		"otherLanguages": []
 	},
@@ -2595,6 +2764,7 @@
 		"continent": "Oceania",
 		"currencies": ["NZD"],
 		"phones": ["683"],
+		"phoneLengths": [4, 7],
 		"languages": ["en", "niu"],
 		"otherLanguages": []
 	},
@@ -2609,6 +2779,7 @@
 		"continent": "Oceania",
 		"currencies": ["NZD"],
 		"phones": ["64"],
+		"phoneLengths": [8, 9, 10],
 		"languages": ["en", "mi"],
 		"otherLanguages": []
 	},
@@ -2623,6 +2794,7 @@
 		"continent": "Asia",
 		"currencies": ["OMR"],
 		"phones": ["968"],
+		"phoneLengths": [8],
 		"languages": ["ar"],
 		"otherLanguages": ["bal"]
 	},
@@ -2637,6 +2809,7 @@
 		"continent": "North America",
 		"currencies": ["PAB", "USD"],
 		"phones": ["507"],
+		"phoneLengths": [7, 8],
 		"languages": ["es"],
 		"otherLanguages": ["en"]
 	},
@@ -2651,6 +2824,7 @@
 		"continent": "South America",
 		"currencies": ["PEN"],
 		"phones": ["51"],
+		"phoneLengths": [8, 9],
 		"languages": ["es", "qu"],
 		"otherLanguages": ["ay"]
 	},
@@ -2665,6 +2839,7 @@
 		"continent": "Oceania",
 		"currencies": ["XPF"],
 		"phones": ["689"],
+		"phoneLengths": [8],
 		"languages": ["fr", "ty"],
 		"otherLanguages": ["zh-Hant"]
 	},
@@ -2679,6 +2854,7 @@
 		"continent": "Oceania",
 		"currencies": ["PGK"],
 		"phones": ["675"],
+		"phoneLengths": [7, 8],
 		"languages": ["tpi", "en", "ho"],
 		"otherLanguages": []
 	},
@@ -2693,6 +2869,7 @@
 		"continent": "Asia",
 		"currencies": ["PHP"],
 		"phones": ["63"],
+		"phoneLengths": [6, 8, 9, 10],
 		"languages": ["en", "fil"],
 		"otherLanguages": [
 			"es",
@@ -2719,6 +2896,7 @@
 		"continent": "Asia",
 		"currencies": ["PKR"],
 		"phones": ["92"],
+		"phoneLengths": [9, 10],
 		"languages": ["ur", "en"],
 		"otherLanguages": [
 			"pa-Arab",
@@ -2742,6 +2920,7 @@
 		"continent": "Europe",
 		"currencies": ["PLN"],
 		"phones": ["48"],
+		"phoneLengths": [7, 9],
 		"languages": ["pl"],
 		"otherLanguages": ["en", "de", "ru", "szl", "csb", "lt"]
 	},
@@ -2756,6 +2935,7 @@
 		"continent": "North America",
 		"currencies": ["EUR"],
 		"phones": ["508"],
+		"phoneLengths": [6, 9],
 		"languages": ["fr"],
 		"otherLanguages": ["en"]
 	},
@@ -2770,6 +2950,7 @@
 		"continent": "Oceania",
 		"currencies": ["NZD"],
 		"phones": ["64"],
+		"phoneLengths": [],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -2784,6 +2965,7 @@
 		"continent": "North America",
 		"currencies": ["USD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["es", "en"],
 		"otherLanguages": []
 	},
@@ -2798,6 +2980,7 @@
 		"continent": "Asia",
 		"currencies": ["ILS", "JOD"],
 		"phones": ["970"],
+		"phoneLengths": [8, 9],
 		"languages": ["ar"],
 		"otherLanguages": ["apc"]
 	},
@@ -2812,6 +2995,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["351"],
+		"phoneLengths": [9],
 		"languages": ["pt"],
 		"otherLanguages": ["en", "fr", "es"]
 	},
@@ -2826,6 +3010,7 @@
 		"continent": "Oceania",
 		"currencies": ["USD"],
 		"phones": ["680"],
+		"phoneLengths": [7],
 		"languages": ["pau", "en"],
 		"otherLanguages": []
 	},
@@ -2840,6 +3025,7 @@
 		"continent": "South America",
 		"currencies": ["PYG"],
 		"phones": ["595"],
+		"phoneLengths": [7, 8, 9],
 		"languages": ["gn", "es"],
 		"otherLanguages": ["de"]
 	},
@@ -2854,6 +3040,7 @@
 		"continent": "Asia",
 		"currencies": ["QAR"],
 		"phones": ["974"],
+		"phoneLengths": [8],
 		"languages": ["ar"],
 		"otherLanguages": ["fa"]
 	},
@@ -2868,6 +3055,7 @@
 		"continent": "Africa",
 		"currencies": ["EUR"],
 		"phones": ["262"],
+		"phoneLengths": [9],
 		"languages": ["fr"],
 		"otherLanguages": ["rcf", "ta"]
 	},
@@ -2882,6 +3070,7 @@
 		"continent": "Europe",
 		"currencies": ["RON"],
 		"phones": ["40"],
+		"phoneLengths": [6, 9],
 		"languages": ["ro"],
 		"otherLanguages": ["en", "fr", "es", "hu"]
 	},
@@ -2896,6 +3085,7 @@
 		"continent": "Europe",
 		"currencies": ["RSD"],
 		"phones": ["381"],
+		"phoneLengths": [7, 8, 9, 10, 11, 12],
 		"languages": ["sr", "sr-Latn"],
 		"otherLanguages": ["sq", "hu", "ro", "hr", "sk", "uk"]
 	},
@@ -2910,6 +3100,7 @@
 		"continent": "Asia",
 		"currencies": ["RUB"],
 		"phones": ["7"],
+		"phoneLengths": [10],
 		"languages": ["ru"],
 		"otherLanguages": [
 			"en",
@@ -2947,6 +3138,7 @@
 		"continent": "Africa",
 		"currencies": ["RWF"],
 		"phones": ["250"],
+		"phoneLengths": [8, 9],
 		"languages": ["rw", "en", "fr"],
 		"otherLanguages": []
 	},
@@ -2961,6 +3153,7 @@
 		"continent": "Asia",
 		"currencies": ["SAR"],
 		"phones": ["966"],
+		"phoneLengths": [9],
 		"languages": ["ar"],
 		"otherLanguages": ["ars"]
 	},
@@ -2975,6 +3168,7 @@
 		"continent": "Oceania",
 		"currencies": ["SBD"],
 		"phones": ["677"],
+		"phoneLengths": [5, 7],
 		"languages": ["en"],
 		"otherLanguages": ["pis", "rug"]
 	},
@@ -2989,6 +3183,7 @@
 		"continent": "Africa",
 		"currencies": ["SCR"],
 		"phones": ["248"],
+		"phoneLengths": [7],
 		"languages": ["fr", "en"],
 		"otherLanguages": ["crs"]
 	},
@@ -3003,6 +3198,7 @@
 		"continent": "Africa",
 		"currencies": ["SDG"],
 		"phones": ["249"],
+		"phoneLengths": [9],
 		"languages": ["ar", "en"],
 		"otherLanguages": ["apd", "bej", "fvr", "ha-Arab"]
 	},
@@ -3017,6 +3213,7 @@
 		"continent": "Europe",
 		"currencies": ["SEK"],
 		"phones": ["46"],
+		"phoneLengths": [7, 8, 9],
 		"languages": ["sv"],
 		"otherLanguages": ["en", "fi"]
 	},
@@ -3031,6 +3228,7 @@
 		"continent": "Asia",
 		"currencies": ["SGD"],
 		"phones": ["65"],
+		"phoneLengths": [8],
 		"languages": ["en", "zh", "ms", "ta"],
 		"otherLanguages": ["nan", "hak", "fil", "yue", "id", "jv", "bn"]
 	},
@@ -3045,6 +3243,7 @@
 		"continent": "Africa",
 		"currencies": ["SHP"],
 		"phones": ["290"],
+		"phoneLengths": [4, 5],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -3059,6 +3258,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["386"],
+		"phoneLengths": [8],
 		"languages": ["sl"],
 		"otherLanguages": ["hr", "en", "de", "vec"]
 	},
@@ -3073,6 +3273,7 @@
 		"continent": "Europe",
 		"currencies": ["NOK"],
 		"phones": ["47"],
+		"phoneLengths": [8],
 		"languages": ["nb"],
 		"otherLanguages": ["ru"]
 	},
@@ -3087,6 +3288,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["421"],
+		"phoneLengths": [6, 7, 9],
 		"languages": ["sk"],
 		"otherLanguages": ["cs", "en", "de", "hu", "uk"]
 	},
@@ -3101,6 +3303,7 @@
 		"continent": "Africa",
 		"currencies": ["SLE"],
 		"phones": ["232"],
+		"phoneLengths": [8],
 		"languages": ["en"],
 		"otherLanguages": ["kri", "men", "tem", "sus"]
 	},
@@ -3115,6 +3318,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["378"],
+		"phoneLengths": [8, 10],
 		"languages": ["it"],
 		"otherLanguages": []
 	},
@@ -3129,6 +3333,7 @@
 		"continent": "Africa",
 		"currencies": ["XOF"],
 		"phones": ["221"],
+		"phoneLengths": [9],
 		"languages": ["wo", "fr"],
 		"otherLanguages": [
 			"ff",
@@ -3155,6 +3360,7 @@
 		"continent": "Africa",
 		"currencies": ["SOS"],
 		"phones": ["252"],
+		"phoneLengths": [6, 7, 8, 9],
 		"languages": ["so", "ar"],
 		"otherLanguages": ["sw"]
 	},
@@ -3169,6 +3375,7 @@
 		"continent": "South America",
 		"currencies": ["SRD"],
 		"phones": ["597"],
+		"phoneLengths": [6, 7],
 		"languages": ["nl"],
 		"otherLanguages": ["srn", "zh-Hant"]
 	},
@@ -3183,6 +3390,7 @@
 		"continent": "Africa",
 		"currencies": ["SSP"],
 		"phones": ["211"],
+		"phoneLengths": [9],
 		"languages": ["en"],
 		"otherLanguages": ["ar", "nus"]
 	},
@@ -3197,6 +3405,7 @@
 		"continent": "Africa",
 		"currencies": ["STN"],
 		"phones": ["239"],
+		"phoneLengths": [7],
 		"languages": ["pt"],
 		"otherLanguages": ["fr"]
 	},
@@ -3211,6 +3420,7 @@
 		"continent": "North America",
 		"currencies": ["USD"],
 		"phones": ["503"],
+		"phoneLengths": [8],
 		"languages": ["es"],
 		"otherLanguages": []
 	},
@@ -3225,6 +3435,7 @@
 		"continent": "North America",
 		"currencies": ["XCG"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en", "nl"],
 		"otherLanguages": ["es", "vic"]
 	},
@@ -3239,6 +3450,7 @@
 		"continent": "Asia",
 		"currencies": ["SYP"],
 		"phones": ["963"],
+		"phoneLengths": [8, 9],
 		"languages": ["ar"],
 		"otherLanguages": ["apc", "ku", "fr", "hy"]
 	},
@@ -3253,6 +3465,7 @@
 		"continent": "Africa",
 		"currencies": ["SZL"],
 		"phones": ["268"],
+		"phoneLengths": [8],
 		"languages": ["en", "ss"],
 		"otherLanguages": ["zu", "ts"]
 	},
@@ -3267,6 +3480,7 @@
 		"continent": "North America",
 		"currencies": ["USD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -3281,6 +3495,7 @@
 		"continent": "Africa",
 		"currencies": ["XAF"],
 		"phones": ["235"],
+		"phoneLengths": [8],
 		"languages": ["ar", "fr"],
 		"otherLanguages": []
 	},
@@ -3295,6 +3510,7 @@
 		"continent": "Antarctica",
 		"currencies": ["EUR"],
 		"phones": ["262"],
+		"phoneLengths": [],
 		"languages": ["fr"],
 		"otherLanguages": []
 	},
@@ -3309,6 +3525,7 @@
 		"continent": "Africa",
 		"currencies": ["XOF"],
 		"phones": ["228"],
+		"phoneLengths": [8],
 		"languages": ["fr"],
 		"otherLanguages": ["ee", "ife"]
 	},
@@ -3323,6 +3540,7 @@
 		"continent": "Asia",
 		"currencies": ["THB"],
 		"phones": ["66"],
+		"phoneLengths": [8, 9],
 		"languages": ["th"],
 		"otherLanguages": ["en", "tts", "nod", "sou", "mfa", "zh-Hant", "kxm"]
 	},
@@ -3337,6 +3555,7 @@
 		"continent": "Asia",
 		"currencies": ["TJS"],
 		"phones": ["992"],
+		"phoneLengths": [9],
 		"languages": ["tg"],
 		"otherLanguages": ["ru"]
 	},
@@ -3351,6 +3570,7 @@
 		"continent": "Oceania",
 		"currencies": ["NZD"],
 		"phones": ["690"],
+		"phoneLengths": [4, 5, 6, 7],
 		"languages": ["tkl", "en"],
 		"otherLanguages": ["sm"]
 	},
@@ -3365,6 +3585,7 @@
 		"continent": "Oceania",
 		"currencies": ["USD"],
 		"phones": ["670"],
+		"phoneLengths": [7, 8],
 		"languages": ["pt", "tet"],
 		"otherLanguages": []
 	},
@@ -3379,6 +3600,7 @@
 		"continent": "Asia",
 		"currencies": ["TMT"],
 		"phones": ["993"],
+		"phoneLengths": [8],
 		"languages": ["tk"],
 		"otherLanguages": ["ru", "uz"]
 	},
@@ -3393,6 +3615,7 @@
 		"continent": "Africa",
 		"currencies": ["TND"],
 		"phones": ["216"],
+		"phoneLengths": [8],
 		"languages": ["ar", "fr"],
 		"otherLanguages": ["aeb"]
 	},
@@ -3407,6 +3630,7 @@
 		"continent": "Oceania",
 		"currencies": ["TOP"],
 		"phones": ["676"],
+		"phoneLengths": [5, 7],
 		"languages": ["to", "en"],
 		"otherLanguages": []
 	},
@@ -3421,6 +3645,7 @@
 		"continent": "Asia",
 		"currencies": ["TRY"],
 		"phones": ["90"],
+		"phoneLengths": [10],
 		"languages": ["tr"],
 		"otherLanguages": ["en", "ku", "apc", "zza"]
 	},
@@ -3435,6 +3660,7 @@
 		"continent": "North America",
 		"currencies": ["TTD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -3449,6 +3675,7 @@
 		"continent": "Oceania",
 		"currencies": ["AUD"],
 		"phones": ["688"],
+		"phoneLengths": [5, 6, 7],
 		"languages": ["tvl", "en"],
 		"otherLanguages": []
 	},
@@ -3463,6 +3690,7 @@
 		"continent": "Asia",
 		"currencies": ["TWD"],
 		"phones": ["886"],
+		"phoneLengths": [8, 9],
 		"languages": ["zh-Hant", "nan-Hant", "hak-Hant"],
 		"otherLanguages": []
 	},
@@ -3477,6 +3705,7 @@
 		"continent": "Africa",
 		"currencies": ["TZS"],
 		"phones": ["255"],
+		"phoneLengths": [9],
 		"languages": ["sw", "en"],
 		"otherLanguages": [
 			"suk",
@@ -3500,6 +3729,7 @@
 		"continent": "Europe",
 		"currencies": ["UAH"],
 		"phones": ["380"],
+		"phoneLengths": [9],
 		"languages": ["uk", "ru"],
 		"otherLanguages": ["pl", "yi", "rue"]
 	},
@@ -3514,6 +3744,7 @@
 		"continent": "Africa",
 		"currencies": ["UGX"],
 		"phones": ["256"],
+		"phoneLengths": [9],
 		"languages": ["sw", "en"],
 		"otherLanguages": [
 			"lg",
@@ -3538,6 +3769,7 @@
 		"continent": "Oceania",
 		"currencies": ["USD"],
 		"phones": ["1"],
+		"phoneLengths": [],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -3552,6 +3784,7 @@
 		"continent": "North America",
 		"currencies": ["USD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": ["es", "haw"]
 	},
@@ -3566,6 +3799,7 @@
 		"continent": "South America",
 		"currencies": ["UYU"],
 		"phones": ["598"],
+		"phoneLengths": [8],
 		"languages": ["es"],
 		"otherLanguages": []
 	},
@@ -3580,6 +3814,7 @@
 		"continent": "Asia",
 		"currencies": ["UZS"],
 		"phones": ["998"],
+		"phoneLengths": [9],
 		"languages": ["uz", "uz-Cyrl"],
 		"otherLanguages": ["ru", "kaa"]
 	},
@@ -3594,6 +3829,7 @@
 		"continent": "Europe",
 		"currencies": ["EUR"],
 		"phones": ["39"],
+		"phoneLengths": [6, 7, 8, 9, 10, 11],
 		"languages": ["it"],
 		"otherLanguages": ["la"]
 	},
@@ -3608,6 +3844,7 @@
 		"continent": "North America",
 		"currencies": ["XCD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -3622,6 +3859,7 @@
 		"continent": "South America",
 		"currencies": ["VES"],
 		"phones": ["58"],
+		"phoneLengths": [10],
 		"languages": ["es"],
 		"otherLanguages": []
 	},
@@ -3636,6 +3874,7 @@
 		"continent": "North America",
 		"currencies": ["USD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -3650,6 +3889,7 @@
 		"continent": "North America",
 		"currencies": ["USD"],
 		"phones": ["1"],
+		"phoneLengths": [10],
 		"languages": ["en"],
 		"otherLanguages": []
 	},
@@ -3664,6 +3904,7 @@
 		"continent": "Asia",
 		"currencies": ["VND"],
 		"phones": ["84"],
+		"phoneLengths": [9, 10],
 		"languages": ["vi"],
 		"otherLanguages": ["mww", "zh-Hant"]
 	},
@@ -3678,6 +3919,7 @@
 		"continent": "Oceania",
 		"currencies": ["VUV"],
 		"phones": ["678"],
+		"phoneLengths": [5, 7],
 		"languages": ["bi", "en", "fr"],
 		"otherLanguages": []
 	},
@@ -3692,6 +3934,7 @@
 		"continent": "Oceania",
 		"currencies": ["XPF"],
 		"phones": ["681"],
+		"phoneLengths": [6],
 		"languages": ["fr"],
 		"otherLanguages": ["wls", "fud"]
 	},
@@ -3706,6 +3949,7 @@
 		"continent": "Oceania",
 		"currencies": ["WST"],
 		"phones": ["685"],
+		"phoneLengths": [5, 6, 7, 10],
 		"languages": ["sm", "en"],
 		"otherLanguages": []
 	},
@@ -3720,6 +3964,7 @@
 		"continent": "Asia",
 		"currencies": ["YER"],
 		"phones": ["967"],
+		"phoneLengths": [7, 8, 9],
 		"languages": ["ar"],
 		"otherLanguages": ["en"]
 	},
@@ -3734,6 +3979,7 @@
 		"continent": "Africa",
 		"currencies": ["EUR"],
 		"phones": ["262"],
+		"phoneLengths": [9],
 		"languages": ["fr"],
 		"otherLanguages": ["swb", "buc", "sw"]
 	},
@@ -3748,6 +3994,7 @@
 		"continent": "Africa",
 		"currencies": ["ZAR"],
 		"phones": ["27"],
+		"phoneLengths": [5, 6, 7, 8, 9],
 		"languages": ["en"],
 		"otherLanguages": [
 			"zu",
@@ -3774,6 +4021,7 @@
 		"continent": "Africa",
 		"currencies": ["ZMW"],
 		"phones": ["260"],
+		"phoneLengths": [9],
 		"languages": ["en"],
 		"otherLanguages": [
 			"bem",
@@ -3799,6 +4047,7 @@
 		"continent": "Africa",
 		"currencies": ["ZWG", "USD"],
 		"phones": ["263"],
+		"phoneLengths": [9],
 		"languages": ["sn", "en", "nd"],
 		"otherLanguages": ["mxc", "ndc", "kck", "ny"]
 	}

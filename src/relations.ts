@@ -158,6 +158,24 @@ export function findCountryByPhone(number: string):
 	return { ...match, country: candidates[0], candidates };
 }
 
+/**
+ * Is the national part of this international number a length its country uses?
+ * `isPossiblePhone("+91 98765 43210")` -> `true`, `isPossiblePhone("+91 98765")` -> `false`.
+ * Shared codes (`+1`, `+44`) pass when any country sharing the code allows the length; pass
+ * `country` to check one of them (`isPossiblePhone("+44 7911 123456", "GG")`).
+ * Only the length is checked: not area codes, not whether the number is assigned.
+ */
+export function isPossiblePhone(number: string, country?: string): boolean {
+	const found = findCountryByPhone(number);
+	if (!found) return false;
+	let pool = found.candidates;
+	if (country !== undefined) {
+		const code = getCountry(country)?.code;
+		pool = pool.filter((c) => c.code === code);
+	}
+	return pool.some((c) => c.phoneLengths.includes(found.national.length));
+}
+
 /** The country a ccTLD belongs to. Accepts `"in"`, `".in"`, `".भारत"` or `"xn--h2brj9c"`. */
 export function getTldCountry(tld: string): Country | undefined {
 	return getCountry(getTld(tld)?.country);

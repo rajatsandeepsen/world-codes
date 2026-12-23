@@ -118,6 +118,14 @@ describe("tree shaking", () => {
 		);
 	});
 
+	it("isPossiblePhone loads countries + phones only", async () => {
+		const js = await bundle(
+			`import { isPossiblePhone } from "${src}"; console.log(isPossiblePhone("+919876543210"))`,
+		);
+		assert.ok(has.countries(js) && has.phones(js));
+		assert.ok(!has.currencies(js) && !has.languages(js) && !has.tlds(js));
+	});
+
 	it("unused search / relations code is dropped", async () => {
 		const js = await bundle(
 			`import { searchCountries } from "${src}"; console.log(searchCountries("in"))`,

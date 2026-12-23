@@ -58,6 +58,23 @@ describe("data/countries.json", () => {
 		}
 	});
 
+	it("phone lengths are ascending national lengths", () => {
+		const none = countries
+			.filter((c) => c.phoneLengths.length === 0)
+			.map((c) => c.code);
+		assert.deepEqual(none, ["AQ", "BV", "GS", "HM", "PN", "TF", "UM"]);
+		for (const c of countries) {
+			const sorted = [...new Set(c.phoneLengths)].sort((a, b) => a - b);
+			assert.deepEqual(c.phoneLengths, sorted, c.code);
+			for (const n of c.phoneLengths) {
+				assert.ok(
+					Number.isInteger(n) && n >= 1 && n <= 15,
+					`${c.code} ${n}`,
+				);
+			}
+		}
+	});
+
 	it("only lists real money as a country's currency", () => {
 		const fiat = new Set(
 			currencies.filter((c) => c.type === "fiat").map((c) => c.code),

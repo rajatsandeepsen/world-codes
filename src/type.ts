@@ -54,6 +54,13 @@ export interface Country {
 	currencies: CurrencyCode[];
 	/** E.164 country calling codes (digits only), e.g. `["91"]` */
 	phones: PhoneCode[];
+	/**
+	 * Valid lengths of a fixed-line or mobile number after the calling code and without the
+	 * trunk prefix (`0`, `1`), ascending: `IN` -> `[10]`, `GB` -> `[9, 10]`.
+	 * `[]` for the 7 territories with no phone numbers (AQ, BV, GS, HM, PN, TF, UM).
+	 * Toll-free, premium and short codes are not counted.
+	 */
+	phoneLengths: number[];
 	/** BCP 47 tags of the official / de facto official languages, most spoken first */
 	languages: LanguageCode[];
 	/** BCP 47 tags of other widely spoken or regionally official languages */
